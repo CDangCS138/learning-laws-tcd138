@@ -1,0 +1,56 @@
+{
+  "name": "on-thi-vien-chuc-qtcs",
+  "productName": "On thi vien chuc QTCS",
+  "version": "1.0.0",
+  "description": "Ứng dụng ôn thi viên chức vị trí Quản trị công sở — Trường THPT Võ Văn Kiệt (Cà Mau 2026). Chạy offline.",
+  "author": "On thi vien chuc",
+  "private": true,
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "concurrently -k -n vite,electron -c blue,green \"vite\" \"npm run dev:electron\"",
+    "dev:electron": "tsc -p tsconfig.electron.json && wait-on tcp:127.0.0.1:5173 && electron . --dev",
+    "dev:web": "vite",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.electron.json --noEmit",
+    "build": "tsc -p tsconfig.json && tsc -p tsconfig.electron.json && vite build",
+    "start": "npm run build && electron .",
+    "dist": "npm run check-data && npm run build && electron-builder --win nsis",
+    "check-data": "node scripts/check-data.mjs",
+    "build:web": "npm run check-data && tsc -p tsconfig.json && vite build --mode web",
+    "preview:web": "vite preview --mode web --outDir dist-web"
+  },
+  "build": {
+    "appId": "vn.onthi.vienchuc.qtcs",
+    "productName": "On thi vien chuc QTCS",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true
+    }
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^9.2.5",
+    "electron": "^41.7.1",
+    "electron-builder": "^26.18.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "wait-on": "^9.5.1"
+  }
+}
