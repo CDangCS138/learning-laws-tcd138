@@ -1,5 +1,7 @@
 import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
+import fs from 'node:fs';
+import path from 'node:path';
 
 // Bản Electron: thêm Content-Security-Policy khi build (bản dev cần script nội tuyến của React Refresh).
 const cspOnBuild: Plugin = {
@@ -41,11 +43,62 @@ const singleFile: Plugin = {
   },
 };
 
+// Lưu tiến trình học vào src/data/progress.json (chỉ khi chạy `npm run dev:web` / `npm run dev`).
+// Không phải backend: chỉ là middleware của dev server ghi một file JSON cố định, để commit lên git và dùng ở máy khác.
+const progressFile: Plugin = {
+  name: 'progress-file',
+  apply: 'serve',
+  configureServer(server) {
+    const file = path.resolve(server.config.root, 'src/data/progress.json');
+    server.middlewares.use('/__progress', (req, res) => {
+      res.setHeader('Content-Type', 'application/json; charset=utf-8');
+      const origin = req.headers.origin;
+      if (origin && new URL(origin).host !== req.headers.host) {
+        res.statusCode = 403;
+        res.end('{"error":"origin"}');
+        return;
+      }
+      if (req.method === 'GET') {
+        try {
+          res.end(fs.readFileSync(file, 'utf-8'));
+        } catch {
+          res.end('{}');
+        }
+        return;
+      }
+      if (req.method === 'POST') {
+        const chunks: Buffer[] = [];
+        let size = 0;
+        req.on('data', (c: Buffer) => {
+          size += c.length;
+          if (size <= 4_000_000) chunks.push(c);
+        });
+        req.on('end', () => {
+          try {
+            if (size > 4_000_000) throw new Error('quá lớn');
+            const obj = JSON.parse(Buffer.concat(chunks).toString('utf-8'));
+            if (typeof obj !== 'object' || obj === null || Array.isArray(obj)) throw new Error('không phải đối tượng');
+            const sorted = Object.fromEntries(Object.keys(obj).sort().map((k) => [k, obj[k]]));
+            fs.writeFileSync(file, JSON.stringify(sorted, null, 2) + '\n', 'utf-8');
+            res.end('{"ok":true}');
+          } catch (e) {
+            res.statusCode = 400;
+            res.end(JSON.stringify({ error: String((e as Error).message) }));
+          }
+        });
+        return;
+      }
+      res.statusCode = 405;
+      res.end('{}');
+    });
+  },
+};
+
 export default defineConfig(({ mode }) => {
   const web = mode === 'web';
   return {
     base: './',
-    plugins: [react(), web ? singleFile : cspOnBuild],
+    plugins: [react(), progressFile, web ? singleFile : cspOnBuild],
     server: {
       host: '127.0.0.1',
       port: 5173,
