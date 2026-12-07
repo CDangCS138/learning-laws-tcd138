@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useState, useSyncExternalStore } from 'react';
 
 const PREFIX = 'onthi-qtcs:';
 
@@ -20,12 +20,13 @@ export interface ChapterStat {
   attempts: number;
 }
 
-/* ───────── Đồng bộ với src/data/progress.json (chỉ khi chạy dev server có plugin progress-file) ─────────
+/* ───────── Đồng bộ với tien-trinh/progress.json của dự án ─────────
+ * Có khi app được mở qua scripts/serve.mjs (`npm run app`, "Mo-app-on-thi.command") hoặc `npm run dev:web`.
  * localStorage vẫn là nơi đọc/ghi chính; mỗi lần ghi, bản sao được đẩy sang file (trễ 0,5 giây).
  * Khi mở app: nếu file có dữ liệu thì file là bản đúng (ghi đè localStorage); nếu file trống mà
  * localStorage có dữ liệu thì chép localStorage vào file. Bản localStorage cũ trước khi bị ghi đè
  * được giữ ở khóa `onthi-qtcs-backup`.
- * Bản build (dist-web, file://) không có plugin nên chỉ dùng localStorage. */
+ * Mở thẳng dist-web/index.html (file://) thì không có chỗ ghi → chỉ localStorage (+ progressFile.ts). */
 const SYNC_URL = '/__progress';
 const SYNC_SKIP = new Set<string>(['route']); // trang đang mở: riêng từng máy, không đưa vào file
 let syncOn = false;
@@ -40,7 +41,8 @@ function localKeys(): string[] {
   return out;
 }
 
-function collect(): Record<string, unknown> {
+/** Toàn bộ tiến trình (trừ trang đang mở) dưới dạng { khóa: giá trị }. */
+export function collectData(): Record<string, unknown> {
   const out: Record<string, unknown> = {};
   for (const k of localKeys()) {
     try {
@@ -52,24 +54,71 @@ function collect(): Record<string, unknown> {
   return out;
 }
 
+/** Trạng thái lưu vào thư mục dự án, để hiện ở thanh bên. */
+export interface ProjectSync {
+  on: boolean;
+  savedAt?: number;
+  failed?: boolean;
+}
+let projectSync: ProjectSync = { on: false };
+const projectSubs = new Set<() => void>();
+function setProjectSync(s: ProjectSync) {
+  projectSync = s;
+  projectSubs.forEach((cb) => cb());
+}
+export function useProjectSync(): ProjectSync {
+  return useSyncExternalStore(
+    (cb) => {
+      projectSubs.add(cb);
+      return () => projectSubs.delete(cb);
+    },
+    () => projectSync,
+  );
+}
+export const isProjectSync = () => projectSync.on;
+
 function pushNow(keepalive = false): void {
   fetch(SYNC_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(collect()),
+    body: JSON.stringify(collectData()),
     keepalive,
-  }).catch(() => {});
+  })
+    .then((r) => setProjectSync({ on: true, ...(r.ok ? { savedAt: Date.now() } : { failed: true }) }))
+    .catch(() => setProjectSync({ on: true, failed: true }));
+}
+
+/** Báo cho nơi khác (file tiến trình) biết dữ liệu vừa đổi. */
+const listeners = new Set<() => void>();
+export function onDataChange(cb: () => void): () => void {
+  listeners.add(cb);
+  return () => listeners.delete(cb);
+}
+
+/** Ghi đè tiến trình trong trình duyệt bằng `data`; bản cũ (nếu khác) giữ ở khóa `onthi-qtcs-backup`. */
+export function applyData(data: Record<string, unknown>): void {
+  const before = collectData();
+  if (JSON.stringify(before) !== JSON.stringify(data) && Object.keys(before).length > 0) {
+    try {
+      localStorage.setItem('onthi-qtcs-backup', JSON.stringify({ at: new Date().toISOString(), data: before }));
+    } catch {
+      /* bỏ qua */
+    }
+  }
+  for (const k of localKeys()) if (!(k in data)) localStorage.removeItem(PREFIX + k);
+  for (const [k, v] of Object.entries(data)) localStorage.setItem(PREFIX + k, JSON.stringify(v));
 }
 
 function schedulePush(): void {
+  listeners.forEach((cb) => cb());
   if (!syncOn) return;
   clearTimeout(syncTimer);
   syncTimer = setTimeout(() => pushNow(), 500);
 }
 
-/** Gọi một lần trước khi hiển thị app. Không có plugin (bản build) thì không làm gì. */
+/** Gọi một lần trước khi hiển thị app. Mở bằng file:// thì không làm gì. */
 export async function initStorageSync(): Promise<void> {
-  if (!import.meta.env.DEV) return;
+  if (!location.protocol.startsWith('http')) return;
   try {
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), 2000);
@@ -79,18 +128,10 @@ export async function initStorageSync(): Promise<void> {
     const file = (await res.json()) as Record<string, unknown>;
     if (typeof file !== 'object' || file === null || Array.isArray(file)) return;
     syncOn = true;
+    setProjectSync({ on: true });
     if (Object.keys(file).length > 0) {
-      const before = collect();
-      if (JSON.stringify(before) !== JSON.stringify(file) && Object.keys(before).length > 0) {
-        try {
-          localStorage.setItem('onthi-qtcs-backup', JSON.stringify({ at: new Date().toISOString(), data: before }));
-        } catch {
-          /* bỏ qua */
-        }
-      }
-      for (const k of localKeys()) if (!(k in file)) localStorage.removeItem(PREFIX + k);
-      for (const [k, v] of Object.entries(file)) localStorage.setItem(PREFIX + k, JSON.stringify(v));
-    } else if (Object.keys(collect()).length > 0) {
+      applyData(file);
+    } else if (Object.keys(collectData()).length > 0) {
       pushNow();
     }
     window.addEventListener('pagehide', () => pushNow(true));

@@ -10,6 +10,7 @@
     "dev": "concurrently -k -n vite,electron -c blue,green \"vite\" \"npm run dev:electron\"",
     "dev:electron": "tsc -p tsconfig.electron.json && wait-on tcp:127.0.0.1:5173 && electron . --dev",
     "dev:web": "vite",
+    "app": "node scripts/serve.mjs",
     "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.electron.json --noEmit",
     "build": "tsc -p tsconfig.json && tsc -p tsconfig.electron.json && vite build",
     "start": "npm run build && electron .",

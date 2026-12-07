@@ -1,4 +1,5 @@
 import type { Route } from '../types';
+import ProgressFileBox from './ProgressFileBox';
 
 interface Props {
   route: Route;
@@ -35,6 +36,7 @@ export default function Sidebar({ route, wrongCount, onNavigate }: Props) {
           {it.page === 'wrong' && wrongCount > 0 && <span className="badge">{wrongCount}</span>}
         </button>
       ))}
+      <ProgressFileBox />
     </nav>
   );
 }
