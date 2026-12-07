@@ -1,7 +1,7 @@
 {
   "id": "c01b",
   "order": 1.5,
-  "status": "dang-soan",
+  "status": "da-soan",
   "round": "Vòng 1",
   "day": "Ngày 1–2",
   "title": "Nghị định 259/2026 — đầy đủ theo từng điều",
@@ -68,7 +68,17 @@
     "P5 · Thủ tục bổ nhiệm lại (Điều 38) và kéo dài (Điều 39): hội nghị cán bộ chủ chốt (trên 50% số có mặt, không công bố kiểm phiếu) → tập thể lãnh đạo (trên 50% số được triệu tập, công bố kiểm phiếu); đạt đúng 50% thì người đứng đầu quyết định. Kéo dài: báo cáo trong 15 ngày, cấp có thẩm quyền làm thủ tục chậm nhất 45 ngày.",
     "P5 · Thôi giữ chức vụ, từ chức, miễn nhiệm (Điều 41–45): trên 50% phiếu tín nhiệm thấp → từ chức (vẫn xét thôi giữ chức nếu không có đơn); trên 2/3 → miễn nhiệm; 02 năm không liên tiếp → từ chức, 02 năm liên tiếp → miễn nhiệm; đề xuất trong 10 ngày làm việc, quyết định trong 10 ngày làm việc (kéo dài không quá 15); đang bị thanh tra, kiểm tra thì không xét từ chức.",
     "P5 · Bố trí sau khi thôi chức (Điều 45): thôi giữ chức vụ → chức thấp hơn một cấp, sau ít nhất 12 tháng được xét lại; từ chức còn dưới 5 năm công tác → làm chuyên môn, từ 5 năm trở lên → sau ít nhất 24 tháng; miễn nhiệm → làm chuyên môn, sau ít nhất 36 tháng. Thôi giữ chức vụ được bảo lưu phụ cấp chức vụ; miễn nhiệm thì không hưởng.",
-    "P5 · Tạm đình chỉ công tác (Điều 46): trường hợp cần thiết không quá 30 ngày làm việc, gia hạn tối đa không quá 30 ngày làm việc; dấu hiệu vi phạm nghiêm trọng theo đề nghị của cơ quan tiến hành tố tụng, thanh tra…; viên chức quản lý do cấp bổ nhiệm quyết định, viên chức khác do người đứng đầu đơn vị quyết định, không cần biểu quyết tập thể; tham mưu 02 ngày – quyết định 01 ngày – hủy bỏ 03 ngày làm việc; viên chức quản lý bị đình chỉ không hưởng phụ cấp chức vụ."
+    "P5 · Tạm đình chỉ công tác (Điều 46): trường hợp cần thiết không quá 30 ngày làm việc, gia hạn tối đa không quá 30 ngày làm việc; dấu hiệu vi phạm nghiêm trọng theo đề nghị của cơ quan tiến hành tố tụng, thanh tra…; viên chức quản lý do cấp bổ nhiệm quyết định, viên chức khác do người đứng đầu đơn vị quyết định, không cần biểu quyết tập thể; tham mưu 02 ngày – quyết định 01 ngày – hủy bỏ 03 ngày làm việc; viên chức quản lý bị đình chỉ không hưởng phụ cấp chức vụ.",
+    "P6 · Đào tạo, bồi dưỡng (Điều 47–50): căn cứ yêu cầu vị trí việc làm; đơn vị sự nghiệp lập Kế hoạch đào tạo, bồi dưỡng hằng năm, tự chủ trong đào tạo, bồi dưỡng; bồi dưỡng có 5 nội dung (chính trị, QP-AN, chuẩn nghề nghiệp, vị trí việc làm, KHCN – đổi mới sáng tạo – chuyển đổi số), 3 hình thức (tập trung, trực tuyến, kết hợp); chương trình theo vị trí việc làm tối đa 02 tuần; hỗ trợ kinh phí cho nữ (ưu tiên mang con dưới 36 tháng) và người dân tộc thiểu số.",
+    "P6 · Đào tạo sau đại học (Điều 48): đào tạo theo pháp luật về giáo dục và đào tạo; cam kết thực hiện nhiệm vụ theo thỏa thuận; thỏa thuận về đền bù (trường hợp, mức, chi phí, biện pháp thu hồi) TRƯỚC khi quyết định cử đi; không thống nhất thì khởi kiện tại Tòa án.",
+    "P6 · Thôi việc (Điều 51–52): người đứng đầu đơn vị quyết định cho cấp phó, người đứng đầu/cấp phó đơn vị thuộc và viên chức thường; người đứng đầu đơn vị do cơ quan quản lý quyết định. Kỷ luật buộc thôi việc: quyết định kỷ luật đồng thời là quyết định thôi việc; đương nhiên buộc thôi việc: ngay khi bản án có hiệu lực; không đáp ứng nhiệm vụ: lập Hội đồng trong 10 ngày; giải thể, sắp xếp: quyết định trong 15 ngày. Chưa giải quyết khi đang xem xét kỷ luật, có Tổ xác minh, chưa có người thay thế…",
+    "P6 · Chế độ thôi việc (Điều 52–53): trợ cấp theo pháp luật lao động, BHXH; KHÔNG hưởng trợ cấp thôi việc khi bị kỷ luật buộc thôi việc, chưa phục vụ đủ cam kết, theo thỏa thuận hợp đồng; chưa thanh toán tiền, tài sản → vẫn cho thôi việc nhưng không giải quyết chế độ. Nguồn chi: nhóm 1–2 tự bảo đảm, nhóm 3 thu sự nghiệp + NSNN hỗ trợ, nhóm 4 chi thường xuyên.",
+    "P6 · Nghỉ hưu (Điều 54): tuổi nghỉ hưu theo pháp luật lao động; thời điểm nghỉ hưu = ngày 01 tháng liền kề sau tháng đủ tuổi; lùi ≤ 01 tháng (Tết, người thân từ trần, thiên tai), ≤ 03 tháng (bệnh nặng, tai nạn), ≤ 06 tháng (bệnh dài ngày) – nhiều trường hợp chỉ lấy mức dài nhất; thông báo trước 06 tháng, quyết định trước 03 tháng, bàn giao trước ít nhất 03 ngày làm việc.",
+    "P7 · Phân công quản lý viên chức (Điều 55–60): Bộ Nội vụ ban hành quy chế thi tuyển, xét tuyển và quản lý dữ liệu hồ sơ điện tử; bộ ban hành quy tắc ứng xử ngành; bộ và UBND cấp tỉnh ban hành quy hoạch, kế hoạch phát triển đội ngũ và được phân cấp nhóm nội dung tuyển dụng, bổ nhiệm, kỷ luật (điểm d khoản 1 Điều 55); được phân cấp vẫn được ủy quyền tiếp (trừ nội dung luật cấm).",
+    "P7 · Đơn vị sự nghiệp (Điều 59–60): cơ quan quản lý quản lý người đứng đầu đơn vị và làm thay việc đơn vị không triển khai được; nhóm 1–2 báo cáo trước 31/12 hằng năm (trừ khi đã quản lý hồ sơ điện tử); nhóm 3–4 (như trường THPT công lập) thực hiện sử dụng, đánh giá, đào tạo, khen thưởng, tiền lương, thôi việc, nghỉ hưu; các việc khác theo phân cấp, ủy quyền.",
+    "P7 · Hiệu lực (Điều 61): từ 01/7/2026; bãi bỏ NĐ 115/2020, NĐ 85/2023 (tuyển dụng, quản lý) và NĐ 101/2017, NĐ 89/2021 (đào tạo, bồi dưỡng).",
+    "P7 · Chuyển tiếp (Điều 62): kế hoạch tuyển dụng đã duyệt được làm tiếp 06 tháng; đề án xét thăng hạng 03 tháng; xong tuyển dụng hoặc đạt thăng hạng trước 01/7 mà chưa có quyết định → hiệu lực 30/6/2026, lương từ 01/7/2026, không tập sự; bồi dưỡng theo NĐ 101 xong trước 30/9/2026; đền bù không cao hơn NĐ 101; tinh giản biên chế thì không đền bù; giao quyền quá 12 tháng hoặc giao phụ trách → bố trí trong 03 tháng; nhà giáo theo pháp luật về nhà giáo.",
+    "P7 · Phụ lục: Phiếu đăng ký (Mẫu 01) dán ảnh 4 x 6, văn bằng phải còn giá trị khi nộp Phiếu, không chọn đơn vị nào thì coi như không đăng ký vào đơn vị đó; hợp đồng ký tiếp trước khi hết hạn 60 ngày; Mẫu 02 và 04 làm 03 bản, Mẫu 03 (dưới 18 tuổi) làm 04 bản, có người đại diện theo pháp luật."
   ],
   "questions": [
     {
@@ -9407,6 +9417,3686 @@
         "tam-dinh-chi-2-nhom",
         "tam-dinh-chi-tham-quyen"
       ]
+    },
+    {
+      "id": "c01b-p6-q001",
+      "question": "Theo Điều 47 Nghị định 259/2026/NĐ-CP, việc đào tạo, bồi dưỡng đối với viên chức phải căn cứ vào đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyện vọng của viên chức, phù hợp với dự toán ngân sách được giao hằng năm của đơn vị"
+        },
+        {
+          "id": "B",
+          "text": "Yêu cầu của vị trí việc làm, phù hợp với kế hoạch phát triển nguồn nhân lực của đơn vị"
+        },
+        {
+          "id": "C",
+          "text": "Bậc nghề nghiệp đang giữ, phù hợp với quy hoạch của cơ quan quản lý cấp trên"
+        },
+        {
+          "id": "D",
+          "text": "Kết quả xếp loại chất lượng hằng năm, phù hợp với chỉ tiêu do cấp trên giao"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 1 Điều 47: đào tạo, bồi dưỡng \"phải căn cứ vào yêu cầu của vị trí việc làm, phù hợp với kế hoạch phát triển nguồn nhân lực của đơn vị sự nghiệp công lập; bảo đảm quyền được đào tạo, bồi dưỡng nâng cao trình độ chuyên môn, nghiệp vụ của viên chức\". Nguyện vọng, bậc nghề nghiệp hay kết quả xếp loại không phải căn cứ được nêu.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 47 khoản 1",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 47",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q002",
+      "question": "Theo Điều 47, chủ thể nào hằng năm chịu trách nhiệm xây dựng Kế hoạch đào tạo, bồi dưỡng viên chức và tổ chức thực hiện?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "B",
+          "text": "Cơ quan quản lý viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Bộ quản lý ngành, lĩnh vực"
+        },
+        {
+          "id": "D",
+          "text": "Cơ sở đào tạo, bồi dưỡng"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 2 Điều 47: \"Hàng năm đơn vị sự nghiệp công lập chịu trách nhiệm xây dựng Kế hoạch đào tạo, bồi dưỡng và tổ chức thực hiện\". Bộ quản lý ngành, lĩnh vực và cơ quan quản lý viên chức xây dựng chương trình, tài liệu bồi dưỡng (Điều 49), không lập kế hoạch hằng năm của đơn vị.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 47 khoản 2",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 47",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q003",
+      "question": "Nguyên tắc nào tại Điều 47 thể hiện vai trò của đơn vị sự nghiệp công lập trong hoạt động đào tạo, bồi dưỡng viên chức?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bảo đảm tính tự chủ của đơn vị trong hoạt động đào tạo, bồi dưỡng"
+        },
+        {
+          "id": "B",
+          "text": "Đơn vị chỉ thực hiện theo kế hoạch đào tạo do cơ quan cấp trên giao"
+        },
+        {
+          "id": "C",
+          "text": "Đơn vị phải xin ý kiến Bộ Nội vụ trước khi cử viên chức đi bồi dưỡng"
+        },
+        {
+          "id": "D",
+          "text": "Đơn vị chỉ được cử viên chức đi học khi có ngân sách cấp riêng"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 3 Điều 47: \"Bảo đảm tính tự chủ của đơn vị sự nghiệp công lập trong hoạt động đào tạo, bồi dưỡng\". Không có quy định buộc đơn vị chỉ làm theo kế hoạch cấp trên giao hay phải xin ý kiến Bộ Nội vụ; kinh phí có thể lấy từ nhiều nguồn (Điều 50).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 47 khoản 3",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 47",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q004",
+      "question": "Chị M là viên chức Quản trị công sở của Trường THPT Võ Văn Kiệt, muốn nâng cao kỹ năng chuyển đổi số để phục vụ công việc. Theo nguyên tắc tại Điều 47, nhận định nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chị M chỉ được học khi nhà trường cử đi theo kế hoạch, không được tự lựa chọn chương trình bồi dưỡng"
+        },
+        {
+          "id": "B",
+          "text": "Chị M phải chờ Bộ Nội vụ mở lớp vì chuyển đổi số không thuộc nội dung bồi dưỡng đối với viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Chị M cần chủ động tự học, tự nghiên cứu và lựa chọn chương trình bồi dưỡng theo yêu cầu vị trí việc làm"
+        },
+        {
+          "id": "D",
+          "text": "Chị M không thuộc diện bồi dưỡng vì vị trí Quản trị công sở không có chuẩn nghề nghiệp riêng"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 5 Điều 47: nâng cao ý thức trách nhiệm của viên chức về \"tự nghiên cứu, tự học tập và lựa chọn chương trình bồi dưỡng theo yêu cầu vị trí việc làm\". Chuyển đổi số là một nội dung bồi dưỡng (điểm đ khoản 1 Điều 49), và mọi viên chức đều được bồi dưỡng theo yêu cầu vị trí việc làm (điểm d khoản 1 Điều 49).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 47 khoản 5",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 47",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q005",
+      "question": "Theo Điều 48, việc đào tạo sau đại học đối với viên chức thực hiện theo quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pháp luật về giáo dục và đào tạo"
+        },
+        {
+          "id": "B",
+          "text": "Pháp luật về ngân sách nhà nước"
+        },
+        {
+          "id": "C",
+          "text": "Pháp luật về cán bộ, công chức"
+        },
+        {
+          "id": "D",
+          "text": "Pháp luật về bảo hiểm xã hội, y tế"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm b khoản 1 Điều 48: \"Việc đào tạo sau đại học đối với viên chức thực hiện theo quy định của pháp luật về giáo dục và đào tạo\". Pháp luật về ngân sách nhà nước điều chỉnh việc lập dự toán, quyết toán kinh phí (khoản 3 Điều 50), không điều chỉnh việc đào tạo.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 1 điểm b",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q006",
+      "question": "Điều kiện cử viên chức đi đào tạo sau đại học được xác định theo quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy định thống nhất của Bộ Nội vụ áp dụng cho viên chức trong cả nước"
+        },
+        {
+          "id": "B",
+          "text": "Quy định chung của cơ quan quản lý viên chức hoặc quy định cụ thể của đơn vị"
+        },
+        {
+          "id": "C",
+          "text": "Quy định của Bộ Giáo dục và Đào tạo theo từng ngành đào tạo sau đại học"
+        },
+        {
+          "id": "D",
+          "text": "Quy định của Ủy ban nhân dân cấp tỉnh áp dụng cho viên chức ở địa phương"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 2 Điều 48: \"Điều kiện cử viên chức đi đào tạo sau đại học thực hiện theo quy định chung của cơ quan quản lý viên chức hoặc đơn vị sự nghiệp công lập quy định cụ thể\". Nghị định không giao Bộ Nội vụ, Bộ Giáo dục và Đào tạo hay UBND cấp tỉnh quy định điều kiện này.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 2",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q007",
+      "question": "Viên chức được cử đi đào tạo sau đại học phải có cam kết gì theo khoản 3 Điều 48?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cam kết làm việc tại đơn vị trong thời gian ít nhất gấp ba lần thời gian được đào tạo"
+        },
+        {
+          "id": "B",
+          "text": "Cam kết thực hiện nhiệm vụ theo cơ chế thỏa thuận với cơ quan, đơn vị cử đi đào tạo"
+        },
+        {
+          "id": "C",
+          "text": "Cam kết hoàn trả toàn bộ chi phí đào tạo nếu không được cấp văn bằng sau đại học"
+        },
+        {
+          "id": "D",
+          "text": "Cam kết không xin thôi việc trong thời hạn 05 năm kể từ ngày tốt nghiệp khóa học"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 3 Điều 48: viên chức được cử đi đào tạo sau đại học \"phải có cam kết thực hiện nhiệm vụ theo cơ chế thỏa thuận giữa cơ quan quản lý viên chức hoặc đơn vị sự nghiệp công lập với viên chức\". Nghị định 259 không ấn định sẵn thời gian phục vụ (gấp ba lần, 05 năm…) hay điều kiện hoàn trả; các nội dung này do các bên thỏa thuận.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 3",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q008",
+      "question": "Viên chức được cử đi đào tạo theo chương trình, đề án được cấp có thẩm quyền phê duyệt thì việc cam kết, thực hiện nhiệm vụ được xác định thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Theo yêu cầu của chương trình, đề án đó và quy định của pháp luật có liên quan"
+        },
+        {
+          "id": "B",
+          "text": "Theo thỏa thuận riêng giữa viên chức với cơ sở đào tạo nơi theo học chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Theo mẫu cam kết chung do Bộ Nội vụ ban hành cho mọi trường hợp được cử đi học"
+        },
+        {
+          "id": "D",
+          "text": "Không phải cam kết vì kinh phí do chương trình, đề án chi trả toàn bộ cho viên chức"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 3 Điều 48: \"Đối với các trường hợp được cử đi đào tạo theo các chương trình, đề án được cấp có thẩm quyền phê duyệt thì thực hiện theo yêu cầu của Chương trình, Đề án đó và quy định của pháp luật có liên quan\". Thỏa thuận (nếu có) là giữa cơ quan, đơn vị cử đi với viên chức, không phải với cơ sở đào tạo.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 3",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q009",
+      "question": "Cơ quan, đơn vị cử viên chức đi đào tạo sau đại học phải thỏa thuận với viên chức về việc đền bù chi phí đào tạo vào thời điểm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sau khi viên chức hoàn thành khóa đào tạo"
+        },
+        {
+          "id": "B",
+          "text": "Khi viên chức có đơn xin thôi việc khỏi đơn vị"
+        },
+        {
+          "id": "C",
+          "text": "Trước khi quyết định cử viên chức đi đào tạo"
+        },
+        {
+          "id": "D",
+          "text": "Trong thời gian viên chức đang theo học khóa đào tạo"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm a khoản 4 Điều 48: cơ quan, đơn vị có thẩm quyền cử đi đào tạo \"có trách nhiệm thỏa thuận với viên chức về các trường hợp phải đền bù, mức đền bù, chi phí phải đền bù, biện pháp thu hồi chi phí đền bù trước khi quyết định cử viên chức đi đào tạo\". Thỏa thuận sau khi đã cử đi hoặc khi viên chức xin nghỉ là trái quy định.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 4 điểm a",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q010",
+      "question": "Theo điểm a khoản 4 Điều 48, nội dung thỏa thuận về đền bù chi phí đào tạo sau đại học giữa cơ quan, đơn vị và viên chức gồm những gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trường hợp phải đền bù, mức đền bù, thời hạn hoàn trả, mức lãi suất chậm hoàn trả"
+        },
+        {
+          "id": "B",
+          "text": "Trường hợp phải đền bù, mức đền bù, chi phí phải đền bù, biện pháp thu hồi"
+        },
+        {
+          "id": "C",
+          "text": "Ngành đào tạo, cơ sở đào tạo, thời gian học, mức hỗ trợ sinh hoạt phí hằng tháng"
+        },
+        {
+          "id": "D",
+          "text": "Mức đền bù, chi phí phải đền bù, người bảo lãnh, tài sản bảo đảm việc hoàn trả"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm a khoản 4 Điều 48: thỏa thuận \"về các trường hợp phải đền bù, mức đền bù, chi phí phải đền bù, biện pháp thu hồi chi phí đền bù\". Lãi suất chậm trả, người bảo lãnh, tài sản bảo đảm hay sinh hoạt phí không được nêu trong điều này.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 4 điểm a",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q011",
+      "question": "Cô H, giáo viên một trường THPT công lập, được cử đi học tiến sĩ. Sau khi về trường, cô H thuộc trường hợp phải đền bù chi phí đào tạo nhưng cô và cơ quan cử đi học không thống nhất được việc đền bù. Theo Điều 48, hướng giải quyết nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cơ quan cử đi học ra quyết định cưỡng chế thu hồi chi phí mà không cần thỏa thuận"
+        },
+        {
+          "id": "B",
+          "text": "Nhà trường khấu trừ dần vào tiền lương hằng tháng cho đến khi cô H hoàn trả đủ"
+        },
+        {
+          "id": "C",
+          "text": "Chủ tịch Ủy ban nhân dân cấp tỉnh ra quyết định cuối cùng về mức đền bù chi phí"
+        },
+        {
+          "id": "D",
+          "text": "Các bên liên quan có quyền khởi kiện tại Tòa án có thẩm quyền theo quy định"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm c khoản 4 Điều 48: khi viên chức không thực hiện nghĩa vụ đền bù theo thỏa thuận hoặc các bên \"không thống nhất được việc đền bù chi phí đào tạo, các bên liên quan có quyền khởi kiện tại Tòa án có thẩm quyền theo quy định của pháp luật\". Nghị định không cho cơ quan tự cưỡng chế, khấu trừ lương hay giao UBND tỉnh quyết định thay.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 4 điểm c",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q012",
+      "question": "Thầy K được Trường THPT Võ Văn Kiệt cử đi học thạc sĩ; trước khi cử đi, trường đã thỏa thuận với thầy về các trường hợp và mức đền bù. Sau khi tốt nghiệp, thầy K thuộc trường hợp phải đền bù. Việc đền bù của thầy K thực hiện theo căn cứ nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Theo mức cố định do Nghị định 259 quy định chung cho mọi trường hợp"
+        },
+        {
+          "id": "B",
+          "text": "Theo mức do cơ sở đào tạo thạc sĩ tính toán và thông báo cho nhà trường"
+        },
+        {
+          "id": "C",
+          "text": "Theo thỏa thuận đã có và các yêu cầu khác của cơ quan, đơn vị (nếu có)"
+        },
+        {
+          "id": "D",
+          "text": "Theo quyết định của Hội đồng trường sau khi thầy K đã nghỉ việc"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm b khoản 4 Điều 48: viên chức thuộc trường hợp phải đền bù \"thì thực hiện theo thỏa thuận và các yêu cầu khác của cơ quan quản lý viên chức hoặc đơn vị sự nghiệp công lập (nếu có), trừ các trường hợp có quy định khác của cấp có thẩm quyền\". Nghị định không quy định mức đền bù cố định.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 4 điểm b",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q013",
+      "question": "Theo điểm a khoản 1 Điều 48, đào tạo sau đại học đối với viên chức nhằm mục đích gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nâng cao chuyên môn, nghiệp vụ; phát triển nhân lực chất lượng cao theo ngành"
+        },
+        {
+          "id": "B",
+          "text": "Chuẩn hóa trình độ để viên chức đủ điều kiện được bổ nhiệm giữ chức vụ quản lý"
+        },
+        {
+          "id": "C",
+          "text": "Tạo điều kiện để viên chức chuyển sang làm công chức hoặc làm giảng viên đại học"
+        },
+        {
+          "id": "D",
+          "text": "Bảo đảm tỷ lệ viên chức có trình độ sau đại học theo chỉ tiêu cấp trên giao"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm a khoản 1 Điều 48: đào tạo sau đại học \"nhằm nâng cao trình độ chuyên môn, nghiệp vụ đáp ứng yêu cầu xây dựng, phát triển nguồn nhân lực chất lượng cao theo ngành, lĩnh vực hoạt động của đơn vị sự nghiệp công lập\". Các mục đích còn lại không được nêu.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 48 khoản 1 điểm a",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 48",
+      "compare": [
+        "dao-tao-sau-dai-hoc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q014",
+      "question": "Theo khoản 1 Điều 49, nội dung bồi dưỡng viên chức gồm: lý luận chính trị; kiến thức quốc phòng và an ninh; kiến thức, kỹ năng theo yêu cầu của chuẩn nghề nghiệp và của vị trí việc làm; và nội dung nào nữa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kiến thức quản lý nhà nước theo tiêu chuẩn ngạch công chức"
+        },
+        {
+          "id": "B",
+          "text": "Kiến thức khoa học công nghệ, đổi mới sáng tạo, chuyển đổi số"
+        },
+        {
+          "id": "C",
+          "text": "Kiến thức, kỹ năng ngoại ngữ theo khung năng lực 6 bậc"
+        },
+        {
+          "id": "D",
+          "text": "Kiến thức pháp luật về phòng, chống tham nhũng, lãng phí"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm đ khoản 1 Điều 49: nội dung bồi dưỡng thứ năm là \"Kiến thức khoa học công nghệ, đổi mới sáng tạo, chuyển đổi số\". Ngạch công chức, khung ngoại ngữ 6 bậc hay phòng, chống tham nhũng không có trong danh mục 5 nội dung của khoản 1.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 49 khoản 1 điểm đ",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 49",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q015",
+      "question": "Hình thức tổ chức bồi dưỡng viên chức theo khoản 2 Điều 49 là những hình thức nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tập trung; trực tuyến; kết hợp trực tiếp và trực tuyến"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung; bán tập trung; tự học có hướng dẫn và kiểm tra"
+        },
+        {
+          "id": "C",
+          "text": "Trực tiếp; trực tuyến; tự học có kiểm tra cuối khóa học"
+        },
+        {
+          "id": "D",
+          "text": "Tập trung; tại chức; kết hợp học tại chức và tự học"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 2 Điều 49: hình thức tổ chức bồi dưỡng là \"a) Tập trung. b) Trực tuyến. c) Kết hợp trực tiếp và trực tuyến\". Bán tập trung, tại chức, tự học không phải hình thức được liệt kê.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 49 khoản 2",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 49",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q016",
+      "question": "Chương trình, tài liệu bồi dưỡng theo yêu cầu vị trí việc làm có thời gian thực hiện tối đa là bao lâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "01 tuần"
+        },
+        {
+          "id": "B",
+          "text": "02 tuần"
+        },
+        {
+          "id": "C",
+          "text": "03 tuần"
+        },
+        {
+          "id": "D",
+          "text": "04 tuần"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm c khoản 3 Điều 49: \"Chương trình, tài liệu bồi dưỡng theo yêu cầu vị trí việc làm, thời gian thực hiện tối đa là 02 tuần\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 49 khoản 3 điểm c",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 49",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q017",
+      "question": "Chủ thể nào chịu trách nhiệm xây dựng, ban hành và quản lý chương trình, tài liệu bồi dưỡng theo yêu cầu vị trí việc làm đối với viên chức thuộc thẩm quyền quản lý?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ quản lý ngành, lĩnh vực"
+        },
+        {
+          "id": "B",
+          "text": "Đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "C",
+          "text": "Cơ sở đào tạo, bồi dưỡng"
+        },
+        {
+          "id": "D",
+          "text": "Cơ quan quản lý viên chức"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm b khoản 4 Điều 49: \"Cơ quan quản lý viên chức chịu trách nhiệm xây dựng, ban hành và quản lý chương trình, tài liệu bồi dưỡng theo yêu cầu vị trí việc làm đối với viên chức thuộc thẩm quyền quản lý\". Bộ quản lý ngành, lĩnh vực phụ trách chương trình theo chuẩn nghề nghiệp (điểm a).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 49 khoản 4 điểm b",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 49",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q018",
+      "question": "Đối với chương trình bồi dưỡng kiến thức, kỹ năng theo yêu cầu của chuẩn nghề nghiệp, chủ thể nào vừa xây dựng, ban hành chương trình, tài liệu vừa quy định việc in, cấp, quản lý chứng chỉ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ quản lý ngành, lĩnh vực"
+        },
+        {
+          "id": "B",
+          "text": "Cơ quan quản lý viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "D",
+          "text": "Cơ sở đào tạo, bồi dưỡng viên chức"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm a khoản 4 và điểm a khoản 5 Điều 49: bộ quản lý ngành, lĩnh vực xây dựng, ban hành, quản lý chương trình, tài liệu bồi dưỡng theo chuẩn nghề nghiệp và quy định việc in, cấp, quản lý, sử dụng chứng chỉ của các chương trình này. Chứng chỉ bồi dưỡng theo vị trí việc làm do cơ sở đào tạo, bồi dưỡng quy định (điểm b khoản 5).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 49 khoản 4 điểm a, khoản 5 điểm a",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 49",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q019",
+      "question": "Viên chức Quản trị công sở của Trường THPT Võ Văn Kiệt được cử dự lớp bồi dưỡng theo yêu cầu vị trí việc làm do một cơ sở đào tạo, bồi dưỡng tổ chức. Theo Điều 49, nhận định nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lớp học tối đa 04 tuần; việc cấp chứng chỉ do Bộ Nội vụ quy định thống nhất"
+        },
+        {
+          "id": "B",
+          "text": "Lớp học tối đa 02 tuần; việc cấp chứng chỉ do Sở Giáo dục và Đào tạo quy định"
+        },
+        {
+          "id": "C",
+          "text": "Lớp học tối đa 01 tuần; việc cấp chứng chỉ do bộ quản lý ngành, lĩnh vực quy định"
+        },
+        {
+          "id": "D",
+          "text": "Lớp học tối đa 02 tuần; việc cấp chứng chỉ do cơ sở đào tạo, bồi dưỡng quy định"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm c khoản 3 Điều 49: chương trình bồi dưỡng theo yêu cầu vị trí việc làm thực hiện tối đa 02 tuần. Điểm b khoản 5: việc in, cấp, quản lý, sử dụng chứng chỉ của chương trình bồi dưỡng theo yêu cầu vị trí việc làm chuyên môn, nghiệp vụ \"do cơ sở đào tạo, bồi dưỡng quy định và theo các quy định pháp luật có liên quan\". Bộ quản lý ngành, lĩnh vực chỉ quy định chứng chỉ của chương trình theo chuẩn nghề nghiệp.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 49 khoản 3 điểm c, khoản 5 điểm b",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 49",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q020",
+      "question": "Kinh phí cử viên chức tham gia đào tạo, bồi dưỡng theo Kế hoạch đào tạo, bồi dưỡng hằng năm của đơn vị sự nghiệp công lập được lấy từ đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngân sách trung ương cấp riêng cho đào tạo, bồi dưỡng viên chức trong cả nước"
+        },
+        {
+          "id": "B",
+          "text": "Viên chức tự chi trả trước, đơn vị hoàn trả lại sau khi được cấp chứng chỉ"
+        },
+        {
+          "id": "C",
+          "text": "Nguồn tài chính của đơn vị, của cơ quan quản lý viên chức hoặc nguồn khác theo quy định"
+        },
+        {
+          "id": "D",
+          "text": "Quỹ phúc lợi của đơn vị và khoản đóng góp của viên chức được cử đi học"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 1 Điều 50: kinh phí \"được lấy từ nguồn tài chính của đơn vị sự nghiệp công lập, của cơ quan quản lý viên chức hoặc từ các nguồn khác theo quy định của pháp luật\". Không có quy định ngân sách trung ương cấp riêng hay viên chức tự trả trước.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 50 khoản 1",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 50",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q021",
+      "question": "Theo khoản 2 Điều 50, viên chức nữ được ưu tiên hỗ trợ kinh phí khi tham gia đào tạo, bồi dưỡng mang theo con dưới bao nhiêu tháng tuổi?",
+      "options": [
+        {
+          "id": "A",
+          "text": "36 tháng tuổi"
+        },
+        {
+          "id": "B",
+          "text": "24 tháng tuổi"
+        },
+        {
+          "id": "C",
+          "text": "12 tháng tuổi"
+        },
+        {
+          "id": "D",
+          "text": "72 tháng tuổi"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 2 Điều 50: Nhà nước có chính sách hỗ trợ kinh phí đối với viên chức là nữ, \"ưu tiên nữ khi tham gia đào tạo, bồi dưỡng mang theo con dưới ba mươi sáu tháng tuổi\", viên chức là người dân tộc thiểu số.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 50 khoản 2",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 50",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q022",
+      "question": "Ngoài viên chức là nữ, Nhà nước còn có chính sách hỗ trợ kinh phí đào tạo, bồi dưỡng cho đối tượng viên chức nào theo khoản 2 Điều 50?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Viên chức có thời gian công tác từ đủ 05 năm"
+        },
+        {
+          "id": "B",
+          "text": "Viên chức là thương binh, thương binh loại B"
+        },
+        {
+          "id": "C",
+          "text": "Viên chức dưới 35 tuổi có thành tích xuất sắc"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức là người dân tộc thiểu số"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 2 Điều 50: chính sách hỗ trợ kinh phí áp dụng với viên chức là nữ (ưu tiên nữ mang theo con dưới 36 tháng tuổi) và \"viên chức là người dân tộc thiểu số\"; kinh phí do cơ quan quản lý viên chức hoặc đơn vị chủ động bố trí từ nguồn chi thường xuyên và nguồn khác. Thương binh là đối tượng ưu tiên trong tuyển dụng (Điều 8), không phải đối tượng của khoản này.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 50 khoản 2",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 50",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q023",
+      "question": "Cô N, viên chức Trường THPT Võ Văn Kiệt, được cử đi bồi dưỡng tập trung và mang theo con 30 tháng tuổi. Theo Điều 50, nhận định nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cô N không thuộc diện hỗ trợ vì con của cô đã trên 24 tháng tuổi"
+        },
+        {
+          "id": "B",
+          "text": "Cô N được hỗ trợ nhưng kinh phí do ngân sách trung ương cấp bổ sung riêng"
+        },
+        {
+          "id": "C",
+          "text": "Cô N chỉ được hỗ trợ khi đồng thời là viên chức người dân tộc thiểu số"
+        },
+        {
+          "id": "D",
+          "text": "Cô N được ưu tiên hỗ trợ, kinh phí bố trí từ nguồn chi thường xuyên và nguồn khác"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 2 Điều 50: ưu tiên nữ khi tham gia đào tạo, bồi dưỡng mang theo con dưới 36 tháng tuổi; \"cơ quan quản lý viên chức hoặc đơn vị sự nghiệp công lập chủ động bố trí từ nguồn kinh phí chi thường xuyên và nguồn kinh phí khác\" để hỗ trợ. Con 30 tháng tuổi vẫn dưới 36 tháng; nữ và người dân tộc thiểu số là hai đối tượng độc lập.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 50 khoản 2",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 50",
+      "compare": [
+        "boi-duong-chuong-trinh"
+      ]
+    },
+    {
+      "id": "c01b-p6-q024",
+      "question": "Theo điểm a khoản 1 Điều 51, viên chức được thôi việc khi thuộc trường hợp chấm dứt hợp đồng, đơn phương chấm dứt hợp đồng theo quy định của pháp luật nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pháp luật dân sự"
+        },
+        {
+          "id": "B",
+          "text": "Pháp luật về viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Pháp luật lao động"
+        },
+        {
+          "id": "D",
+          "text": "Pháp luật hành chính"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm a khoản 1 Điều 51: viên chức được thôi việc nếu \"thuộc một trong các trường hợp chấm dứt hợp đồng, đơn phương chấm dứt hợp đồng theo quy định của pháp luật lao động\". Khoản 3 cũng dẫn chiếu pháp luật lao động về trình tự, thủ tục, quyền, nghĩa vụ và trợ cấp khi đơn phương chấm dứt hợp đồng.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 1 điểm a",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q025",
+      "question": "Theo điểm b khoản 1 Điều 51, ngoài trường hợp bị kỷ luật bằng hình thức buộc thôi việc, viên chức còn thôi việc khi thuộc trường hợp nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bị tạm đình chỉ công tác và đã hết thời hạn gia hạn tạm đình chỉ"
+        },
+        {
+          "id": "B",
+          "text": "Bị xử lý kỷ luật bằng hình thức cách chức đối với viên chức quản lý"
+        },
+        {
+          "id": "C",
+          "text": "Bị tạm giữ, tạm giam để phục vụ công tác điều tra, truy tố, xét xử"
+        },
+        {
+          "id": "D",
+          "text": "Đương nhiên bị buộc thôi việc theo khoản 3 Điều 35 Luật Viên chức"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm b khoản 1 Điều 51: \"Bị xử lý kỷ luật bằng hình thức buộc thôi việc hoặc đương nhiên bị buộc thôi việc theo quy định tại khoản 3 Điều 35 Luật Viên chức số 129/2025/QH15\". Tạm đình chỉ, tạm giam hay cách chức không tự động dẫn đến thôi việc.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 1 điểm b",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q026",
+      "question": "Theo khoản 1 Điều 51, trường hợp nào sau đây KHÔNG thuộc các trường hợp viên chức được thôi việc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bị xử lý kỷ luật bằng hình thức buộc thôi việc"
+        },
+        {
+          "id": "B",
+          "text": "Bị xử lý kỷ luật bằng hình thức cách chức hoặc cảnh cáo"
+        },
+        {
+          "id": "C",
+          "text": "Đơn vị bị giải thể theo quyết định của cấp có thẩm quyền"
+        },
+        {
+          "id": "D",
+          "text": "Chấm dứt hợp đồng theo quy định của pháp luật lao động"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 1 Điều 51 liệt kê: chấm dứt, đơn phương chấm dứt hợp đồng theo pháp luật lao động; kỷ luật buộc thôi việc hoặc đương nhiên bị buộc thôi việc; không đáp ứng yêu cầu nhiệm vụ…; sắp xếp, tổ chức lại hoặc giải thể; trường hợp khác theo pháp luật. Kỷ luật cách chức, cảnh cáo không làm viên chức thôi việc.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 1",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q027",
+      "question": "Theo điểm d khoản 1 Điều 51, sự kiện nào sau đây là căn cứ để viên chức được thôi việc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đơn vị chuyển từ nhóm 4 sang nhóm 3 về mức độ tự chủ tài chính"
+        },
+        {
+          "id": "B",
+          "text": "Đơn vị thay đổi người đứng đầu theo quyết định bổ nhiệm mới"
+        },
+        {
+          "id": "C",
+          "text": "Đơn vị sắp xếp, tổ chức lại mà viên chức không còn vị trí việc làm phù hợp"
+        },
+        {
+          "id": "D",
+          "text": "Đơn vị chuyển trụ sở sang địa bàn hành chính khác trong tỉnh"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm d khoản 1 Điều 51: \"Do sắp xếp, tổ chức lại cơ quan, tổ chức, đơn vị mà không còn vị trí việc làm phù hợp hoặc do cơ quan, tổ chức, đơn vị bị giải thể\". Thay đổi mức tự chủ, đổi người đứng đầu hay chuyển trụ sở không phải căn cứ thôi việc.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 1 điểm d",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q028",
+      "question": "Viên chức bị xếp loại chất lượng hằng năm ở mức không hoàn thành nhiệm vụ thuộc trường hợp được thôi việc theo điểm c khoản 1 Điều 51 khi nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi bị xếp loại như vậy ở bất kỳ năm nào, không phân biệt lý do không hoàn thành"
+        },
+        {
+          "id": "B",
+          "text": "Khi vì lý do chuyên môn, nghiệp vụ mà theo quy định thuộc trường hợp cho thôi việc"
+        },
+        {
+          "id": "C",
+          "text": "Khi vì lý do sức khỏe mà theo quy định thuộc trường hợp cho thôi việc"
+        },
+        {
+          "id": "D",
+          "text": "Khi viên chức tự nguyện làm đơn xin thôi việc trong năm bị xếp loại đó"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm c khoản 1 Điều 51: viên chức \"bị xếp loại chất lượng hằng năm ở mức không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ mà theo quy định thuộc trường hợp cho thôi việc\". Lý do phải là chuyên môn, nghiệp vụ, không phải bất kỳ lý do nào hay lý do sức khỏe.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 1 điểm c",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q029",
+      "question": "Viên chức đang trong thời gian xem xét xử lý kỷ luật nộp đơn xin thôi việc. Theo khoản 2 Điều 51, việc giải quyết thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giải quyết ngay vì thôi việc theo nguyện vọng là quyền của viên chức theo pháp luật lao động"
+        },
+        {
+          "id": "B",
+          "text": "Chưa giải quyết, trừ khi theo nguyện vọng cá nhân và được cấp có thẩm quyền cho phép"
+        },
+        {
+          "id": "C",
+          "text": "Chưa giải quyết trong mọi trường hợp cho đến khi có quyết định xử lý kỷ luật chính thức"
+        },
+        {
+          "id": "D",
+          "text": "Giải quyết sau 45 ngày kể từ ngày nhận đơn nếu cấp có thẩm quyền không có ý kiến khác"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm a khoản 2 Điều 51: chưa giải quyết thôi việc với viên chức \"đang trong thời gian xem xét xử lý kỷ luật hoặc bị truy cứu trách nhiệm hình sự, trừ trường hợp theo nguyện vọng cá nhân, được cấp có thẩm quyền cho phép hoặc theo quyết định của cấp có thẩm quyền\". Vì có ngoại lệ nên phương án \"trong mọi trường hợp\" không đúng.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 2 điểm a",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q030",
+      "question": "Theo khoản 2 Điều 51, trường hợp nào sau đây thuộc diện chưa giải quyết cho thôi việc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đang được cử đi bồi dưỡng kiến thức quốc phòng và an ninh"
+        },
+        {
+          "id": "B",
+          "text": "Đang trong thời gian nghỉ hằng năm theo quy định của pháp luật"
+        },
+        {
+          "id": "C",
+          "text": "Đang bị kiến nghị xử lý vi phạm theo kết luận thanh tra, kiểm toán"
+        },
+        {
+          "id": "D",
+          "text": "Vừa được thay đổi vị trí việc làm theo quyết định của đơn vị"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm b khoản 2 Điều 51: chưa giải quyết thôi việc với viên chức \"đang trong thời gian giải quyết khiếu nại, tố cáo (đã có quyết định thành lập Tổ xác minh), kiểm tra khi có dấu hiệu vi phạm, bị kiến nghị xử lý vi phạm theo kết luận thanh tra, kiểm toán\" (trừ trường hợp được cấp có thẩm quyền cho phép). Đi bồi dưỡng, nghỉ hằng năm hay thay đổi vị trí việc làm không được nêu.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 2 điểm b",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q031",
+      "question": "Viên chức đang bị giải quyết khiếu nại, tố cáo thuộc trường hợp chưa giải quyết cho thôi việc khi đã có văn bản nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thông báo thụ lý đơn khiếu nại, tố cáo"
+        },
+        {
+          "id": "B",
+          "text": "Kết luận nội dung khiếu nại, tố cáo"
+        },
+        {
+          "id": "C",
+          "text": "Đơn khiếu nại, tố cáo gửi đến đơn vị"
+        },
+        {
+          "id": "D",
+          "text": "Quyết định thành lập Tổ xác minh"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm b khoản 2 Điều 51: viên chức \"đang trong thời gian giải quyết khiếu nại, tố cáo (đã có quyết định thành lập Tổ xác minh)\" thì chưa giải quyết cho thôi việc. Mốc là quyết định thành lập Tổ xác minh, không phải lúc nhận đơn, thụ lý hay có kết luận.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 2 điểm b",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q032",
+      "question": "Anh T là kế toán duy nhất của Trường THPT Võ Văn Kiệt, nộp đơn xin thôi việc đúng lúc nhà trường đang quyết toán năm và chưa bố trí được người thay thế. Theo khoản 2 Điều 51, nhà trường xử lý thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chưa giải quyết cho thôi việc do yêu cầu công tác và chưa bố trí được người thay thế"
+        },
+        {
+          "id": "B",
+          "text": "Phải giải quyết ngay vì thôi việc theo nguyện vọng là quyền của viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Cho thôi việc ngay nhưng không giải quyết chế độ trợ cấp thôi việc cho anh T"
+        },
+        {
+          "id": "D",
+          "text": "Chuyển anh T sang vị trí việc làm khác rồi mới xem xét giải quyết thôi việc"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm c khoản 2 Điều 51: chưa giải quyết cho thôi việc \"do yêu cầu công tác của cơ quan, tổ chức hoặc chưa bố trí được người thay thế\". Không giải quyết chế độ thôi việc là hệ quả của việc chưa thanh toán tiền, tài sản (khoản 3 Điều 52), không áp dụng ở đây.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 2 điểm c",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q033",
+      "question": "Qua theo dõi, đánh giá thường xuyên, anh P (viên chức Trường THPT Võ Văn Kiệt) không đáp ứng yêu cầu nhiệm vụ của vị trí đang đảm nhiệm; nhà trường vẫn còn vị trí việc làm thấp hơn phù hợp với năng lực của anh P. Theo Điều 51, nhận định nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thuộc trường hợp thôi việc vì đã không đáp ứng yêu cầu nhiệm vụ qua đánh giá"
+        },
+        {
+          "id": "B",
+          "text": "Thuộc trường hợp bị kỷ luật buộc thôi việc vì không hoàn thành nhiệm vụ được giao"
+        },
+        {
+          "id": "C",
+          "text": "Chưa thuộc trường hợp thôi việc vì còn vị trí việc làm thấp hơn để bố trí"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ được thôi việc nếu bị xếp loại không hoàn thành nhiệm vụ 03 năm liên tiếp"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm c khoản 1 Điều 51: viên chức được thôi việc khi \"không đáp ứng yêu cầu nhiệm vụ theo kết quả theo dõi, đánh giá thường xuyên mà không có vị trí việc làm thấp hơn để tiếp tục bố trí\". Còn vị trí thấp hơn phù hợp thì chưa thuộc trường hợp này; Nghị định không đặt mốc \"03 năm liên tiếp\", và không đáp ứng yêu cầu nhiệm vụ không phải hình thức kỷ luật.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 51 khoản 1 điểm c",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 51",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q034",
+      "question": "Theo điểm a khoản 1 Điều 52, người đứng đầu đơn vị sự nghiệp công lập quyết định cho thôi việc đối với những ai?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cấp phó của mình, người đứng đầu và cấp phó đơn vị thuộc, viên chức không giữ chức vụ"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ viên chức không giữ chức vụ quản lý; cấp phó của mình do cơ quan quản lý quyết định"
+        },
+        {
+          "id": "C",
+          "text": "Mọi viên chức của đơn vị, kể cả chính người đứng đầu đơn vị sự nghiệp công lập đó"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức không giữ chức vụ và người đứng đầu đơn vị thuộc, trừ cấp phó của mình"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm a khoản 1 Điều 52: người đứng đầu đơn vị sự nghiệp công lập quyết định cho thôi việc \"đối với cấp phó của mình, người đứng đầu, cấp phó của người đứng đầu đơn vị thuộc, trực thuộc và viên chức không giữ chức vụ quản lý\". Riêng người đứng đầu đơn vị do người đứng đầu cơ quan quản lý đơn vị sự nghiệp quyết định (điểm b).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 1 điểm a",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q035",
+      "question": "Hiệu trưởng Trường THPT Võ Văn Kiệt (người đứng đầu đơn vị sự nghiệp công lập) có đơn xin thôi việc. Theo khoản 1 Điều 52, ai có thẩm quyền quyết định cho thôi việc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hội đồng trường của Trường THPT Võ Văn Kiệt"
+        },
+        {
+          "id": "B",
+          "text": "Phó Hiệu trưởng được giao phụ trách điều hành nhà trường"
+        },
+        {
+          "id": "C",
+          "text": "Người đứng đầu cơ quan quản lý đơn vị sự nghiệp"
+        },
+        {
+          "id": "D",
+          "text": "Tập thể lãnh đạo nhà trường bằng biểu quyết"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm b khoản 1 Điều 52: \"Người đứng đầu cơ quan quản lý đơn vị sự nghiệp quyết định cho thôi việc đối với viên chức là người đứng đầu đơn vị sự nghiệp công lập\". Hội đồng trường, cấp phó hay tập thể lãnh đạo nhà trường không có thẩm quyền này.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 1 điểm b",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q036",
+      "question": "Theo khoản 2 Điều 52, trường hợp thôi việc nào phải thành lập Hội đồng để đánh giá, xem xét trước khi cấp có thẩm quyền quyết định?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Viên chức bị kỷ luật bằng hình thức buộc thôi việc theo quy định"
+        },
+        {
+          "id": "B",
+          "text": "Đơn vị bị giải thể, viên chức không còn vị trí việc làm phù hợp"
+        },
+        {
+          "id": "C",
+          "text": "Viên chức đương nhiên bị buộc thôi việc theo bản án của Tòa án"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức không đáp ứng yêu cầu nhiệm vụ, không có vị trí thấp hơn để bố trí"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm c khoản 2 Điều 52: với trường hợp tại điểm c khoản 1 Điều 51 (không đáp ứng yêu cầu nhiệm vụ…), phải thành lập Hội đồng để đánh giá, xem xét kết quả theo dõi, đánh giá xếp loại và rà soát vị trí việc làm phù hợp. Kỷ luật buộc thôi việc: quyết định kỷ luật đồng thời là quyết định thôi việc; đương nhiên buộc thôi việc: ra quyết định ngay khi bản án có hiệu lực; giải thể: ra quyết định trong 15 ngày.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q037",
+      "question": "Viên chức bị kỷ luật bằng hình thức buộc thôi việc thì quyết định cho thôi việc được xử lý thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quyết định xử lý kỷ luật đồng thời là Quyết định cho thôi việc"
+        },
+        {
+          "id": "B",
+          "text": "Ban hành Quyết định cho thôi việc trong 10 ngày sau khi kỷ luật"
+        },
+        {
+          "id": "C",
+          "text": "Ban hành Quyết định cho thôi việc trong 15 ngày sau khi kỷ luật"
+        },
+        {
+          "id": "D",
+          "text": "Ban hành Quyết định cho thôi việc khi hết thời hạn khiếu nại"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm b khoản 2 Điều 52: \"Trường hợp bị kỷ luật buộc thôi việc ... thì Quyết định xử lý kỷ luật đồng thời là Quyết định cho thôi việc\", không phải ban hành thêm quyết định riêng. 10 ngày, 15 ngày là thời hạn của trường hợp tại điểm c, điểm d khoản 2.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2 điểm b",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q038",
+      "question": "Đối với viên chức đương nhiên bị buộc thôi việc, cấp có thẩm quyền ban hành Quyết định cho thôi việc vào thời điểm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong 10 ngày kể từ ngày Tòa án tuyên án sơ thẩm"
+        },
+        {
+          "id": "B",
+          "text": "Trong 15 ngày kể từ ngày bản án của Tòa án có hiệu lực"
+        },
+        {
+          "id": "C",
+          "text": "Ngay sau khi bản án, quyết định của Tòa án có hiệu lực"
+        },
+        {
+          "id": "D",
+          "text": "Sau khi viên chức chấp hành xong hình phạt của Tòa án"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm b khoản 2 Điều 52: \"Trường hợp đương nhiên bị buộc thôi việc ..., cấp có thẩm quyền cho thôi việc ban hành Quyết định cho thôi việc ngay sau khi bản án, quyết định của Tòa án có hiệu lực\". Không chờ thêm 10 hay 15 ngày, cũng không chờ chấp hành xong hình phạt.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2 điểm b",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q039",
+      "question": "Đối với viên chức không đáp ứng yêu cầu nhiệm vụ theo điểm c khoản 1 Điều 51, trong thời hạn bao nhiêu ngày kể từ ngày có kết quả theo dõi, đánh giá xếp loại thì phải quyết định thành lập Hội đồng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 ngày"
+        },
+        {
+          "id": "B",
+          "text": "10 ngày"
+        },
+        {
+          "id": "C",
+          "text": "05 ngày"
+        },
+        {
+          "id": "D",
+          "text": "30 ngày"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm c khoản 2 Điều 52: \"Trong thời hạn 10 ngày, kể từ ngày có kết quả theo dõi, đánh giá xếp loại của viên chức\", người đứng đầu đơn vị (hoặc người đứng đầu cơ quan quản lý nếu người bị xem xét là người đứng đầu đơn vị) quyết định thành lập Hội đồng. 15 ngày là thời hạn ra quyết định thôi việc khi giải thể, sắp xếp lại (điểm d).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2 điểm c",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q040",
+      "question": "Hội đồng được thành lập theo điểm c khoản 2 Điều 52 có nhiệm vụ gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tổ chức sát hạch lại chuyên môn, nghiệp vụ của viên chức và trực tiếp quyết định cho thôi việc"
+        },
+        {
+          "id": "B",
+          "text": "Bỏ phiếu kỷ luật viên chức và đề nghị áp dụng hình thức kỷ luật buộc thôi việc theo quy định"
+        },
+        {
+          "id": "C",
+          "text": "Xem xét kết quả đánh giá, rà soát vị trí việc làm phù hợp, trao đổi với viên chức và báo cáo"
+        },
+        {
+          "id": "D",
+          "text": "Xác minh đơn khiếu nại của viên chức về kết quả xếp loại và kết luận nội dung khiếu nại"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm c khoản 2 Điều 52: Hội đồng \"đánh giá, xem xét cụ thể về kết quả theo dõi, đánh giá xếp loại của viên chức; rà soát vị trí việc làm phù hợp với năng lực, trình độ của viên chức; trao đổi cụ thể với viên chức và báo cáo người đứng đầu cơ quan có thẩm quyền xem xét, quyết định cho thôi việc\". Hội đồng không trực tiếp quyết định thôi việc và không phải hội đồng kỷ luật.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2 điểm c",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q041",
+      "question": "Trường hợp người bị xem xét theo điểm c khoản 1 Điều 51 là người đứng đầu đơn vị sự nghiệp công lập thì ai quyết định thành lập Hội đồng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người đứng đầu cơ quan quản lý đơn vị sự nghiệp"
+        },
+        {
+          "id": "B",
+          "text": "Cấp phó thường trực của người đứng đầu đơn vị"
+        },
+        {
+          "id": "C",
+          "text": "Tập thể lãnh đạo đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "D",
+          "text": "Chủ tịch công đoàn cơ sở của đơn vị sự nghiệp công lập"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm c khoản 2 Điều 52: người đứng đầu đơn vị sự nghiệp \"hoặc người đứng đầu cơ quan quản lý đơn vị sự nghiệp (đối với trường hợp người bị xem xét là người đứng đầu đơn vị sự nghiệp)\" quyết định thành lập Hội đồng.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2 điểm c",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q042",
+      "question": "Trường hợp viên chức không còn vị trí việc làm phù hợp do đơn vị bị giải thể hoặc sắp xếp, tổ chức lại, người đứng đầu cơ quan có thẩm quyền phải ra Quyết định cho thôi việc trong thời hạn bao lâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15 ngày"
+        },
+        {
+          "id": "B",
+          "text": "10 ngày"
+        },
+        {
+          "id": "C",
+          "text": "30 ngày"
+        },
+        {
+          "id": "D",
+          "text": "45 ngày"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm d khoản 2 Điều 52: \"trong thời hạn 15 ngày, kể từ ngày cơ quan, tổ chức, đơn vị bị giải thể hoặc sắp xếp, tổ chức lại ... mà không còn vị trí việc làm phù hợp, người đứng đầu cơ quan có thẩm quyền ra Quyết định cho thôi việc\". 10 ngày là thời hạn thành lập Hội đồng (điểm c).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2 điểm d",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q043",
+      "question": "Theo quyết định của cấp có thẩm quyền, Trường THPT A được sáp nhập vào Trường THPT B; vị trí việc làm của chị M ở Trường THPT A không còn vị trí phù hợp tại trường mới. Theo Điều 52, việc giải quyết thôi việc cho chị M thực hiện thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thành lập Hội đồng trong 10 ngày để đánh giá, xếp loại chị M rồi mới xem xét cho thôi việc"
+        },
+        {
+          "id": "B",
+          "text": "Thực hiện theo pháp luật lao động như trường hợp chấm dứt hợp đồng thông thường của chị M"
+        },
+        {
+          "id": "C",
+          "text": "Trong 15 ngày kể từ ngày sắp xếp, người có thẩm quyền ra Quyết định cho thôi việc"
+        },
+        {
+          "id": "D",
+          "text": "Trong 30 ngày kể từ ngày sắp xếp, Hiệu trưởng Trường THPT B ra Quyết định cho thôi việc"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm d khoản 1 Điều 51 và điểm d khoản 2 Điều 52: do sắp xếp, tổ chức lại mà không còn vị trí việc làm phù hợp thì \"trong thời hạn 15 ngày ... người đứng đầu cơ quan có thẩm quyền ra Quyết định cho thôi việc\". Thành lập Hội đồng trong 10 ngày chỉ áp dụng với viên chức không đáp ứng yêu cầu nhiệm vụ (điểm c).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 2 điểm d",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q044",
+      "question": "Anh V, viên chức Trường THPT Võ Văn Kiệt, thuộc trường hợp được thôi việc nhưng đến thời điểm thôi việc vẫn chưa thanh toán khoản tạm ứng cá nhân với nhà trường. Theo khoản 3 Điều 52, nhận định nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chưa ban hành quyết định thôi việc cho đến khi anh V thanh toán xong khoản tạm ứng"
+        },
+        {
+          "id": "B",
+          "text": "Vẫn cho thôi việc, hưởng đủ chế độ; khoản tạm ứng được trừ vào tiền trợ cấp thôi việc"
+        },
+        {
+          "id": "C",
+          "text": "Bị xử lý kỷ luật buộc thôi việc và phải hoàn trả gấp đôi khoản tạm ứng chưa thanh toán cho trường"
+        },
+        {
+          "id": "D",
+          "text": "Vẫn có quyết định thôi việc nhưng không giải quyết chế độ thôi việc, trợ cấp thất nghiệp"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 3 Điều 52: viên chức phải thanh toán các khoản tiền, tài sản thuộc trách nhiệm cá nhân trước khi thôi việc; nếu không hoàn thành thì \"cấp có thẩm quyền vẫn ban hành quyết định cho thôi việc nhưng không giải quyết chế độ thôi việc, chế độ trợ cấp mất việc làm, chế độ trợ cấp thất nghiệp\"; khoản chưa thanh toán xử lý theo quy định của pháp luật.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 52 khoản 3",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 52",
+      "compare": [
+        "thoi-viec-thu-tuc"
+      ]
+    },
+    {
+      "id": "c01b-p6-q045",
+      "question": "Theo Điều 53, viên chức thôi việc được hưởng trợ cấp thôi việc, trợ cấp thất nghiệp theo quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mức cụ thể do Nghị định 259 quy định theo số năm công tác của viên chức"
+        },
+        {
+          "id": "B",
+          "text": "Quy chế chi tiêu nội bộ của đơn vị sự nghiệp công lập nơi viên chức đang làm việc"
+        },
+        {
+          "id": "C",
+          "text": "Pháp luật về cán bộ, công chức và pháp luật về ngân sách nhà nước hiện hành"
+        },
+        {
+          "id": "D",
+          "text": "Pháp luật lao động, pháp luật về bảo hiểm xã hội và quy định khác có liên quan"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 1 Điều 53: viên chức \"được hưởng trợ cấp thôi việc, trợ cấp thất nghiệp theo quy định của pháp luật lao động, pháp luật về bảo hiểm xã hội và quy định khác của pháp luật có liên quan\"; khoản 2: mức trợ cấp, cách tính, tiền lương làm căn cứ cũng theo các pháp luật này. Nghị định 259 không tự quy định mức trợ cấp.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 1, khoản 2",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q046",
+      "question": "Theo khoản 3 Điều 53, viên chức nào sau đây KHÔNG được hưởng trợ cấp thôi việc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Viên chức thôi việc do đơn vị bị giải thể theo quyết định"
+        },
+        {
+          "id": "B",
+          "text": "Viên chức bị xử lý kỷ luật bằng hình thức buộc thôi việc"
+        },
+        {
+          "id": "C",
+          "text": "Viên chức thôi việc do sắp xếp lại, không còn vị trí phù hợp"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức thôi việc theo nguyện vọng, đã phục vụ đủ cam kết"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 3 Điều 53: không được hưởng trợ cấp thôi việc gồm viên chức bị kỷ luật buộc thôi việc; chưa phục vụ đủ thời gian theo cam kết; các trường hợp theo thỏa thuận trong hợp đồng; các trường hợp khác theo pháp luật lao động và pháp luật về ngành, lĩnh vực. Thôi việc do giải thể, sắp xếp lại hay theo nguyện vọng khi đã đủ cam kết không có trong danh sách này.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 3 điểm a",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q047",
+      "question": "Cô H được Trường THPT Võ Văn Kiệt cử đi học thạc sĩ với cam kết phục vụ tại trường 05 năm sau khi tốt nghiệp; mới được 02 năm, cô H xin thôi việc. Theo khoản 3 Điều 53, việc hưởng trợ cấp thôi việc của cô H thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Được hưởng trợ cấp thôi việc tương ứng với 02 năm đã làm việc sau khi tốt nghiệp"
+        },
+        {
+          "id": "B",
+          "text": "Được hưởng 50% mức trợ cấp thôi việc vì đã thực hiện được một phần cam kết"
+        },
+        {
+          "id": "C",
+          "text": "Không được hưởng trợ cấp thôi việc vì chưa phục vụ đủ thời gian theo cam kết"
+        },
+        {
+          "id": "D",
+          "text": "Được hưởng đủ trợ cấp thôi việc nếu đã đền bù xong chi phí đào tạo thạc sĩ"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm b khoản 3 Điều 53: \"Viên chức chưa phục vụ đủ thời gian theo cam kết\" thuộc trường hợp không được hưởng trợ cấp thôi việc. Nghị định không có quy định hưởng một phần hay được hưởng lại sau khi đền bù chi phí đào tạo.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 3 điểm b",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q048",
+      "question": "Ngoài viên chức bị kỷ luật buộc thôi việc và viên chức chưa phục vụ đủ thời gian theo cam kết, khoản 3 Điều 53 còn nêu trường hợp nào không được hưởng trợ cấp thôi việc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Viên chức có thời gian công tác dưới 05 năm liên tục"
+        },
+        {
+          "id": "B",
+          "text": "Các trường hợp theo thỏa thuận trong hợp đồng"
+        },
+        {
+          "id": "C",
+          "text": "Viên chức thôi việc khi đơn vị bị giải thể"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức thôi việc theo nguyện vọng cá nhân"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 3 Điều 53 nêu 4 trường hợp không được hưởng trợ cấp thôi việc: a) bị kỷ luật buộc thôi việc; b) chưa phục vụ đủ thời gian theo cam kết; c) \"các trường hợp theo thỏa thuận trong hợp đồng\"; d) các trường hợp khác theo pháp luật lao động và pháp luật về ngành, lĩnh vực. Thời gian công tác dưới 05 năm, giải thể hay thôi việc theo nguyện vọng không được nêu.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 3 điểm c",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q049",
+      "question": "Đối với đơn vị sự nghiệp công lập nhóm 1 và nhóm 2, kinh phí chi trả trợ cấp thôi việc cho viên chức được lấy từ nguồn nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguồn kinh phí chi thường xuyên do Nhà nước cấp"
+        },
+        {
+          "id": "B",
+          "text": "Nguồn ngân sách nhà nước cấp bổ sung riêng"
+        },
+        {
+          "id": "C",
+          "text": "Nguồn thu phí được để lại của cơ quan quản lý"
+        },
+        {
+          "id": "D",
+          "text": "Nguồn kinh phí tự bảo đảm của đơn vị"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm a khoản 4 Điều 53: với đơn vị nhóm 1 và nhóm 2, \"nguồn kinh phí chi trả trợ cấp thôi việc được lấy từ nguồn kinh phí tự bảo đảm của đơn vị\". Nguồn thu hoạt động sự nghiệp và ngân sách hỗ trợ tự chủ (nếu có) áp dụng cho nhóm 3; nguồn chi thường xuyên áp dụng cho nhóm 4.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 4 điểm a",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q050",
+      "question": "Theo khoản 4 Điều 53, nguồn chi trả trợ cấp thôi việc của đơn vị sự nghiệp công lập nhóm 3 được lấy từ đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguồn kinh phí tự bảo đảm của đơn vị theo cơ chế tự chủ của đơn vị sự nghiệp"
+        },
+        {
+          "id": "B",
+          "text": "Nguồn thu hoạt động sự nghiệp, ngân sách nhà nước hỗ trợ thực hiện tự chủ (nếu có)"
+        },
+        {
+          "id": "C",
+          "text": "Nguồn kinh phí chi thường xuyên theo cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "D",
+          "text": "Quỹ bảo hiểm thất nghiệp do tổ chức bảo hiểm xã hội chi trả cho người lao động"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm b khoản 4 Điều 53: đơn vị nhóm 3 lấy \"từ nguồn thu hoạt động sự nghiệp, nguồn ngân sách nhà nước cấp hỗ trợ thực hiện cơ chế tự chủ tài chính (nếu có)\". Nguồn tự bảo đảm là của nhóm 1, nhóm 2; nguồn chi thường xuyên là của nhóm 4.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 4 điểm b",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q051",
+      "question": "Trường THPT Võ Văn Kiệt là đơn vị sự nghiệp công lập do Nhà nước bảo đảm chi thường xuyên (đơn vị nhóm 4). Một viên chức của trường thôi việc và được hưởng trợ cấp thôi việc. Kinh phí chi trả lấy từ nguồn nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguồn kinh phí tự bảo đảm của nhà trường theo cơ chế tự chủ"
+        },
+        {
+          "id": "B",
+          "text": "Nguồn thu hoạt động sự nghiệp của nhà trường trong năm"
+        },
+        {
+          "id": "C",
+          "text": "Quỹ bảo hiểm thất nghiệp do tổ chức bảo hiểm xã hội quản lý"
+        },
+        {
+          "id": "D",
+          "text": "Nguồn kinh phí chi thường xuyên theo pháp luật về tự chủ tài chính"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm c khoản 4 Điều 53: với đơn vị nhóm 4, \"nguồn kinh phí chi trả được lấy từ nguồn kinh phí chi thường xuyên theo quy định của pháp luật về cơ chế tự chủ tài chính của đơn vị sự nghiệp công lập\". Nguồn tự bảo đảm thuộc nhóm 1–2, nguồn thu hoạt động sự nghiệp thuộc nhóm 3.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 4 điểm c",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q052",
+      "question": "Việc tính thời gian viên chức đã làm việc trước đó tại cơ quan, tổ chức, đơn vị khác trong hệ thống chính trị để chi trả trợ cấp thôi việc, trợ cấp thất nghiệp thực hiện theo căn cứ nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quyết định của cơ quan quản lý viên chức cấp tỉnh trong từng trường hợp cụ thể"
+        },
+        {
+          "id": "B",
+          "text": "Không được tính, chỉ tính thời gian làm việc tại đơn vị đang quản lý viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Được tính toàn bộ và do nơi làm việc trước đó chi trả phần thời gian tương ứng"
+        },
+        {
+          "id": "D",
+          "text": "Quy định của pháp luật và thỏa thuận giữa đơn vị sự nghiệp với người lao động"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 5 Điều 53: việc tính thời gian trước đó tại các cơ quan, tổ chức, đơn vị khác trong hệ thống chính trị (nếu có) để chi trả trợ cấp \"thực hiện theo quy định của pháp luật và theo thỏa thuận giữa đơn vị sự nghiệp công lập và người lao động\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 5",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q053",
+      "question": "Theo khoản 6 Điều 53, viên chức thôi việc được xác nhận nội dung nào theo quy định của pháp luật?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thời gian giữ bậc nghề nghiệp"
+        },
+        {
+          "id": "B",
+          "text": "Thời gian hưởng phụ cấp thâm niên nghề"
+        },
+        {
+          "id": "C",
+          "text": "Thời gian có đóng bảo hiểm xã hội"
+        },
+        {
+          "id": "D",
+          "text": "Thời gian giữ chức vụ quản lý"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 6 Điều 53: \"Viên chức thôi việc được xác nhận thời gian có đóng bảo hiểm xã hội theo quy định của pháp luật\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 53 khoản 6",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 53",
+      "compare": [
+        "tro-cap-thoi-viec"
+      ]
+    },
+    {
+      "id": "c01b-p6-q054",
+      "question": "Theo khoản 1 Điều 54, tuổi nghỉ hưu của viên chức được thực hiện theo quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuổi nghỉ hưu riêng do Luật Viên chức quy định cho từng bậc"
+        },
+        {
+          "id": "B",
+          "text": "Tuổi nghỉ hưu của người lao động theo pháp luật lao động"
+        },
+        {
+          "id": "C",
+          "text": "Tuổi nghỉ hưu của cán bộ, công chức theo pháp luật công vụ"
+        },
+        {
+          "id": "D",
+          "text": "Quyết định của người đứng đầu đơn vị theo nhu cầu công việc"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 1 Điều 54: \"Tuổi nghỉ hưu của viên chức được thực hiện theo tuổi nghỉ hưu đối với người lao động theo quy định của pháp luật lao động\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 1",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q055",
+      "question": "Thời điểm nghỉ hưu của viên chức được xác định là ngày nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngày viên chức đủ tuổi nghỉ hưu theo quy định của pháp luật"
+        },
+        {
+          "id": "B",
+          "text": "Ngày 01 của tháng liền kề sau tháng viên chức đủ tuổi nghỉ hưu"
+        },
+        {
+          "id": "C",
+          "text": "Ngày cuối cùng của tháng viên chức đủ tuổi nghỉ hưu theo luật"
+        },
+        {
+          "id": "D",
+          "text": "Ngày 01 của tháng thứ ba sau tháng viên chức đủ tuổi nghỉ hưu"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 1 Điều 54: \"Thời điểm nghỉ hưu là ngày 01 của tháng liền kề sau tháng viên chức đủ tuổi nghỉ hưu theo quy định\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 1",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q056",
+      "question": "Thầy C, viên chức Trường THPT Võ Văn Kiệt, đủ tuổi nghỉ hưu theo quy định vào ngày 15/3/2027 và không có lý do để lùi thời điểm nghỉ hưu. Thời điểm nghỉ hưu của thầy C là ngày nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "15/3/2027"
+        },
+        {
+          "id": "B",
+          "text": "01/3/2027"
+        },
+        {
+          "id": "C",
+          "text": "01/4/2027"
+        },
+        {
+          "id": "D",
+          "text": "16/3/2027"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 1 Điều 54: thời điểm nghỉ hưu là ngày 01 của tháng liền kề sau tháng đủ tuổi nghỉ hưu. Thầy C đủ tuổi trong tháng 3/2027 nên thời điểm nghỉ hưu là 01/4/2027, không phải ngày đủ tuổi hay ngày đầu tháng đủ tuổi.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 1",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q057",
+      "question": "Thời điểm nghỉ hưu của viên chức trùng với ngày nghỉ Tết Nguyên đán thì được tính lùi lại tối đa bao lâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không quá 03 tháng"
+        },
+        {
+          "id": "B",
+          "text": "Không quá 06 tháng"
+        },
+        {
+          "id": "C",
+          "text": "Không quá 15 ngày"
+        },
+        {
+          "id": "D",
+          "text": "Không quá 01 tháng"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm a khoản 2 Điều 54: lùi \"không quá 01 tháng\" khi thời điểm nghỉ hưu trùng ngày nghỉ Tết Nguyên đán; có vợ hoặc chồng, bố, mẹ (vợ hoặc chồng), con từ trần, bị Tòa án tuyên bố mất tích; bản thân và gia đình bị thiệt hại do thiên tai, địch họa, hỏa hoạn. 03 tháng: bệnh nặng, tai nạn; 06 tháng: bệnh cần chữa trị dài ngày.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 2 điểm a",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q058",
+      "question": "Viên chức đang điều trị bệnh thuộc danh mục bệnh cần chữa trị dài ngày do Bộ Y tế ban hành, có giấy xác nhận của bệnh viện, được lùi thời điểm nghỉ hưu không quá bao lâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "06 tháng"
+        },
+        {
+          "id": "B",
+          "text": "03 tháng"
+        },
+        {
+          "id": "C",
+          "text": "01 tháng"
+        },
+        {
+          "id": "D",
+          "text": "12 tháng"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm c khoản 2 Điều 54: \"Không quá 06 tháng đối với trường hợp đang điều trị bệnh thuộc danh mục bệnh cần chữa trị dài ngày do Bộ Y tế ban hành, có giấy xác nhận của bệnh viện\". Bệnh nặng hoặc tai nạn có giấy xác nhận của bệnh viện chỉ được lùi không quá 03 tháng (điểm b).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 2 điểm c",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q059",
+      "question": "Sắp đến thời điểm nghỉ hưu, cô D (viên chức Trường THPT Võ Văn Kiệt) bị tai nạn có giấy xác nhận của bệnh viện, đồng thời mẹ ruột của cô từ trần. Cô D có nguyện vọng lùi thời điểm nghỉ hưu. Theo Điều 54, cô D được lùi thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Được cộng dồn thời gian lùi của hai trường hợp, tức là lùi không quá 04 tháng"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ áp dụng trường hợp phát sinh trước, tức lùi không quá 01 tháng"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ áp dụng một trường hợp có thời gian lùi nhiều nhất, tức không quá 03 tháng"
+        },
+        {
+          "id": "D",
+          "text": "Được lùi không quá 06 tháng vì cùng lúc thuộc nhiều trường hợp"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm a, b khoản 2 Điều 54: bố, mẹ từ trần được lùi không quá 01 tháng; bị tai nạn có giấy xác nhận của bệnh viện được lùi không quá 03 tháng. Khoản 3: thuộc nhiều trường hợp \"thì chỉ được thực hiện đối với một trường hợp có thời gian lùi thời điểm nghỉ hưu nhiều nhất\" → không quá 03 tháng, không cộng dồn.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 2, khoản 3",
+      "level": "van-dung",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q060",
+      "question": "Theo khoản 3 Điều 54, nhận định nào đúng về thẩm quyền quyết định lùi thời điểm nghỉ hưu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Người đứng đầu cơ quan, đơn vị quản lý viên chức quyết định, trừ khi viên chức không muốn lùi"
+        },
+        {
+          "id": "B",
+          "text": "Tổ chức bảo hiểm xã hội quyết định căn cứ giấy xác nhận của bệnh viện và hồ sơ của viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Người đứng đầu quyết định lùi trong mọi trường hợp, kể cả khi viên chức không có nguyện vọng lùi"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức tự quyết định việc lùi, chỉ cần thông báo bằng văn bản cho đơn vị trước 03 tháng"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 3 Điều 54: \"Người đứng đầu cơ quan, đơn vị có thẩm quyền quản lý viên chức quyết định việc lùi thời điểm nghỉ hưu ..., trừ trường hợp viên chức không có nguyện vọng lùi thời điểm nghỉ hưu\". Tổ chức bảo hiểm xã hội chỉ phối hợp giải quyết chế độ sau khi có quyết định nghỉ hưu (điểm b khoản 5).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 3",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q061",
+      "question": "Trước bao lâu tính đến thời điểm nghỉ hưu, đơn vị sự nghiệp công lập phải ra thông báo bằng văn bản về thời điểm nghỉ hưu để viên chức biết và chuẩn bị người thay thế?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trước 03 tháng"
+        },
+        {
+          "id": "B",
+          "text": "Trước 06 tháng"
+        },
+        {
+          "id": "C",
+          "text": "Trước 12 tháng"
+        },
+        {
+          "id": "D",
+          "text": "Trước 01 tháng"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 4 Điều 54: \"Trước 06 tháng tính đến thời điểm nghỉ hưu, đơn vị sự nghiệp công lập ra thông báo bằng văn bản về thời điểm nghỉ hưu\". 03 tháng là mốc ra quyết định nghỉ hưu (điểm a khoản 5).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 4",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q062",
+      "question": "Theo điểm d khoản 5 Điều 54, viên chức được nghỉ hưu và hưởng chế độ bảo hiểm xã hội kể từ thời điểm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngày ký quyết định nghỉ hưu của cơ quan có thẩm quyền"
+        },
+        {
+          "id": "B",
+          "text": "Ngày hoàn thành bàn giao hồ sơ, tài liệu và công việc"
+        },
+        {
+          "id": "C",
+          "text": "Ngày viên chức đủ tuổi nghỉ hưu theo pháp luật lao động"
+        },
+        {
+          "id": "D",
+          "text": "Thời điểm nghỉ hưu ghi trong quyết định nghỉ hưu"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm d khoản 5 Điều 54: \"Kể từ thời điểm nghỉ hưu ghi trong quyết định nghỉ hưu, viên chức được nghỉ hưu và hưởng chế độ bảo hiểm xã hội theo quy định\". Đó là ngày 01 của tháng liền kề sau tháng đủ tuổi (hoặc thời điểm đã được lùi), không phải ngày ký quyết định hay ngày đủ tuổi.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 5 điểm d",
+      "level": "nho",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p6-q063",
+      "question": "Theo Điều 54, trình tự nào sau đây đúng với các mốc thời gian trước thời điểm nghỉ hưu của viên chức?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thông báo trước 06 tháng → quyết định nghỉ hưu trước 03 tháng → bàn giao trước ít nhất 03 ngày làm việc"
+        },
+        {
+          "id": "B",
+          "text": "Quyết định nghỉ hưu trước 06 tháng → thông báo trước 03 tháng → bàn giao trước ít nhất 03 ngày làm việc"
+        },
+        {
+          "id": "C",
+          "text": "Thông báo trước 06 tháng → quyết định nghỉ hưu trước 03 tháng → bàn giao trước ít nhất 05 ngày làm việc"
+        },
+        {
+          "id": "D",
+          "text": "Thông báo trước 03 tháng → quyết định nghỉ hưu trước 01 tháng → bàn giao trước ít nhất 03 ngày làm việc"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 4 Điều 54: đơn vị thông báo bằng văn bản trước 06 tháng; điểm a khoản 5: cơ quan có thẩm quyền ra quyết định nghỉ hưu trước 03 tháng; điểm c khoản 5: viên chức bàn giao hồ sơ, tài liệu, công việc \"ít nhất trước 03 ngày làm việc tính đến thời điểm nghỉ hưu\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 54 khoản 4, khoản 5 điểm a, điểm c",
+      "level": "hieu",
+      "part": 6,
+      "article": "Điều 54",
+      "compare": [
+        "nghi-huu-moc",
+        "lui-nghi-huu"
+      ]
+    },
+    {
+      "id": "c01b-p7-q001",
+      "question": "Theo khoản 2 Điều 55, chủ thể nào ban hành quy tắc ứng xử của viên chức thuộc ngành, lĩnh vực quản lý (nếu có)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ủy ban nhân dân cấp tỉnh"
+        },
+        {
+          "id": "B",
+          "text": "Đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "C",
+          "text": "Bộ, cơ quan ngang bộ"
+        },
+        {
+          "id": "D",
+          "text": "Cơ quan quản lý viên chức"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm b khoản 2 Điều 55: \"Bộ, cơ quan ngang bộ ban hành quy tắc ứng xử của viên chức thuộc ngành, lĩnh vực quản lý (nếu có)\". UBND cấp tỉnh cùng bộ ban hành quy hoạch, kế hoạch phát triển đội ngũ (điểm a); cơ quan quản lý viên chức ban hành văn bản quản lý đội ngũ (điểm c).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 2 điểm b",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q002",
+      "question": "Theo khoản 2 Điều 55, những chủ thể nào ban hành quy hoạch, kế hoạch xây dựng, phát triển đội ngũ viên chức thuộc ngành, lĩnh vực, phạm vi quản lý?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ Nội vụ và Sở Nội vụ các tỉnh, thành phố"
+        },
+        {
+          "id": "B",
+          "text": "Đơn vị sự nghiệp công lập và cơ quan quản lý trực tiếp"
+        },
+        {
+          "id": "C",
+          "text": "Chính phủ, Thủ tướng Chính phủ và Bộ Nội vụ"
+        },
+        {
+          "id": "D",
+          "text": "Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm a khoản 2 Điều 55: \"Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh ban hành quy hoạch, kế hoạch xây dựng, phát triển đội ngũ viên chức thuộc ngành, lĩnh vực, phạm vi quản lý\", phù hợp Luật Viên chức, Nghị định 259 và đặc thù ngành, địa phương.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 2 điểm a",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q003",
+      "question": "Cơ quan có thẩm quyền quản lý viên chức ban hành văn bản quản lý đội ngũ viên chức theo thẩm quyền phải bảo đảm phù hợp với những quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luật Viên chức, Nghị định 259 và quy chế nội bộ do đơn vị sự nghiệp công lập ban hành"
+        },
+        {
+          "id": "B",
+          "text": "Luật Viên chức, Nghị định 259 và quy định của bộ quản lý ngành, lĩnh vực"
+        },
+        {
+          "id": "C",
+          "text": "Luật Cán bộ, công chức, Nghị định 259 và hướng dẫn của Sở Nội vụ"
+        },
+        {
+          "id": "D",
+          "text": "Bộ luật Lao động, Nghị định 259 và quyết định của UBND cấp tỉnh"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm c khoản 2 Điều 55: cơ quan có thẩm quyền quản lý viên chức ban hành văn bản quản lý đội ngũ viên chức theo thẩm quyền, \"bảo đảm phù hợp với quy định của Luật Viên chức số 129/2025/QH15, quy định của Nghị định này và quy định của bộ, cơ quan ngang bộ quản lý ngành, lĩnh vực\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 2 điểm c",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q004",
+      "question": "Hiệu trưởng Trường THPT Võ Văn Kiệt được cấp có thẩm quyền phân cấp một số thẩm quyền quản lý viên chức. Theo khoản 3 Điều 55, Hiệu trưởng có được ủy quyền cho người khác thực hiện các thẩm quyền này không?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không được ủy quyền vì thẩm quyền đã được phân cấp thì không được giao tiếp cho người khác"
+        },
+        {
+          "id": "B",
+          "text": "Được ủy quyền toàn bộ, kể cả những nội dung pháp luật không cho phép ủy quyền"
+        },
+        {
+          "id": "C",
+          "text": "Được ủy quyền theo quy định của pháp luật, trừ nội dung pháp luật không cho phép ủy quyền"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ được ủy quyền khi có văn bản đồng ý của Bộ Nội vụ cho từng nội dung ủy quyền"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 3 Điều 55: cơ quan, tổ chức, cá nhân được giao thẩm quyền tuyển dụng, sử dụng, quản lý viên chức \"(bao gồm cả cơ quan, tổ chức, cá nhân được phân cấp thẩm quyền) thì có quyền ủy quyền cho cơ quan, tổ chức, cá nhân khác thực hiện\"; \"không thực hiện ủy quyền đối với những nội dung quy định của pháp luật không cho phép ủy quyền\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 3",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q005",
+      "question": "Theo khoản 1 Điều 55, việc xây dựng, duy trì, cập nhật, phát triển hệ thống thông tin quản lý viên chức gắn với nội dung quản lý nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thanh tra, kiểm tra việc thực hiện hoạt động nghề nghiệp của viên chức"
+        },
+        {
+          "id": "B",
+          "text": "Ứng dụng khoa học, công nghệ, chuyển đổi số trong quản lý viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng, quản lý vị trí việc làm và biên chế viên chức theo thẩm quyền"
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng, phân công, bố trí, kiểm tra, đánh giá viên chức hằng năm"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm g khoản 1 Điều 55: \"Thực hiện ứng dụng khoa học, công nghệ, chuyển đổi số trong quản lý viên chức; xây dựng, duy trì, cập nhật, phát triển hệ thống thông tin quản lý viên chức thuộc phạm vi quản lý\". Thanh tra, kiểm tra là điểm e; vị trí việc làm là điểm b, c; sử dụng, đánh giá là điểm đ.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 1 điểm g",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q006",
+      "question": "Theo khoản 1 Điều 55, nội dung nào sau đây KHÔNG thuộc nội dung quản lý nhà nước về viên chức?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuyển dụng, tiếp nhận vào làm viên chức; quy hoạch, bổ nhiệm"
+        },
+        {
+          "id": "B",
+          "text": "Thanh tra, kiểm tra việc thực hiện hoạt động nghề nghiệp"
+        },
+        {
+          "id": "C",
+          "text": "Quyết định mức thu học phí đối với học sinh trường công lập"
+        },
+        {
+          "id": "D",
+          "text": "Đào tạo, bồi dưỡng, thi đua, khen thưởng đối với viên chức"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 1 Điều 55 liệt kê nội dung quản lý nhà nước về viên chức: văn bản quy phạm pháp luật; vị trí việc làm, biên chế; tuyển dụng, bổ nhiệm, kỷ luật…; sử dụng, đánh giá, đào tạo, khen thưởng, tiền lương, thôi việc, nghỉ hưu; thanh tra, kiểm tra, khiếu nại, tố cáo; chuyển đổi số; nội dung khác trong công tác cán bộ. Học phí không phải nội dung quản lý viên chức.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 1",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q007",
+      "question": "Theo điểm c khoản 1 Điều 55, ngoài quản lý, sử dụng biên chế viên chức theo thẩm quyền, nội dung quản lý này còn gồm việc gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phê duyệt quỹ tiền lương và mức thu nhập tăng thêm của từng viên chức trong đơn vị"
+        },
+        {
+          "id": "B",
+          "text": "Phê duyệt danh sách viên chức được nâng bậc lương trước thời hạn"
+        },
+        {
+          "id": "C",
+          "text": "Phê duyệt, điều chỉnh vị trí việc làm và tỷ lệ viên chức theo bậc nghề nghiệp"
+        },
+        {
+          "id": "D",
+          "text": "Phê duyệt kế hoạch tài chính và phương án tự chủ của đơn vị sự nghiệp"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm c khoản 1 Điều 55: \"Quản lý, sử dụng biên chế viên chức theo thẩm quyền; phê duyệt, điều chỉnh vị trí việc làm và tỷ lệ viên chức bố trí theo bậc nghề nghiệp của vị trí việc làm tại đơn vị sự nghiệp công lập theo quy định\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 1 điểm c",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q008",
+      "question": "Nội dung nào sau đây thuộc điểm d khoản 1 Điều 55 — nhóm nội dung mà bộ, Ủy ban nhân dân cấp tỉnh được phân cấp cho cấp khác thực hiện?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thay đổi bậc nghề nghiệp của vị trí việc làm đối với viên chức"
+        },
+        {
+          "id": "B",
+          "text": "Đào tạo, bồi dưỡng, thi đua, khen thưởng đối với viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Thực hiện chế độ tiền lương, cho thôi việc, nghỉ hưu"
+        },
+        {
+          "id": "D",
+          "text": "Xây dựng hệ thống thông tin quản lý viên chức thuộc phạm vi quản lý"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm d khoản 1 Điều 55 gồm: tuyển dụng, tiếp nhận; quy hoạch, bổ nhiệm, bổ nhiệm lại, kéo dài; điều động, luân chuyển, biệt phái; tạm đình chỉ, cho thôi giữ chức vụ, từ chức, miễn nhiệm, kỷ luật; thay đổi vị trí việc làm, thay đổi bậc nghề nghiệp… Đào tạo, khen thưởng, tiền lương, thôi việc, nghỉ hưu thuộc điểm đ; hệ thống thông tin thuộc điểm g. Điều 57, Điều 58 cho phép phân cấp các nội dung tại điểm d.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 55 khoản 1 điểm d",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 55",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q009",
+      "question": "Theo Điều 56, cơ quan nào ban hành quy chế, nội quy tổ chức thi tuyển, xét tuyển viên chức?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ Tư pháp"
+        },
+        {
+          "id": "B",
+          "text": "Bộ Tài chính"
+        },
+        {
+          "id": "C",
+          "text": "Chính phủ"
+        },
+        {
+          "id": "D",
+          "text": "Bộ Nội vụ"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 3 Điều 56: Bộ Nội vụ \"hướng dẫn, kiểm tra việc chấp hành các quy định của pháp luật về vị trí việc làm viên chức; ban hành quy chế, nội quy tổ chức thi tuyển, xét tuyển viên chức\". Bộ Nội vụ chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về viên chức.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 56 khoản 3",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 56",
+      "compare": [
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q010",
+      "question": "Theo Điều 56, Bộ Nội vụ chủ trì nhiệm vụ nào liên quan đến dữ liệu hồ sơ điện tử của viên chức?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trực tiếp lưu giữ hồ sơ giấy của toàn bộ viên chức trong cả nước thay các đơn vị"
+        },
+        {
+          "id": "B",
+          "text": "Cấp mã số định danh riêng cho viên chức để thay thế thẻ căn cước khi làm thủ tục"
+        },
+        {
+          "id": "C",
+          "text": "Xây dựng, quản lý, khai thác dữ liệu; đồng bộ vào Cơ sở dữ liệu quốc gia về CBCCVC"
+        },
+        {
+          "id": "D",
+          "text": "Giao từng đơn vị tự xây dựng phần mềm riêng, không cần đồng bộ dữ liệu về trung ương"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 4 Điều 56: Bộ Nội vụ chủ trì, phối hợp với các bộ quản lý ngành, lĩnh vực, UBND cấp tỉnh \"xây dựng, quản lý, khai thác sử dụng dữ liệu hồ sơ điện tử của viên chức ...; cập nhật, đồng bộ dữ liệu, hồ sơ điện tử viên chức vào Cơ sở dữ liệu quốc gia về cán bộ, công chức, viên chức\". Hồ sơ của viên chức do đơn vị sự nghiệp lưu giữ (điểm b khoản 1 Điều 60).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 56 khoản 4",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 56",
+      "compare": [
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q011",
+      "question": "Theo khoản 2 Điều 57, bộ, cơ quan ngang bộ được phân cấp việc thực hiện nhóm nội dung quản lý viên chức nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuyển dụng, bổ nhiệm, điều động, biệt phái, kỷ luật… (điểm d khoản 1 Điều 55)"
+        },
+        {
+          "id": "B",
+          "text": "Ban hành văn bản quy phạm pháp luật về viên chức (điểm a khoản 1 Điều 55)"
+        },
+        {
+          "id": "C",
+          "text": "Thanh tra, giải quyết khiếu nại, tố cáo về viên chức (điểm e khoản 1 Điều 55)"
+        },
+        {
+          "id": "D",
+          "text": "Xây dựng hệ thống thông tin quản lý viên chức (điểm g khoản 1 Điều 55)"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 2 Điều 57: bộ, cơ quan ngang bộ \"phân cấp việc thực hiện các nội dung quy định tại điểm d khoản 1 Điều 55\" (tuyển dụng, bổ nhiệm, điều động, biệt phái, kỷ luật, thay đổi vị trí việc làm, bậc nghề nghiệp…), trừ nội dung thuộc thẩm quyền của cơ quan quản lý đơn vị sự nghiệp hoặc của đơn vị sự nghiệp.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 57 khoản 2",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 57",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q012",
+      "question": "Bộ, cơ quan ngang bộ thực hiện các nội dung quản lý tại điểm c, d, e, g, h khoản 1 Điều 55, trừ những nội dung nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nội dung liên quan đến viên chức giữ chức vụ quản lý và viên chức đã đến tuổi nghỉ hưu trong năm"
+        },
+        {
+          "id": "B",
+          "text": "Nội dung đã phân cấp và nội dung thuộc thẩm quyền của cơ quan quản lý đơn vị hoặc của đơn vị"
+        },
+        {
+          "id": "C",
+          "text": "Nội dung đã ủy quyền cho Bộ Nội vụ và cho Ủy ban nhân dân cấp tỉnh thực hiện thay"
+        },
+        {
+          "id": "D",
+          "text": "Nội dung liên quan đến tài chính, ngân sách và tài sản của đơn vị sự nghiệp công lập"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 1 Điều 57: bộ, cơ quan ngang bộ thực hiện nội dung tại điểm c, d, e, g, h khoản 1 Điều 55, \"trừ trường hợp phân cấp theo quy định tại khoản 2 Điều này và các nội dung thuộc thẩm quyền của cơ quan quản lý đơn vị sự nghiệp công lập hoặc thuộc thẩm quyền của đơn vị sự nghiệp công lập\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 57 khoản 1",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 57",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q013",
+      "question": "Theo Điều 58, ở địa phương, chủ thể nào ban hành theo thẩm quyền văn bản quy phạm pháp luật về viên chức?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ủy ban nhân dân cấp tỉnh"
+        },
+        {
+          "id": "B",
+          "text": "Sở Nội vụ tỉnh, thành phố"
+        },
+        {
+          "id": "C",
+          "text": "Hội đồng nhân dân cấp tỉnh"
+        },
+        {
+          "id": "D",
+          "text": "Ủy ban nhân dân cấp xã"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm a khoản 1 Điều 58: nhiệm vụ của Ủy ban nhân dân cấp tỉnh là \"Ban hành theo thẩm quyền văn bản quy phạm pháp luật về viên chức\". Sở Nội vụ, HĐND cấp tỉnh và UBND cấp xã không được Điều 58 giao nhiệm vụ này.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 58 khoản 1 điểm a",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 58",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q014",
+      "question": "Chủ tịch Ủy ban nhân dân cấp tỉnh tổ chức thực hiện các nội dung tại điểm d khoản 1 Điều 55 (tuyển dụng, bổ nhiệm, kỷ luật…) trong trường hợp nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong mọi trường hợp, kể cả khi Ủy ban nhân dân cấp tỉnh đã phân cấp cho các sở"
+        },
+        {
+          "id": "B",
+          "text": "Khi Ủy ban nhân dân cấp tỉnh không phân cấp, ủy quyền cho cơ quan, tổ chức, cá nhân khác"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ đối với viên chức giữ chức vụ quản lý tại các đơn vị sự nghiệp thuộc sở"
+        },
+        {
+          "id": "D",
+          "text": "Khi có văn bản đề nghị của Bộ Nội vụ đối với từng kỳ tuyển dụng, bổ nhiệm"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm d khoản 2 Điều 58: Chủ tịch UBND cấp tỉnh \"tổ chức thực hiện các nội dung quản lý viên chức quy định tại điểm d khoản 1 Điều 55 Nghị định này trong trường hợp Ủy ban nhân dân cấp tỉnh không phân cấp, ủy quyền cho cơ quan, tổ chức, cá nhân khác\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 58 khoản 2 điểm d",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 58",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q015",
+      "question": "Theo khoản 2 Điều 58, nhiệm vụ nào sau đây là của Chủ tịch Ủy ban nhân dân cấp tỉnh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện nhiệm vụ theo ủy quyền của Ủy ban nhân dân cấp tỉnh"
+        },
+        {
+          "id": "B",
+          "text": "Ban hành quy chế, nội quy tổ chức thi tuyển, xét tuyển viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Ban hành quy tắc ứng xử của viên chức ngành giáo dục trong cả nước"
+        },
+        {
+          "id": "D",
+          "text": "Ban hành chương trình bồi dưỡng theo chuẩn nghề nghiệp của ngành"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm b khoản 2 Điều 58: Chủ tịch UBND cấp tỉnh \"thực hiện nhiệm vụ theo ủy quyền của Ủy ban nhân dân cấp tỉnh; quyết định theo thẩm quyền đối với các nội dung được giao\". Quy chế thi tuyển do Bộ Nội vụ ban hành (Điều 56); quy tắc ứng xử ngành do bộ ban hành (Điều 55); chương trình theo chuẩn nghề nghiệp do bộ quản lý ngành ban hành (Điều 49).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 58 khoản 2 điểm b",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 58",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q016",
+      "question": "Giả sử Ủy ban nhân dân tỉnh Cà Mau đã phân cấp cho Sở Giáo dục và Đào tạo thực hiện việc tuyển dụng viên chức cho các trường THPT. Theo Điều 58, nhận định nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sở thực hiện theo phân cấp; Chủ tịch UBND tỉnh không trực tiếp tổ chức nội dung đã phân cấp"
+        },
+        {
+          "id": "B",
+          "text": "Chủ tịch UBND tỉnh vẫn phải trực tiếp tổ chức kỳ tuyển dụng vì đây là nội dung tại điểm d"
+        },
+        {
+          "id": "C",
+          "text": "Sở phải xin ý kiến Bộ Nội vụ trước mỗi kỳ tuyển dụng thì việc phân cấp mới có hiệu lực"
+        },
+        {
+          "id": "D",
+          "text": "Việc phân cấp không có giá trị vì tuyển dụng là nội dung không được phép phân cấp"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm c khoản 1 Điều 58: UBND cấp tỉnh được \"phân cấp việc thực hiện các nội dung quy định tại điểm d khoản 1 Điều 55\" (trong đó có tuyển dụng). Điểm d khoản 2: Chủ tịch UBND cấp tỉnh chỉ tổ chức thực hiện các nội dung này \"trong trường hợp Ủy ban nhân dân cấp tỉnh không phân cấp, ủy quyền\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 58 khoản 1 điểm c, khoản 2 điểm d",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 58",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q017",
+      "question": "Theo khoản 1 Điều 59, cơ quan quản lý đơn vị sự nghiệp công lập thực hiện các nội dung quản lý viên chức đối với ai thuộc thẩm quyền quản lý?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn bộ viên chức không giữ chức vụ của đơn vị sự nghiệp"
+        },
+        {
+          "id": "B",
+          "text": "Cấp phó của người đứng đầu các đơn vị thuộc, trực thuộc"
+        },
+        {
+          "id": "C",
+          "text": "Người đứng đầu đơn vị sự nghiệp thuộc thẩm quyền quản lý"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức làm công tác tổ chức cán bộ của đơn vị sự nghiệp"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 1 Điều 59: cơ quan quản lý đơn vị sự nghiệp công lập \"thực hiện các nội dung quản lý viên chức đối với người đứng đầu đơn vị sự nghiệp thuộc thẩm quyền quản lý và theo phân cấp quản lý cán bộ của cấp có thẩm quyền\". Viên chức khác do đơn vị sự nghiệp quản lý.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 59 khoản 1",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 59",
+      "compare": [
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q018",
+      "question": "Một nội dung trong công tác cán bộ thuộc thẩm quyền của Trường THPT Võ Văn Kiệt nhưng nhà trường không triển khai được vì lý do khách quan. Theo Điều 59, ai thực hiện nội dung đó?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ Nội vụ thực hiện thay theo đề nghị của nhà trường"
+        },
+        {
+          "id": "B",
+          "text": "Ủy ban nhân dân cấp xã nơi nhà trường đặt trụ sở"
+        },
+        {
+          "id": "C",
+          "text": "Hội đồng trường tự quyết định thực hiện thay Hiệu trưởng"
+        },
+        {
+          "id": "D",
+          "text": "Cơ quan quản lý đơn vị sự nghiệp công lập của nhà trường"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 3 Điều 59: cơ quan quản lý đơn vị sự nghiệp công lập thực hiện \"các nội dung theo quy định thuộc thẩm quyền của đơn vị sự nghiệp công lập nhưng đơn vị sự nghiệp công lập không triển khai được vì lý do khách quan\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 59 khoản 3",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 59",
+      "compare": [
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q019",
+      "question": "Đơn vị sự nghiệp công lập nhóm 1 và nhóm 2 định kỳ báo cáo cơ quan quản lý viên chức về tình hình quản lý, sử dụng viên chức trước ngày nào hằng năm?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trước ngày 30 tháng 6"
+        },
+        {
+          "id": "B",
+          "text": "Trước ngày 15 tháng 12"
+        },
+        {
+          "id": "C",
+          "text": "Trước ngày 31 tháng 3"
+        },
+        {
+          "id": "D",
+          "text": "Trước ngày 31 tháng 12"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm a khoản 1 Điều 60: đơn vị nhóm 1, nhóm 2 \"định kỳ báo cáo cơ quan quản lý viên chức về tình hình quản lý, sử dụng viên chức của đơn vị mình trước ngày 31 tháng 12 hằng năm, trừ trường hợp đã hoàn thành việc quản lý hồ sơ viên chức trên môi trường điện tử\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 60 khoản 1 điểm a",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 60",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q020",
+      "question": "Đơn vị nhóm 1, nhóm 2 được miễn báo cáo định kỳ hằng năm về tình hình quản lý, sử dụng viên chức khi nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi trong năm không có biến động về số lượng viên chức của đơn vị"
+        },
+        {
+          "id": "B",
+          "text": "Khi đơn vị đã được giao tự chủ toàn bộ về tài chính và nhân sự"
+        },
+        {
+          "id": "C",
+          "text": "Khi đã hoàn thành việc quản lý hồ sơ viên chức trên môi trường điện tử"
+        },
+        {
+          "id": "D",
+          "text": "Khi đơn vị có dưới 50 viên chức và đã báo cáo ở năm liền trước"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm a khoản 1 Điều 60: báo cáo trước ngày 31 tháng 12 hằng năm, \"trừ trường hợp đã hoàn thành việc quản lý hồ sơ viên chức trên môi trường điện tử\". Không có ngoại lệ theo biến động số lượng, mức tự chủ hay quy mô đơn vị.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 60 khoản 1 điểm a",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 60",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q021",
+      "question": "Giả sử Trường THPT Võ Văn Kiệt là đơn vị sự nghiệp công lập nhóm 4. Theo khoản 2 Điều 60, nhà trường trực tiếp thực hiện nhóm nội dung quản lý viên chức nào tại khoản 1 Điều 55?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quản lý biên chế; phê duyệt, điều chỉnh vị trí việc làm và tỷ lệ theo bậc nghề nghiệp"
+        },
+        {
+          "id": "B",
+          "text": "Tuyển dụng, bổ nhiệm, điều động, biệt phái, kỷ luật theo thẩm quyền riêng, không cần phân cấp"
+        },
+        {
+          "id": "C",
+          "text": "Ban hành văn bản quy phạm pháp luật về viên chức áp dụng cho các trường trong tỉnh"
+        },
+        {
+          "id": "D",
+          "text": "Sử dụng, phân công, đánh giá; đào tạo, khen thưởng; tiền lương, thôi việc, nghỉ hưu"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm b khoản 2 Điều 60: đơn vị nhóm 3, nhóm 4 \"thực hiện nội dung quản lý viên chức quy định tại điểm đ khoản 1 Điều 55\" (sử dụng, phân công, bố trí, kiểm tra, đánh giá; đào tạo, bồi dưỡng, thi đua, khen thưởng; tạm đình chỉ; tiền lương, thôi việc, nghỉ hưu…). Các nội dung công tác cán bộ khác chỉ thực hiện theo phân cấp, ủy quyền (điểm a); điểm c thuộc nhóm 1, nhóm 2.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 60 khoản 2 điểm b",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 60",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q022",
+      "question": "Nhiệm vụ nào sau đây được giao cho cả đơn vị nhóm 1, nhóm 2 lẫn đơn vị nhóm 3, nhóm 4?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phê duyệt, điều chỉnh vị trí việc làm của đơn vị theo thẩm quyền riêng"
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng, cập nhật, quản lý hồ sơ điện tử và lưu giữ hồ sơ viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Thực hiện nội dung quản lý đối với người đứng đầu đơn vị sự nghiệp"
+        },
+        {
+          "id": "D",
+          "text": "Ban hành quy chế, nội quy tổ chức thi tuyển, xét tuyển viên chức"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm b khoản 1 Điều 60: đơn vị nhóm 1, nhóm 2 xây dựng, thu thập, cập nhật, quản lý, khai thác, sử dụng hồ sơ điện tử và lưu giữ hồ sơ của viên chức; điểm c khoản 2: đơn vị nhóm 3, nhóm 4 cũng \"thực hiện thẩm quyền theo quy định tại điểm b, điểm c, điểm d khoản 1\". Quản lý người đứng đầu đơn vị thuộc cơ quan quản lý (Điều 59); quy chế thi do Bộ Nội vụ ban hành.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 60 khoản 1 điểm b, khoản 2 điểm c",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 60",
+      "compare": [
+        "noi-dung-quan-ly",
+        "chu-the-quan-ly"
+      ]
+    },
+    {
+      "id": "c01b-p7-q023",
+      "question": "Theo khoản 2 Điều 61, những nghị định nào hết hiệu lực kể từ ngày Nghị định 259/2026/NĐ-CP có hiệu lực?",
+      "options": [
+        {
+          "id": "A",
+          "text": "NĐ 115/2020, NĐ 85/2023, NĐ 232/2026 và NĐ 154/2025"
+        },
+        {
+          "id": "B",
+          "text": "NĐ 115/2020, NĐ 85/2023, NĐ 101/2017 và NĐ 89/2021"
+        },
+        {
+          "id": "C",
+          "text": "NĐ 115/2020, NĐ 101/2017, NĐ 89/2021 và NĐ 154/2025"
+        },
+        {
+          "id": "D",
+          "text": "NĐ 85/2023, NĐ 101/2017, NĐ 89/2021 và NĐ 232/2026"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 2 Điều 61: hết hiệu lực các Nghị định 115/2020/NĐ-CP (tuyển dụng, sử dụng, quản lý viên chức), 85/2023/NĐ-CP (sửa đổi NĐ 115), 101/2017/NĐ-CP (đào tạo, bồi dưỡng CBCCVC) và 89/2021/NĐ-CP (sửa đổi NĐ 101). NĐ 232/2026 (vị trí việc làm viên chức) và NĐ 154/2025 (tinh giản biên chế) vẫn được dẫn chiếu áp dụng ở Điều 62.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 61 khoản 2",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 61",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q024",
+      "question": "Nghị định 85/2023/NĐ-CP, hết hiệu lực theo Điều 61, là văn bản có nội dung gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sửa đổi, bổ sung một số điều của Nghị định 101/2017/NĐ-CP"
+        },
+        {
+          "id": "B",
+          "text": "Quy định về tuyển dụng, sử dụng và quản lý viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Sửa đổi, bổ sung một số điều của Nghị định 115/2020/NĐ-CP"
+        },
+        {
+          "id": "D",
+          "text": "Quy định về đào tạo, bồi dưỡng cán bộ, công chức, viên chức"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm b khoản 2 Điều 61: Nghị định 85/2023/NĐ-CP ngày 07/12/2023 \"sửa đổi, bổ sung một số điều của Nghị định số 115/2020/NĐ-CP\". Sửa đổi NĐ 101/2017 là Nghị định 89/2021/NĐ-CP; NĐ 115/2020 quy định về tuyển dụng, sử dụng, quản lý viên chức; NĐ 101/2017 về đào tạo, bồi dưỡng.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 61 khoản 2 điểm b",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 61",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q025",
+      "question": "Căn cứ danh sách nghị định hết hiệu lực tại Điều 61, Nghị định 259/2026/NĐ-CP thay thế đồng thời những nhóm quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tuyển dụng viên chức và vị trí việc làm, cơ cấu viên chức theo bậc"
+        },
+        {
+          "id": "B",
+          "text": "Đào tạo, bồi dưỡng viên chức và chính sách tinh giản biên chế"
+        },
+        {
+          "id": "C",
+          "text": "Tuyển dụng, sử dụng, quản lý viên chức và đào tạo, bồi dưỡng viên chức"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý viên chức và xử lý kỷ luật cán bộ, công chức, viên chức"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điều 61 bãi bỏ NĐ 115/2020 và NĐ 85/2023 (tuyển dụng, sử dụng, quản lý viên chức) cùng NĐ 101/2017 và NĐ 89/2021 (đào tạo, bồi dưỡng). Vị trí việc làm viên chức theo NĐ 232/2026, tinh giản biên chế theo NĐ 154/2025 — hai văn bản này không bị bãi bỏ.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 61 khoản 2",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 61",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q026",
+      "question": "Kế hoạch tuyển dụng viên chức của một trường THPT công lập được cấp có thẩm quyền phê duyệt vào tháng 8/2026. Việc tổ chức tuyển dụng theo kế hoạch này áp dụng văn bản nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nghị định 115/2020/NĐ-CP, vì được tiếp tục áp dụng thêm 06 tháng chuyển tiếp"
+        },
+        {
+          "id": "B",
+          "text": "Nghị định 259/2026/NĐ-CP, vì kế hoạch được phê duyệt sau ngày 01/7/2026"
+        },
+        {
+          "id": "C",
+          "text": "Nghị định 115/2020/NĐ-CP và Nghị định 85/2023/NĐ-CP song song"
+        },
+        {
+          "id": "D",
+          "text": "Văn bản nào có lợi hơn cho người dự tuyển thì áp dụng văn bản đó"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 1 Điều 61: Nghị định 259 có hiệu lực từ 01/7/2026; NĐ 115/2020 và NĐ 85/2023 hết hiệu lực cùng ngày (khoản 2). Thời hạn chuyển tiếp 06 tháng (điểm a khoản 1 Điều 62) chỉ dành cho kế hoạch đã được phê duyệt TRƯỚC ngày Nghị định có hiệu lực.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 61, Điều 62 khoản 1 điểm a",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 61",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q027",
+      "question": "Đề án, kế hoạch tuyển dụng viên chức đã được phê duyệt trước ngày Nghị định 259 có hiệu lực thì được tiếp tục thực hiện trong thời hạn bao lâu kể từ ngày Nghị định có hiệu lực?",
+      "options": [
+        {
+          "id": "A",
+          "text": "03 tháng"
+        },
+        {
+          "id": "B",
+          "text": "12 tháng"
+        },
+        {
+          "id": "C",
+          "text": "06 tháng"
+        },
+        {
+          "id": "D",
+          "text": "01 tháng"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm a khoản 1 Điều 62: đề án, kế hoạch tuyển dụng (thi tuyển, xét tuyển, tiếp nhận) đã được phê duyệt trước ngày Nghị định có hiệu lực \"được tiếp tục thực hiện trong thời hạn 06 tháng\"; sau thời hạn này nếu không hoàn thành thì thực hiện theo Nghị định 259. 03 tháng là thời hạn cho Đề án xét thăng hạng (điểm c khoản 2).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 1 điểm a",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q028",
+      "question": "Kế hoạch tuyển dụng viên chức của một đơn vị được phê duyệt tháng 5/2026 theo quy định cũ. Đến tháng 02/2027 kỳ tuyển dụng vẫn chưa hoàn thành. Phần việc còn lại được thực hiện thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện theo Nghị định 259 vì đã hết thời hạn chuyển tiếp 06 tháng"
+        },
+        {
+          "id": "B",
+          "text": "Tiếp tục thực hiện theo kế hoạch cũ cho đến khi hoàn thành kỳ tuyển dụng"
+        },
+        {
+          "id": "C",
+          "text": "Hủy toàn bộ kết quả đã tổ chức và làm lại từ đầu theo Nghị định 259"
+        },
+        {
+          "id": "D",
+          "text": "Được tiếp tục theo kế hoạch cũ thêm 03 tháng nếu có lý do khách quan"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm a khoản 1 Điều 62: kế hoạch phê duyệt trước 01/7/2026 được tiếp tục thực hiện trong 06 tháng kể từ ngày Nghị định có hiệu lực; \"Sau thời hạn này nếu không hoàn thành thì thực hiện theo quy định tại Nghị định này\". Nghị định không yêu cầu hủy kết quả đã có, cũng không cho gia hạn thêm.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 1 điểm a",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q029",
+      "question": "Trường hợp đã thực hiện xong quy trình tuyển dụng trước ngày Nghị định 259 có hiệu lực nhưng chưa ban hành quyết định tuyển dụng, hiệu lực của quyết định tuyển dụng và thời điểm hưởng lương được xác định thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hiệu lực từ ngày 30/6/2026, hưởng lương từ ngày 01/7/2026"
+        },
+        {
+          "id": "B",
+          "text": "Hiệu lực từ ngày 01/7/2026, hưởng lương từ ngày 01/8/2026"
+        },
+        {
+          "id": "C",
+          "text": "Hiệu lực từ ngày ký quyết định, hưởng lương từ ngày 01/7/2026"
+        },
+        {
+          "id": "D",
+          "text": "Hiệu lực từ ngày 30/6/2026, hưởng lương từ ngày ký quyết định"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm b khoản 1 Điều 62: cấp có thẩm quyền ban hành quyết định tuyển dụng, bổ nhiệm và xếp lương theo hạng chức danh nghề nghiệp, không phải tập sự; \"hiệu lực của quyết định tuyển dụng được tính từ ngày 30 tháng 6 năm 2026, hưởng lương từ ngày 01 tháng 7 năm 2026\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 1 điểm b",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q030",
+      "question": "Anh B đã trúng tuyển trong kỳ tuyển dụng hoàn thành quy trình trước ngày 01/7/2026, nhưng đến ngày đó vẫn chưa có quyết định tuyển dụng. Theo Điều 62, nhận định nào đúng với anh B?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phải thực hiện chế độ tập sự theo Luật Viên chức năm 2010 trước khi được xếp lương chính thức"
+        },
+        {
+          "id": "B",
+          "text": "Phải dự tuyển lại theo Nghị định 259 vì quyết định tuyển dụng chưa được ban hành kịp thời"
+        },
+        {
+          "id": "C",
+          "text": "Được xếp lương theo bậc của vị trí việc làm và vẫn phải tập sự đủ thời gian theo quy định"
+        },
+        {
+          "id": "D",
+          "text": "Được ra quyết định tuyển dụng, xếp lương theo hạng chức danh nghề nghiệp, không phải tập sự"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm b khoản 1 Điều 62: trường hợp đã xong quy trình tuyển dụng trước ngày Nghị định có hiệu lực nhưng chưa có quyết định thì cấp có thẩm quyền \"ban hành quyết định tuyển dụng, bổ nhiệm và xếp lương tương ứng với hạng chức danh nghề nghiệp theo vị trí việc làm tuyển dụng, không phải thực hiện chế độ tập sự\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 1 điểm b",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q031",
+      "question": "Tháng 10/2026, một trường THPT tuyển dụng chị Q vào làm viên chức, nhưng trường chưa được phê duyệt vị trí việc làm theo Nghị định 232/2026/NĐ-CP. Chị Q được xếp lương thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Theo bậc 1 của vị trí việc làm theo Nghị định 232/2026/NĐ-CP"
+        },
+        {
+          "id": "B",
+          "text": "Tạm chưa xếp lương cho đến khi trường được phê duyệt vị trí việc làm"
+        },
+        {
+          "id": "C",
+          "text": "Theo hạng chức danh nghề nghiệp của vị trí việc làm tuyển dụng"
+        },
+        {
+          "id": "D",
+          "text": "Theo mức lương do hai bên thỏa thuận ghi trong hợp đồng làm việc"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Điểm c khoản 1 Điều 62: viên chức được tuyển dụng từ ngày 01/7/2026 trở đi nhưng đơn vị chưa được phê duyệt vị trí việc làm theo Nghị định 232/2026/NĐ-CP thì \"cơ quan có thẩm quyền ban hành quyết định tuyển dụng và xếp lương tương ứng với hạng chức danh nghề nghiệp của vị trí việc làm tuyển dụng\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 1 điểm c",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q032",
+      "question": "Các quyết định bổ nhiệm và xếp lương chức danh nghề nghiệp viên chức ban hành trước ngày 01/7/2026 được xử lý thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiếp tục áp dụng đến khi được chuyển xếp sang bậc của vị trí việc làm"
+        },
+        {
+          "id": "B",
+          "text": "Hết hiệu lực ngay từ ngày 01/7/2026 khi Nghị định 259 có hiệu lực"
+        },
+        {
+          "id": "C",
+          "text": "Tiếp tục áp dụng trong 06 tháng, sau đó đương nhiên hết hiệu lực"
+        },
+        {
+          "id": "D",
+          "text": "Phải ban hành lại trong 03 tháng theo mẫu quy định tại Nghị định 259"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm a khoản 2 Điều 62: các quyết định bổ nhiệm và xếp lương chức danh nghề nghiệp ban hành trước 01/7/2026 \"tiếp tục được áp dụng cho đến khi có cấp có thẩm quyền thực hiện việc chuyển xếp sang bậc của vị trí việc làm và xếp lương theo quy định tại Nghị định số 232/2026/NĐ-CP\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 2 điểm a",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q033",
+      "question": "Khi chuyển chức danh nghề nghiệp hiện giữ của viên chức sang bậc của vị trí việc làm và xếp lương tương ứng, cơ quan có thẩm quyền ban hành quyết định thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bắt buộc ban hành quyết định riêng cho từng viên chức, không được ban hành chung"
+        },
+        {
+          "id": "B",
+          "text": "Ban hành 01 quyết định chung trong từng đơn vị hoặc quyết định đối với từng viên chức"
+        },
+        {
+          "id": "C",
+          "text": "Bộ Nội vụ ban hành một quyết định chung áp dụng cho viên chức trong cả nước"
+        },
+        {
+          "id": "D",
+          "text": "Viên chức tự làm hồ sơ đề nghị, đơn vị ra quyết định sau khi được Sở Nội vụ duyệt"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Đoạn 2 điểm a khoản 2 Điều 62: khi chuyển chức danh nghề nghiệp sang bậc của vị trí việc làm, \"cơ quan có thẩm quyền ban hành 01 quyết định chung đối với viên chức trong từng đơn vị hoặc trong đơn vị sự nghiệp công lập hoặc ban hành quyết định đối với từng viên chức\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 2 điểm a",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q034",
+      "question": "Viên chức đã đạt kết quả xét thăng hạng chức danh nghề nghiệp trước ngày 01/7/2026 nhưng chưa có quyết định bổ nhiệm thì được hưởng lương mới từ ngày nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Từ ngày 30/6/2026"
+        },
+        {
+          "id": "B",
+          "text": "Từ ngày ký quyết định"
+        },
+        {
+          "id": "C",
+          "text": "Từ ngày 01/10/2026"
+        },
+        {
+          "id": "D",
+          "text": "Từ ngày 01/7/2026"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm b khoản 2 Điều 62: cấp có thẩm quyền ban hành quyết định bổ nhiệm chức danh nghề nghiệp và xếp lương; \"hiệu lực của quyết định được tính từ ngày 30 tháng 6 năm 2026, hưởng lương mới từ ngày 01 tháng 7 năm 2026\". 30/6/2026 là ngày tính hiệu lực của quyết định, không phải ngày hưởng lương mới.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 2 điểm b",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q035",
+      "question": "Đề án tổ chức xét thăng hạng chức danh nghề nghiệp viên chức đã được phê duyệt trước ngày Nghị định 259 có hiệu lực thì được tiếp tục thực hiện trong thời hạn bao lâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "06 tháng"
+        },
+        {
+          "id": "B",
+          "text": "03 tháng"
+        },
+        {
+          "id": "C",
+          "text": "12 tháng"
+        },
+        {
+          "id": "D",
+          "text": "01 tháng"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm c khoản 2 Điều 62: Đề án xét thăng hạng đã được phê duyệt trước ngày Nghị định có hiệu lực \"được tiếp tục thực hiện theo Đề án đã được phê duyệt trong thời hạn 03 tháng kể từ ngày Nghị định này có hiệu lực\". 06 tháng là thời hạn chuyển tiếp của đề án, kế hoạch tuyển dụng (điểm a khoản 1).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 2 điểm c",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q036",
+      "question": "Viên chức đạt kết quả trong kỳ xét thăng hạng tổ chức theo Đề án chuyển tiếp (điểm c khoản 2 Điều 62) được xếp lương theo hạng chức danh nghề nghiệp dự xét kể từ khi nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kể từ ngày ban hành quyết định"
+        },
+        {
+          "id": "B",
+          "text": "Kể từ ngày 01 tháng 7 năm 2026"
+        },
+        {
+          "id": "C",
+          "text": "Kể từ ngày 30 tháng 6 năm 2026"
+        },
+        {
+          "id": "D",
+          "text": "Kể từ ngày có kết quả xét thăng hạng"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Điểm c khoản 2 Điều 62: viên chức đạt kết quả trong kỳ xét thăng hạng theo Đề án chuyển tiếp \"được xếp lương tương ứng với hạng chức danh nghề nghiệp dự xét kể từ ngày ban hành quyết định\", sau đó chuyển sang bậc nghề nghiệp của vị trí việc làm. Mốc 30/6 – 01/7/2026 chỉ áp dụng cho người đã đạt kết quả trước 01/7/2026 (điểm b).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 2 điểm c",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q037",
+      "question": "Các khóa bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành theo Nghị định 101/2017/NĐ-CP phải hoàn thành trước ngày nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trước ngày 31/12/2026"
+        },
+        {
+          "id": "B",
+          "text": "Trước ngày 30/6/2027"
+        },
+        {
+          "id": "C",
+          "text": "Trước ngày 31/8/2026"
+        },
+        {
+          "id": "D",
+          "text": "Trước ngày 30/9/2026"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm a khoản 3 Điều 62: \"Đối với các khóa bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp viên chức chuyên ngành quy định tại Nghị định số 101/2017/NĐ-CP phải hoàn thành trước ngày 30 tháng 9 năm 2026\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 3 điểm a",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q038",
+      "question": "Khi ký thỏa thuận về đền bù chi phí đào tạo với viên chức đã được cử đi học sau đại học trước ngày 01/7/2026, mức đền bù phải bảo đảm điều kiện gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không thấp hơn mức đền bù quy định tại Nghị định 101/2017/NĐ-CP"
+        },
+        {
+          "id": "B",
+          "text": "Bằng toàn bộ chi phí đào tạo thực tế mà đơn vị đã chi trả"
+        },
+        {
+          "id": "C",
+          "text": "Do viên chức đề xuất và được người đứng đầu đơn vị chấp thuận"
+        },
+        {
+          "id": "D",
+          "text": "Không cao hơn mức đền bù quy định tại Nghị định 101/2017/NĐ-CP"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm b khoản 3 Điều 62: cơ quan, đơn vị cử viên chức đi đào tạo ký thỏa thuận về đền bù theo Nghị định 259, \"bảo đảm không cao hơn mức đền bù quy định tại Nghị định số 101/2017/NĐ-CP\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 3 điểm b",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q039",
+      "question": "Thầy L được cử đi học thạc sĩ từ năm 2025 theo quyết định cử đi đào tạo và thỏa thuận đã ký. Sau ngày 01/7/2026, chế độ, quyền, nghĩa vụ và cam kết của thầy L được thực hiện theo căn cứ nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nghị định 259, thay thế toàn bộ cam kết cũ"
+        },
+        {
+          "id": "B",
+          "text": "Quyết định cử đi đào tạo và thỏa thuận đã ký"
+        },
+        {
+          "id": "C",
+          "text": "Thỏa thuận mới do thầy L tự đề xuất lại"
+        },
+        {
+          "id": "D",
+          "text": "Nghị định 101/2017 cho đến khi tốt nghiệp"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Điểm b khoản 3 Điều 62: viên chức được cử đi đào tạo sau đại học trước ngày Nghị định có hiệu lực \"thì tiếp tục thực hiện chế độ, chính sách, quyền, nghĩa vụ và cam kết theo quyết định cử đi đào tạo, thỏa thuận đã ký\". NĐ 101/2017 đã hết hiệu lực từ 01/7/2026 (Điều 61).",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 3 điểm b",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q040",
+      "question": "Viên chức đang đào tạo sau đại học mà được cấp có thẩm quyền quyết định thực hiện chế độ, chính sách tinh giản biên chế theo Nghị định 154/2025/NĐ-CP thì việc đền bù chi phí đào tạo thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phải đền bù 50% chi phí đào tạo"
+        },
+        {
+          "id": "B",
+          "text": "Phải đền bù toàn bộ chi phí đào tạo"
+        },
+        {
+          "id": "C",
+          "text": "Trừ chi phí vào tiền trợ cấp tinh giản"
+        },
+        {
+          "id": "D",
+          "text": "Không phải đền bù chi phí đào tạo"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Điểm c khoản 3 Điều 62: viên chức đang tham gia đào tạo sau đại học mà được quyết định thực hiện chế độ, chính sách theo Nghị định 154/2025/NĐ-CP về tinh giản biên chế \"thì không phải đền bù chi phí đào tạo\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 3 điểm c",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q041",
+      "question": "Trường hợp đã giao quyền trước ngày Nghị định 259 có hiệu lực và tính đến ngày 01/7/2026 đã quá 12 tháng thì cấp có thẩm quyền phải bố trí nhân sự theo Nghị định trong thời hạn nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trong 03 tháng kể từ ngày Nghị định có hiệu lực"
+        },
+        {
+          "id": "B",
+          "text": "Trong 06 tháng kể từ ngày Nghị định có hiệu lực"
+        },
+        {
+          "id": "C",
+          "text": "Trong 12 tháng kể từ ngày Nghị định có hiệu lực"
+        },
+        {
+          "id": "D",
+          "text": "Trong 01 tháng kể từ ngày Nghị định có hiệu lực"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Đoạn 1 khoản 4 Điều 62: đã giao quyền trước ngày Nghị định có hiệu lực và tính đến 01/7/2026 đã quá 12 tháng \"thì trong thời hạn 03 tháng kể từ ngày Nghị định này có hiệu lực, cấp có thẩm quyền phải thực hiện bố trí nhân sự theo quy định của Nghị định này\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 4",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q042",
+      "question": "Từ tháng 3/2026, một Phó Hiệu trưởng được giao phụ trách trường THPT (chưa được giao quyền Hiệu trưởng). Theo khoản 4 Điều 62, việc xử lý thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chưa phải xử lý vì thời gian giao phụ trách tính đến 01/7/2026 chưa quá 12 tháng"
+        },
+        {
+          "id": "B",
+          "text": "Được tiếp tục phụ trách thêm tối đa 12 tháng rồi cấp có thẩm quyền mới bố trí nhân sự"
+        },
+        {
+          "id": "C",
+          "text": "Phó Hiệu trưởng này đương nhiên được bổ nhiệm Hiệu trưởng kể từ ngày 01/7/2026"
+        },
+        {
+          "id": "D",
+          "text": "Trong 03 tháng kể từ ngày 01/7/2026, cấp có thẩm quyền phải bố trí nhân sự theo Nghị định"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Đoạn 2 khoản 4 Điều 62: \"Trường hợp đã giao phụ trách trước ngày Nghị định này có hiệu lực thì trong thời hạn 03 tháng kể từ ngày Nghị định này có hiệu lực, cấp có thẩm quyền phải thực hiện bố trí nhân sự\". Điều kiện \"quá 12 tháng\" chỉ áp dụng với trường hợp giao quyền (đoạn 1), không áp dụng với giao phụ trách.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 4",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q043",
+      "question": "Kể từ ngày 01/7/2026, người đang thực hiện chế độ tập sự theo Luật Viên chức số 58/2010/QH12 (đã sửa đổi, bổ sung) được xử lý thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tiếp tục tập sự đủ thời gian còn lại theo quy định của Luật Viên chức năm 2010"
+        },
+        {
+          "id": "B",
+          "text": "Phải dự tuyển lại theo Nghị định 259 vì chế độ tập sự không còn được áp dụng"
+        },
+        {
+          "id": "C",
+          "text": "Hưởng 85% mức lương bậc 1 cho đến khi kết thúc thời gian tập sự đã ghi trong hợp đồng"
+        },
+        {
+          "id": "D",
+          "text": "Được xếp lương vào bậc nghề nghiệp tương ứng hạng chức danh của vị trí tuyển dụng"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 5 Điều 62: \"Kể từ ngày 01 tháng 7 năm 2026, người đang thực hiện chế độ tập sự theo quy định của Luật Viên chức số 58/2010/QH12 ... được xếp lương vào bậc nghề nghiệp tương ứng với hạng chức danh nghề nghiệp của vị trí việc làm tuyển dụng\". Không phải tập sự tiếp hay dự tuyển lại.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 5",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q044",
+      "question": "Theo khoản 6 Điều 62, ai quyết định việc áp dụng Nghị định 259 để tuyển dụng, sử dụng, quản lý viên chức trong các cơ quan, tổ chức, đơn vị thuộc Bộ Quốc phòng, Bộ Công an?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bộ trưởng Bộ Nội vụ theo đề nghị của hai bộ"
+        },
+        {
+          "id": "B",
+          "text": "Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an"
+        },
+        {
+          "id": "C",
+          "text": "Thủ tướng Chính phủ theo đề nghị của hai bộ"
+        },
+        {
+          "id": "D",
+          "text": "Chủ tịch nước theo đề nghị của Chính phủ"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 6 Điều 62: \"Bộ trưởng Bộ Quốc phòng, Bộ trưởng Bộ Công an quyết định việc áp dụng quy định tại Nghị định này để thực hiện tuyển dụng, sử dụng và quản lý viên chức làm việc trong các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 6",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q045",
+      "question": "Cơ quan, tổ chức được cấp có thẩm quyền giao biên chế viên chức nhưng không phải đơn vị sự nghiệp công lập thì việc áp dụng Nghị định 259 thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bắt buộc áp dụng toàn bộ Nghị định như đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "B",
+          "text": "Cơ quan, tổ chức đó quyết định việc áp dụng các quy định của Nghị định"
+        },
+        {
+          "id": "C",
+          "text": "Không được áp dụng, phải thực hiện theo pháp luật về lao động"
+        },
+        {
+          "id": "D",
+          "text": "Bộ Nội vụ quyết định việc áp dụng cho từng cơ quan, tổ chức"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Khoản 7 Điều 62: \"Cơ quan, tổ chức, đơn vị được cấp có thẩm quyền giao biên chế viên chức mà không phải đơn vị sự nghiệp công lập quyết định việc áp dụng các quy định tại Nghị định này\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 7",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q046",
+      "question": "Về tiêu chuẩn, trình tự tuyển dụng giáo viên (viên chức là nhà giáo) tại trường THPT, pháp luật về nhà giáo có quy định khác với Nghị định 259. Theo khoản 9 Điều 62, áp dụng quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nghị định 259/2026/NĐ-CP vì là văn bản được ban hành sau"
+        },
+        {
+          "id": "B",
+          "text": "Quy định nào có lợi hơn cho người dự tuyển thì áp dụng quy định đó"
+        },
+        {
+          "id": "C",
+          "text": "Quyết định của Chủ tịch Ủy ban nhân dân tỉnh trong từng trường hợp"
+        },
+        {
+          "id": "D",
+          "text": "Pháp luật về nhà giáo và hướng dẫn của Bộ Giáo dục và Đào tạo"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "Khoản 9 Điều 62: \"Trường hợp pháp luật về nhà giáo có quy định khác về thẩm quyền, tiêu chuẩn, điều kiện, trình tự, thủ tục trong công tác tuyển dụng, sử dụng và quản lý viên chức là nhà giáo thì thực hiện theo quy định của pháp luật về nhà giáo và hướng dẫn của Bộ Giáo dục và Đào tạo\". Vị trí Quản trị công sở không phải nhà giáo nên vẫn theo Nghị định 259.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 9",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q047",
+      "question": "Cấp có thẩm quyền ban hành văn bản về công tác cán bộ có nội dung thí điểm hoặc khác với pháp luật hiện hành. Theo khoản 10 Điều 62, thực hiện thế nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện theo Nghị định 259 vì có giá trị cao hơn"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ thực hiện sau khi Chính phủ sửa đổi Nghị định"
+        },
+        {
+          "id": "C",
+          "text": "Thực hiện theo quy định mới của cấp có thẩm quyền"
+        },
+        {
+          "id": "D",
+          "text": "Tạm dừng cả hai văn bản cho đến khi có hướng dẫn"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Khoản 10 Điều 62: \"Trường hợp cấp có thẩm quyền ban hành văn bản quy định về công tác cán bộ có nội dung thí điểm hoặc có nội dung khác với quy định của pháp luật hiện hành thì thực hiện theo quy định mới của cấp có thẩm quyền\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 62 khoản 10",
+      "level": "hieu",
+      "part": 7,
+      "article": "Điều 62",
+      "compare": [
+        "chuyen-tiep-moc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q048",
+      "question": "Tổ chức, cá nhân có vi phạm trong công tác tuyển dụng, sử dụng, quản lý viên chức bị xem xét xử lý theo quy định nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quy định của Đảng và của pháp luật, tùy tính chất, mức độ"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ theo quy định của pháp luật về viên chức hiện hành"
+        },
+        {
+          "id": "C",
+          "text": "Theo quy chế nội bộ của đơn vị sự nghiệp công lập"
+        },
+        {
+          "id": "D",
+          "text": "Theo quyết định riêng của Bộ trưởng Bộ Nội vụ"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 2 Điều 63: tổ chức, cá nhân có vi phạm \"thì tùy theo tính chất, mức độ của hành vi vi phạm cấp có thẩm quyền xem xét xử lý theo quy định của Đảng và của pháp luật\".",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 63 khoản 2",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 63"
+    },
+    {
+      "id": "c01b-p7-q049",
+      "question": "Theo khoản 1 Điều 63, ở địa phương, ai có trách nhiệm chỉ đạo người đứng đầu các cơ quan, đơn vị thuộc phạm vi quản lý thực hiện đúng Nghị định 259 khi tuyển dụng, sử dụng, quản lý viên chức?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương"
+        },
+        {
+          "id": "B",
+          "text": "Giám đốc Sở Nội vụ tỉnh, thành phố trực thuộc trung ương"
+        },
+        {
+          "id": "C",
+          "text": "Chủ tịch Hội đồng nhân dân tỉnh, thành phố trực thuộc trung ương"
+        },
+        {
+          "id": "D",
+          "text": "Giám đốc Sở Giáo dục và Đào tạo tỉnh, thành phố trực thuộc trung ương"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Khoản 1 Điều 63: Bộ trưởng, Thủ trưởng cơ quan ngang bộ, người đứng đầu tổ chức do Chính phủ, Thủ tướng thành lập (không phải đơn vị sự nghiệp), \"Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương có trách nhiệm chỉ đạo người đứng đầu các cơ quan, tổ chức, đơn vị thuộc phạm vi quản lý\" thực hiện đúng Nghị định.",
+      "source": "NĐ 259/2026/NĐ-CP, Điều 63 khoản 1",
+      "level": "nho",
+      "part": 7,
+      "article": "Điều 63"
+    },
+    {
+      "id": "c01b-p7-q050",
+      "question": "Theo Mẫu số 01 (Phiếu đăng ký dự tuyển) ban hành kèm Nghị định 259, ảnh dán trên Phiếu có kích thước nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 x 4"
+        },
+        {
+          "id": "B",
+          "text": "2 x 3"
+        },
+        {
+          "id": "C",
+          "text": "4 x 6"
+        },
+        {
+          "id": "D",
+          "text": "4 x 5"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Mẫu số 01 – Phiếu đăng ký dự tuyển có ô \"(Dán ảnh 4 x 6)\" ở đầu Phiếu.",
+      "source": "NĐ 259/2026/NĐ-CP, Phụ lục, Mẫu số 01",
+      "level": "nho",
+      "part": 7,
+      "article": "Phụ lục",
+      "compare": [
+        "mau-bieu-phu-luc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q051",
+      "question": "Văn bằng, chứng chỉ người dự tuyển kê khai trong Phiếu đăng ký dự tuyển (Mẫu số 01) phải bảo đảm điều kiện gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Do cơ quan có thẩm quyền cấp, còn giá trị sử dụng tại thời điểm nộp Phiếu"
+        },
+        {
+          "id": "B",
+          "text": "Đã được công chứng, chứng thực trong thời hạn 06 tháng trước ngày nộp Phiếu"
+        },
+        {
+          "id": "C",
+          "text": "Được cấp trước ngày cơ quan có thẩm quyền ban hành Thông báo tuyển dụng"
+        },
+        {
+          "id": "D",
+          "text": "Được cấp bởi cơ sở đào tạo công lập trong nước hoặc đã được công nhận"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Chú thích 3 Mẫu số 01: \"Văn bằng, chứng chỉ phải bảo đảm do cơ quan có thẩm quyền cấp, còn giá trị sử dụng tại thời điểm nộp Phiếu đăng ký dự tuyển\". Nếu được phép nộp Giấy xác nhận (hoặc giấy tờ tương đương) thì phải nộp bản chính thức khi hoàn thiện hồ sơ tuyển dụng.",
+      "source": "NĐ 259/2026/NĐ-CP, Phụ lục, Mẫu số 01 (chú thích 3)",
+      "level": "hieu",
+      "part": 7,
+      "article": "Phụ lục",
+      "compare": [
+        "mau-bieu-phu-luc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q052",
+      "question": "Theo chú thích của Mẫu số 01, thí sinh không xác nhận hình thức nhận thông báo theo Thông báo tuyển dụng thì phải làm gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không được nộp Phiếu đăng ký dự tuyển cho đến khi xác nhận đúng hình thức thông báo"
+        },
+        {
+          "id": "B",
+          "text": "Nêu rõ lý do, đề xuất 01 hình thức và được Ban kiểm tra Phiếu xác nhận bằng văn bản"
+        },
+        {
+          "id": "C",
+          "text": "Tự chịu trách nhiệm; Hội đồng tuyển dụng gửi mọi thông báo qua đường bưu điện"
+        },
+        {
+          "id": "D",
+          "text": "Đề xuất tối đa 02 hình thức và được Hội đồng tuyển dụng chấp thuận bằng lời nói"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Chú thích 5 Mẫu số 01: thí sinh không xác nhận hình thức nhận thông báo \"thì phải nêu rõ lý do, đồng thời đề xuất 01 hình thức nhận thông báo và phải được sự đồng ý, xác nhận bằng văn bản của Ban kiểm tra Phiếu đăng ký dự tuyển khi tiếp nhận Phiếu đăng ký dự tuyển\".",
+      "source": "NĐ 259/2026/NĐ-CP, Phụ lục, Mẫu số 01 (chú thích 5)",
+      "level": "nho",
+      "part": 7,
+      "article": "Phụ lục",
+      "compare": [
+        "mau-bieu-phu-luc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q053",
+      "question": "Vị trí Quản trị công sở được tuyển chung cho Trường THPT A, B và C. Trong mục Thứ tự ưu tiên của Phiếu đăng ký, chị K ghi Nguyện vọng 1: Trường A, Nguyện vọng 2: Trường C. Theo chú thích Mẫu số 01, nhận định nào đúng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chị K vẫn được xét vào Trường B nếu còn chỉ tiêu sau cùng"
+        },
+        {
+          "id": "B",
+          "text": "Chị K được hiểu là không đăng ký tuyển dụng vào Trường B"
+        },
+        {
+          "id": "C",
+          "text": "Phiếu của chị K không hợp lệ vì không ghi đủ ba nguyện vọng"
+        },
+        {
+          "id": "D",
+          "text": "Ô đơn vị dự tuyển ở đầu Phiếu phải ghi tên Trường C"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Chú thích 6 Mẫu số 01: thí sinh phải đăng ký ít nhất 01 đơn vị; \"Trường hợp thí sinh không lựa chọn cơ quan, tổ chức, đơn vị trong danh sách thì được hiểu là không đăng ký tuyển dụng vào cơ quan, tổ chức, đơn vị đó\". Chú thích 2: ô đơn vị dự tuyển ghi tên đơn vị có thứ tự ưu tiên cao nhất (ở đây là Trường A).",
+      "source": "NĐ 259/2026/NĐ-CP, Phụ lục, Mẫu số 01 (chú thích 2, 6)",
+      "level": "van-dung",
+      "part": 7,
+      "article": "Phụ lục",
+      "compare": [
+        "mau-bieu-phu-luc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q054",
+      "question": "Theo mẫu Hợp đồng làm việc xác định thời hạn (Mẫu số 02), khi đơn vị còn nhu cầu, viên chức được tiếp tục ký kết hợp đồng làm việc trước khi hết hạn hợp đồng bao nhiêu ngày?",
+      "options": [
+        {
+          "id": "A",
+          "text": "60 ngày"
+        },
+        {
+          "id": "B",
+          "text": "30 ngày"
+        },
+        {
+          "id": "C",
+          "text": "45 ngày"
+        },
+        {
+          "id": "D",
+          "text": "90 ngày"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Mẫu số 02, Điều 3: viên chức \"được tiếp tục ký kết hợp đồng làm việc trước khi hết hạn hợp đồng làm việc 60 ngày khi đơn vị sự nghiệp công lập còn nhu cầu\"; Điều 4: người đứng đầu đơn vị phải ký tiếp trước khi hết hạn 60 ngày nếu đơn vị còn nhu cầu và viên chức đáp ứng đủ yêu cầu.",
+      "source": "NĐ 259/2026/NĐ-CP, Phụ lục, Mẫu số 02 Điều 3, Điều 4",
+      "level": "nho",
+      "part": 7,
+      "article": "Phụ lục",
+      "compare": [
+        "mau-bieu-phu-luc"
+      ]
+    },
+    {
+      "id": "c01b-p7-q055",
+      "question": "Hợp đồng làm việc xác định thời hạn dành cho người dưới 18 tuổi (Mẫu số 03) khác Mẫu số 02 ở điểm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không có thời gian tập sự; làm 03 bản; thời hạn tối đa 12 tháng kể từ ngày ký"
+        },
+        {
+          "id": "B",
+          "text": "Có thêm người bảo lãnh; làm 02 bản; thời hạn đến khi người đó đủ 18 tuổi"
+        },
+        {
+          "id": "C",
+          "text": "Có thêm người đại diện theo pháp luật; làm 04 bản; thời hạn đến khi đủ 18 tuổi"
+        },
+        {
+          "id": "D",
+          "text": "Có thêm người đại diện theo pháp luật; làm 03 bản; thời hạn 05 năm kể từ ngày ký"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Mẫu số 03 có thêm mục \"người đại diện theo pháp luật\" của người được tuyển dụng; hợp đồng \"làm thành 04 bản\" (đơn vị giữ 02, viên chức giữ 01, còn lại cho người đại diện theo pháp luật), thời hạn \"từ khi bắt đầu ký đến khi đủ 18 tuổi\". Mẫu số 02 làm thành 03 bản (đơn vị giữ 02, viên chức giữ 01).",
+      "source": "NĐ 259/2026/NĐ-CP, Phụ lục, Mẫu số 02, Mẫu số 03",
+      "level": "hieu",
+      "part": 7,
+      "article": "Phụ lục",
+      "compare": [
+        "mau-bieu-phu-luc"
+      ]
     }
   ],
   "essays": [],
@@ -10025,6 +13715,379 @@
         ]
       ],
       "note": "Bước 1, 2, 4 tính tỷ lệ trên tổng số người triệu tập; bước 3 tính trên số người triệu tập có mặt."
+    },
+    {
+      "id": "boi-duong-chuong-trinh",
+      "title": "Bồi dưỡng viên chức: ai xây dựng chương trình, ai quy định chứng chỉ",
+      "columns": [
+        "Loại chương trình bồi dưỡng",
+        "Chương trình, tài liệu (khoản 3, 4 Điều 49)",
+        "Chứng chỉ (khoản 5 Điều 49)"
+      ],
+      "rows": [
+        [
+          "Lý luận chính trị; kiến thức quốc phòng và an ninh",
+          "Theo quy định của cơ quan có thẩm quyền",
+          "—"
+        ],
+        [
+          "Theo yêu cầu của chuẩn nghề nghiệp (nếu có)",
+          "Bộ quản lý ngành, lĩnh vực xây dựng, ban hành và quản lý",
+          "Bộ quản lý ngành, lĩnh vực quy định việc in, cấp, quản lý, sử dụng"
+        ],
+        [
+          "Theo yêu cầu vị trí việc làm",
+          "Cơ quan quản lý viên chức xây dựng, ban hành và quản lý (đối với viên chức thuộc thẩm quyền quản lý); thời gian thực hiện tối đa 02 tuần",
+          "Cơ sở đào tạo, bồi dưỡng quy định và theo các quy định pháp luật có liên quan"
+        ]
+      ],
+      "note": "Nội dung bồi dưỡng (khoản 1 Điều 49): lý luận chính trị; quốc phòng và an ninh; chuẩn nghề nghiệp; vị trí việc làm; khoa học công nghệ, đổi mới sáng tạo, chuyển đổi số. Hình thức: tập trung; trực tuyến; kết hợp trực tiếp và trực tuyến. Đơn vị sự nghiệp lập Kế hoạch đào tạo, bồi dưỡng hằng năm (Điều 47). Kinh phí: nguồn tài chính của đơn vị, của cơ quan quản lý viên chức hoặc nguồn khác; hỗ trợ viên chức nữ (ưu tiên nữ mang theo con dưới 36 tháng tuổi) và viên chức người dân tộc thiểu số (Điều 50)."
+    },
+    {
+      "id": "dao-tao-sau-dai-hoc",
+      "title": "Cử viên chức đi đào tạo sau đại học và đền bù chi phí đào tạo",
+      "columns": [
+        "Nội dung",
+        "Quy định"
+      ],
+      "rows": [
+        [
+          "Mục đích",
+          "Nâng cao trình độ chuyên môn, nghiệp vụ, phát triển nguồn nhân lực chất lượng cao theo ngành, lĩnh vực hoạt động của đơn vị"
+        ],
+        [
+          "Căn cứ thực hiện đào tạo",
+          "Pháp luật về giáo dục và đào tạo"
+        ],
+        [
+          "Điều kiện cử đi",
+          "Theo quy định chung của cơ quan quản lý viên chức hoặc đơn vị sự nghiệp công lập quy định cụ thể"
+        ],
+        [
+          "Cam kết của viên chức",
+          "Thực hiện nhiệm vụ theo cơ chế thỏa thuận với cơ quan, đơn vị; đi theo chương trình, đề án được phê duyệt thì theo yêu cầu của chương trình, đề án đó"
+        ],
+        [
+          "Thỏa thuận về đền bù",
+          "TRƯỚC khi quyết định cử đi: các trường hợp phải đền bù, mức đền bù, chi phí phải đền bù, biện pháp thu hồi chi phí đền bù"
+        ],
+        [
+          "Khi phải đền bù",
+          "Thực hiện theo thỏa thuận và các yêu cầu khác của cơ quan, đơn vị (nếu có), trừ trường hợp cấp có thẩm quyền quy định khác"
+        ],
+        [
+          "Không đền bù hoặc không thống nhất",
+          "Các bên liên quan có quyền khởi kiện tại Tòa án có thẩm quyền"
+        ]
+      ],
+      "note": "Viên chức chưa phục vụ đủ thời gian theo cam kết mà thôi việc thì không được hưởng trợ cấp thôi việc (điểm b khoản 3 Điều 53)."
+    },
+    {
+      "id": "thoi-viec-thu-tuc",
+      "title": "Các trường hợp thôi việc và thủ tục giải quyết",
+      "columns": [
+        "Trường hợp thôi việc (khoản 1 Điều 51)",
+        "Thủ tục, thời hạn (khoản 2 Điều 52)"
+      ],
+      "rows": [
+        [
+          "a) Chấm dứt, đơn phương chấm dứt hợp đồng theo pháp luật lao động",
+          "Theo pháp luật lao động"
+        ],
+        [
+          "b) Bị kỷ luật buộc thôi việc",
+          "Quyết định xử lý kỷ luật đồng thời là Quyết định cho thôi việc"
+        ],
+        [
+          "b) Đương nhiên bị buộc thôi việc (khoản 3 Điều 35 Luật Viên chức)",
+          "Ban hành Quyết định cho thôi việc ngay sau khi bản án, quyết định của Tòa án có hiệu lực"
+        ],
+        [
+          "c) Không đáp ứng yêu cầu nhiệm vụ mà không có vị trí việc làm thấp hơn; xếp loại không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ",
+          "Trong 10 ngày kể từ ngày có kết quả đánh giá, xếp loại: người đứng đầu đơn vị (người đứng đầu cơ quan quản lý nếu là người đứng đầu đơn vị) lập Hội đồng xem xét kết quả, rà soát vị trí việc làm, trao đổi với viên chức, báo cáo người có thẩm quyền quyết định"
+        ],
+        [
+          "d) Sắp xếp, tổ chức lại không còn vị trí việc làm phù hợp; đơn vị bị giải thể",
+          "Trong 15 ngày kể từ ngày giải thể hoặc sắp xếp, tổ chức lại: người đứng đầu cơ quan có thẩm quyền ra Quyết định cho thôi việc"
+        ]
+      ],
+      "note": "Thẩm quyền (khoản 1 Điều 52): người đứng đầu đơn vị quyết định với cấp phó của mình, người đứng đầu và cấp phó đơn vị thuộc, trực thuộc, viên chức không giữ chức vụ; người đứng đầu cơ quan quản lý đơn vị sự nghiệp quyết định với người đứng đầu đơn vị. Chưa giải quyết thôi việc (khoản 2 Điều 51): đang xem xét kỷ luật, bị truy cứu trách nhiệm hình sự; đang giải quyết khiếu nại, tố cáo (đã có quyết định thành lập Tổ xác minh), bị kiến nghị xử lý theo kết luận thanh tra, kiểm toán (trừ khi được cấp có thẩm quyền cho phép); do yêu cầu công tác, chưa có người thay thế. Chưa thanh toán xong tiền, tài sản: vẫn cho thôi việc nhưng không giải quyết chế độ thôi việc, trợ cấp mất việc làm, trợ cấp thất nghiệp (khoản 3 Điều 52)."
+    },
+    {
+      "id": "tro-cap-thoi-viec",
+      "title": "Trợ cấp thôi việc: nguồn chi trả theo nhóm đơn vị",
+      "columns": [
+        "Nhóm đơn vị sự nghiệp công lập",
+        "Nguồn kinh phí chi trả trợ cấp thôi việc (khoản 4 Điều 53)"
+      ],
+      "rows": [
+        [
+          "Nhóm 1 và nhóm 2",
+          "Nguồn kinh phí tự bảo đảm của đơn vị"
+        ],
+        [
+          "Nhóm 3",
+          "Nguồn thu hoạt động sự nghiệp, nguồn ngân sách nhà nước cấp hỗ trợ thực hiện cơ chế tự chủ tài chính (nếu có)"
+        ],
+        [
+          "Nhóm 4",
+          "Nguồn kinh phí chi thường xuyên theo pháp luật về cơ chế tự chủ tài chính"
+        ]
+      ],
+      "note": "Mức, cách tính trợ cấp thôi việc, trợ cấp thất nghiệp theo pháp luật lao động, pháp luật về bảo hiểm xã hội. KHÔNG được hưởng trợ cấp thôi việc: bị kỷ luật buộc thôi việc; chưa phục vụ đủ thời gian theo cam kết; theo thỏa thuận trong hợp đồng; trường hợp khác theo pháp luật lao động và pháp luật về ngành, lĩnh vực. Viên chức thôi việc được xác nhận thời gian có đóng bảo hiểm xã hội."
+    },
+    {
+      "id": "nghi-huu-moc",
+      "title": "Thủ tục nghỉ hưu: các mốc thời gian",
+      "columns": [
+        "Mốc",
+        "Việc phải làm",
+        "Ai thực hiện"
+      ],
+      "rows": [
+        [
+          "Trước 06 tháng",
+          "Thông báo bằng văn bản về thời điểm nghỉ hưu để viên chức biết và chuẩn bị người thay thế",
+          "Đơn vị sự nghiệp công lập"
+        ],
+        [
+          "Trước 03 tháng",
+          "Ra quyết định nghỉ hưu",
+          "Cơ quan có thẩm quyền"
+        ],
+        [
+          "Sau khi có quyết định",
+          "Làm thủ tục để viên chức hưởng chế độ bảo hiểm xã hội khi nghỉ hưu",
+          "Cơ quan, đơn vị phối hợp với tổ chức bảo hiểm xã hội"
+        ],
+        [
+          "Ít nhất trước 03 ngày làm việc",
+          "Bàn giao hồ sơ, tài liệu, công việc đang làm cho người được phân công tiếp nhận",
+          "Viên chức nghỉ hưu"
+        ],
+        [
+          "Thời điểm nghỉ hưu",
+          "Ngày 01 của tháng liền kề sau tháng đủ tuổi nghỉ hưu (hoặc thời điểm đã được lùi); từ đây được nghỉ hưu và hưởng chế độ bảo hiểm xã hội",
+          "—"
+        ]
+      ],
+      "note": "Tuổi nghỉ hưu của viên chức theo tuổi nghỉ hưu của người lao động theo pháp luật lao động (khoản 1 Điều 54)."
+    },
+    {
+      "id": "lui-nghi-huu",
+      "title": "Lùi thời điểm nghỉ hưu",
+      "columns": [
+        "Thời gian lùi tối đa",
+        "Trường hợp (khoản 2 Điều 54)"
+      ],
+      "rows": [
+        [
+          "Không quá 01 tháng",
+          "Thời điểm nghỉ hưu trùng ngày nghỉ Tết Nguyên đán; vợ hoặc chồng, bố, mẹ (vợ hoặc chồng), con từ trần, bị Tòa án tuyên bố mất tích; bản thân và gia đình bị thiệt hại do thiên tai, địch họa, hỏa hoạn"
+        ],
+        [
+          "Không quá 03 tháng",
+          "Bị bệnh nặng hoặc bị tai nạn có giấy xác nhận của bệnh viện"
+        ],
+        [
+          "Không quá 06 tháng",
+          "Đang điều trị bệnh thuộc danh mục bệnh cần chữa trị dài ngày do Bộ Y tế ban hành, có giấy xác nhận của bệnh viện"
+        ]
+      ],
+      "note": "Thuộc nhiều trường hợp: chỉ áp dụng một trường hợp có thời gian lùi nhiều nhất (không cộng dồn). Người đứng đầu cơ quan, đơn vị có thẩm quyền quản lý viên chức quyết định, trừ khi viên chức không có nguyện vọng lùi (khoản 3 Điều 54)."
+    },
+    {
+      "id": "noi-dung-quan-ly",
+      "title": "Nội dung quản lý nhà nước về viên chức (khoản 1 Điều 55): điểm a–h",
+      "columns": [
+        "Điểm",
+        "Nội dung"
+      ],
+      "rows": [
+        [
+          "a",
+          "Ban hành, trình ban hành và tổ chức thực hiện văn bản quy phạm pháp luật về viên chức"
+        ],
+        [
+          "b",
+          "Xây dựng, quản lý vị trí việc làm"
+        ],
+        [
+          "c",
+          "Quản lý, sử dụng biên chế viên chức; phê duyệt, điều chỉnh vị trí việc làm và tỷ lệ viên chức bố trí theo bậc nghề nghiệp"
+        ],
+        [
+          "d",
+          "Tuyển dụng, tiếp nhận; quy hoạch, bổ nhiệm, bổ nhiệm lại, kéo dài thời gian giữ chức vụ; điều động, luân chuyển, biệt phái; tạm đình chỉ, cho thôi giữ chức vụ; từ chức, miễn nhiệm, kỷ luật; thay đổi vị trí việc làm, thay đổi hoặc xếp vào bậc nghề nghiệp"
+        ],
+        [
+          "đ",
+          "Sử dụng, phân công, bố trí, kiểm tra, đánh giá; đào tạo, bồi dưỡng, thi đua, khen thưởng; tạm đình chỉ công tác, chức vụ; chế độ tiền lương, cho thôi việc, nghỉ hưu và chế độ, chính sách khác"
+        ],
+        [
+          "e",
+          "Thanh tra, kiểm tra việc thực hiện hoạt động nghề nghiệp; giải quyết khiếu nại, tố cáo"
+        ],
+        [
+          "g",
+          "Ứng dụng khoa học, công nghệ, chuyển đổi số; xây dựng, cập nhật hệ thống thông tin quản lý viên chức"
+        ],
+        [
+          "h",
+          "Nội dung quản lý khác trong công tác cán bộ theo thẩm quyền và theo quy định của Đảng"
+        ]
+      ],
+      "note": "Mẹo nhớ: điểm d là nhóm \"nhân sự\" (tuyển, bổ nhiệm, điều động, kỷ luật) — bộ và UBND cấp tỉnh được PHÂN CẤP nhóm này. Điểm đ là nhóm \"sử dụng hằng ngày\" (phân công, đánh giá, đào tạo, khen thưởng, lương, thôi việc, nghỉ hưu) — đơn vị nhóm 3, nhóm 4 trực tiếp làm."
+    },
+    {
+      "id": "chu-the-quan-ly",
+      "title": "Ai làm gì trong quản lý viên chức (Điều 55–60)",
+      "columns": [
+        "Chủ thể",
+        "Nhiệm vụ nổi bật",
+        "Phân cấp, ủy quyền"
+      ],
+      "rows": [
+        [
+          "Bộ Nội vụ (Điều 56)",
+          "Chịu trách nhiệm trước Chính phủ; xây dựng luật, văn bản quy phạm pháp luật về viên chức; hướng dẫn, kiểm tra về vị trí việc làm; ban hành quy chế, nội quy thi tuyển, xét tuyển; chủ trì dữ liệu hồ sơ điện tử, đồng bộ vào Cơ sở dữ liệu quốc gia về CBCCVC; kiểm tra, giám sát; giải quyết khiếu nại, tố cáo",
+          "—"
+        ],
+        [
+          "Bộ, cơ quan ngang bộ (Điều 55, 57)",
+          "Ban hành quy hoạch, kế hoạch phát triển đội ngũ; quy tắc ứng xử của viên chức ngành (nếu có); thực hiện điểm c, d, e, g, h",
+          "Phân cấp nội dung điểm d"
+        ],
+        [
+          "UBND cấp tỉnh (Điều 55, 58)",
+          "Ban hành văn bản quy phạm pháp luật về viên chức theo thẩm quyền; quy hoạch, kế hoạch phát triển đội ngũ; thực hiện điểm c, d, e, g, h; hướng dẫn, kiểm tra",
+          "Phân cấp nội dung điểm d"
+        ],
+        [
+          "Chủ tịch UBND cấp tỉnh (Điều 58)",
+          "Thực hiện điểm a; làm theo ủy quyền của UBND cấp tỉnh; tổ chức thực hiện điểm b, c, e, g, h; tổ chức thực hiện điểm d khi UBND cấp tỉnh KHÔNG phân cấp, ủy quyền",
+          "Phân cấp nội dung thuộc thẩm quyền"
+        ],
+        [
+          "Cơ quan quản lý đơn vị sự nghiệp (Điều 59)",
+          "Quản lý người đứng đầu đơn vị sự nghiệp thuộc thẩm quyền; làm thay nội dung của đơn vị khi đơn vị không triển khai được vì lý do khách quan",
+          "Phân cấp, ủy quyền cho người đứng đầu đơn vị"
+        ],
+        [
+          "Đơn vị nhóm 1, nhóm 2 (khoản 1 Điều 60)",
+          "Thực hiện điểm c, d, đ, g, h (trừ đối với người đứng đầu); báo cáo trước 31/12 hằng năm (trừ khi đã quản lý hồ sơ trên môi trường điện tử); hồ sơ điện tử, lưu giữ hồ sơ; giải quyết khiếu nại, tố cáo theo thẩm quyền",
+          "Thẩm quyền khác theo phân cấp, ủy quyền"
+        ],
+        [
+          "Đơn vị nhóm 3, nhóm 4 (khoản 2 Điều 60)",
+          "Thực hiện điểm đ; hồ sơ điện tử, lưu giữ hồ sơ; giải quyết khiếu nại, tố cáo theo thẩm quyền",
+          "Công tác cán bộ khác: theo phân cấp, ủy quyền của cơ quan có thẩm quyền"
+        ]
+      ],
+      "note": "Cơ quan có thẩm quyền quản lý viên chức ban hành văn bản quản lý đội ngũ theo thẩm quyền (điểm c khoản 2 Điều 55). Ai được giao hoặc được phân cấp thẩm quyền đều được ủy quyền tiếp cho người khác, trừ nội dung pháp luật không cho phép ủy quyền (khoản 3 Điều 55)."
+    },
+    {
+      "id": "chuyen-tiep-moc",
+      "title": "Điều khoản chuyển tiếp: trường hợp và mốc thời gian",
+      "columns": [
+        "Trường hợp",
+        "Xử lý",
+        "Thời hạn, mốc"
+      ],
+      "rows": [
+        [
+          "Đề án, kế hoạch tuyển dụng đã duyệt trước 01/7/2026 (khoản 1a)",
+          "Tiếp tục thực hiện; hết hạn mà chưa xong thì làm theo Nghị định 259",
+          "06 tháng kể từ 01/7/2026"
+        ],
+        [
+          "Xong quy trình tuyển dụng trước 01/7/2026, chưa có quyết định (khoản 1b)",
+          "Quyết định tuyển dụng, bổ nhiệm, xếp lương theo hạng chức danh nghề nghiệp; KHÔNG tập sự",
+          "Hiệu lực 30/6/2026; hưởng lương từ 01/7/2026"
+        ],
+        [
+          "Tuyển dụng từ 01/7/2026, đơn vị chưa được duyệt vị trí việc làm theo NĐ 232/2026 (khoản 1c)",
+          "Quyết định tuyển dụng, xếp lương theo hạng chức danh nghề nghiệp của vị trí tuyển dụng",
+          "—"
+        ],
+        [
+          "Quyết định bổ nhiệm, xếp lương chức danh nghề nghiệp ban hành trước 01/7/2026 (khoản 2a)",
+          "Tiếp tục áp dụng; khi chuyển sang bậc vị trí việc làm: 01 quyết định chung hoặc quyết định từng người",
+          "Đến khi chuyển xếp theo NĐ 232/2026"
+        ],
+        [
+          "Đạt kết quả xét thăng hạng trước 01/7/2026, chưa có quyết định (khoản 2b)",
+          "Quyết định bổ nhiệm chức danh nghề nghiệp và xếp lương",
+          "Hiệu lực 30/6/2026; lương mới từ 01/7/2026"
+        ],
+        [
+          "Đề án xét thăng hạng đã duyệt trước 01/7/2026 (khoản 2c)",
+          "Tiếp tục theo Đề án; người đạt được xếp lương theo hạng dự xét, sau đó chuyển sang bậc vị trí việc làm",
+          "03 tháng; xếp lương từ ngày ban hành quyết định"
+        ],
+        [
+          "Khóa bồi dưỡng theo tiêu chuẩn chức danh nghề nghiệp chuyên ngành (NĐ 101/2017) (khoản 3a)",
+          "Phải hoàn thành",
+          "Trước 30/9/2026"
+        ],
+        [
+          "Đã được cử đi đào tạo sau đại học trước 01/7/2026 (khoản 3b)",
+          "Theo quyết định cử đi đào tạo, thỏa thuận đã ký; thỏa thuận đền bù theo Nghị định 259 nhưng KHÔNG cao hơn mức của NĐ 101/2017",
+          "—"
+        ],
+        [
+          "Đang đào tạo sau đại học, được hưởng chính sách tinh giản biên chế theo NĐ 154/2025 (khoản 3c)",
+          "KHÔNG phải đền bù chi phí đào tạo",
+          "—"
+        ],
+        [
+          "Đã giao quyền trước 01/7/2026 và đến 01/7/2026 đã quá 12 tháng (khoản 4)",
+          "Cấp có thẩm quyền bố trí nhân sự theo Nghị định 259",
+          "Trong 03 tháng kể từ 01/7/2026"
+        ],
+        [
+          "Đã giao phụ trách trước 01/7/2026 (khoản 4)",
+          "Cấp có thẩm quyền bố trí nhân sự theo Nghị định 259 (không cần điều kiện quá 12 tháng)",
+          "Trong 03 tháng kể từ 01/7/2026"
+        ],
+        [
+          "Đang tập sự theo Luật Viên chức 58/2010 (khoản 5)",
+          "Xếp lương vào bậc nghề nghiệp tương ứng hạng chức danh nghề nghiệp của vị trí tuyển dụng",
+          "Từ 01/7/2026"
+        ]
+      ],
+      "note": "Hiệu lực từ 01/7/2026; hết hiệu lực NĐ 115/2020, NĐ 85/2023 (tuyển dụng, sử dụng, quản lý viên chức) và NĐ 101/2017, NĐ 89/2021 (đào tạo, bồi dưỡng) (Điều 61). Áp dụng (khoản 6–10 Điều 62): Bộ Quốc phòng, Bộ Công an do Bộ trưởng quyết định; cơ quan được giao biên chế viên chức mà không phải đơn vị sự nghiệp tự quyết định áp dụng; đơn vị sự nghiệp thuộc tổ chức chính trị xã hội - nghề nghiệp, tổ chức xã hội, thuộc đơn vị sự nghiệp công lập, thuộc doanh nghiệp nhà nước được áp dụng; nhà giáo: pháp luật về nhà giáo có quy định khác thì theo pháp luật về nhà giáo và hướng dẫn của Bộ Giáo dục và Đào tạo; văn bản thí điểm của cấp có thẩm quyền: theo quy định mới."
+    },
+    {
+      "id": "mau-bieu-phu-luc",
+      "title": "Các mẫu trong Phụ lục",
+      "columns": [
+        "Mẫu",
+        "Dùng cho",
+        "Điểm cần nhớ"
+      ],
+      "rows": [
+        [
+          "Mẫu số 01",
+          "Phiếu đăng ký dự tuyển",
+          "Dán ảnh 4 x 6; văn bằng, chứng chỉ do cơ quan có thẩm quyền cấp, còn giá trị khi nộp Phiếu; mục V (Thứ tự ưu tiên) chỉ dùng cho vị trí tuyển dụng chung: đăng ký ít nhất 01 đơn vị, đơn vị không chọn thì coi như không đăng ký, ô đơn vị dự tuyển ghi đơn vị có thứ tự ưu tiên cao nhất; không xác nhận hình thức nhận thông báo thì nêu lý do, đề xuất 01 hình thức, được Ban kiểm tra Phiếu xác nhận bằng văn bản"
+        ],
+        [
+          "Mẫu số 02",
+          "Hợp đồng làm việc xác định thời hạn",
+          "Đơn vị còn nhu cầu thì ký tiếp trước khi hết hạn hợp đồng 60 ngày; làm thành 03 bản (đơn vị giữ 02, viên chức giữ 01)"
+        ],
+        [
+          "Mẫu số 03",
+          "Hợp đồng làm việc xác định thời hạn (dành cho người dưới 18 tuổi)",
+          "Có thêm người đại diện theo pháp luật; thời hạn từ khi ký đến khi đủ 18 tuổi; làm thành 04 bản"
+        ],
+        [
+          "Mẫu số 04",
+          "Hợp đồng làm việc không xác định thời hạn",
+          "Làm thành 03 bản (đơn vị giữ 02, viên chức giữ 01)"
+        ]
+      ]
     }
   ]
 }

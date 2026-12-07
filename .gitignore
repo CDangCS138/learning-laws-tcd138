@@ -3,3 +3,8 @@ dist/
 dist-electron/
 release/
 dist-web/
+tien-trinh/*.tmp
+__pycache__/
+*.pyc
+tien-trinh/progress.json
+tien-trinh/sao-luu/

@@ -4,7 +4,8 @@ App ôn thi offline: React 19 + TypeScript + Vite 8, CSS thuần, không backend
 Trả lời người dùng bằng **tiếng Việt**, ngắn gọn.
 
 ## Lệnh hay dùng
-- `npm run dev:web` → http://localhost:5173 (xem thử)
+- `npm run app` hoặc bấm đúp `Mo-app-on-thi.command` → http://127.0.0.1:5174, **cách người dùng mở app hằng ngày**: phục vụ `dist-web/index.html`, tiến trình tự lưu vào `tien-trinh/progress.json` (+ sao lưu mỗi ngày ở `tien-trinh/sao-luu/`, giữ 30 bản). Code: `scripts/serve.mjs`, `scripts/progress-store.mjs`.
+- `npm run dev:web` → http://localhost:5173 (xem thử; cũng lưu vào `tien-trinh/progress.json`)
 - `npm run build:web` → `dist-web/index.html` (mở thẳng bằng file://). **Luôn dùng bản web, KHÔNG build Electron/exe.**
 - `npm run check-data` → kiểm tra dữ liệu (chạy sau mỗi lần sửa câu hỏi, phải ra "✓ Dữ liệu hợp lệ").
 
@@ -44,6 +45,7 @@ Trả lời người dùng bằng **tiếng Việt**, ngắn gọn.
 
 ## Ghi chú kỹ thuật
 - Tiến trình làm dở được lưu localStorage (`progress`, `exam`, `route`) để khôi phục sau khi tải lại trang.
+- Mở bằng file:// thì không có server: `src/utils/progressFile.ts` + ô "💾 Lưu tiến trình" (`ProgressFileBox`) cho chọn file .json để tự ghi (Chrome/Edge) hoặc Xuất/Nhập. Khi chạy qua server, ô này chỉ báo trạng thái lưu vào dự án.
 - localStorage prefix `onthi-qtcs:`; thống kê theo phần dùng key `${chapterId}#p${part}`.
 - Chương order 1.5 hiển thị "1B" (`chapterLabel` trong `src/utils/quiz.ts`). Thi thử Vòng 1 lấy chương 1, 1B, 2, 3.
 - Chương 2 (Luật Viên chức 129/2025) cần `sources/chuong-02/` — chờ người dùng bổ sung rồi mới soạn ("next step").
