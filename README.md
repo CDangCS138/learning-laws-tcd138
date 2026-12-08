@@ -71,6 +71,7 @@ Mỗi chương là một file `src/data/chapters/chuong-XX.md`, nội dung là *
         { "id": "C", "text": "…" }, { "id": "D", "text": "…" }
       ],
       "correctAnswer": "B",
+      "extraDistractors": [ "…", "…" ],
       "explanation": "Vì sao B đúng (1–3 câu).",
       "source": "Luật Viên chức 129/2025/QH15, khoản 1 Điều …",
       "level": "nho"
@@ -83,6 +84,7 @@ Mỗi chương là một file `src/data/chapters/chuong-XX.md`, nội dung là *
 ```
 
 - `status`: `da-soan` (đã soạn) hoặc `chua-soan` (app hiện "Chưa soạn câu hỏi — nhắn 'next step' cho AI").
+- `extraDistractors` (không bắt buộc): kho phương án sai bổ sung; mỗi lần hiện câu app rút ngẫu nhiên 3 phương án sai trong (3 phương án sai của `options` + kho), nên người học phải nhớ nội dung chứ không nhớ mặt phương án. Mọi phương án trong kho phải sai chắc chắn theo văn bản.
 - `level`: `nho` / `hieu` / `van-dung`. `essays[].type`: `viet` (180 phút) / `phong-van` (30 phút).
 - `id` câu hỏi phải **duy nhất** và **không nên đổi** sau khi đã học (danh sách câu sai lưu theo id).
 - Thêm chương mới = thêm file `.md` mới vào `src/data/chapters/`, **không cần sửa code**.
@@ -94,7 +96,7 @@ Sau khi sửa, luôn chạy:
 npm run check-data
 ```
 
-Lệnh in bảng thống kê từng chương và báo lỗi nếu: JSON hỏng, trùng id, không đủ 4 phương án, `correctAnswer` không tồn tại, thiếu nguồn, phân bố đáp án A/B/C/D lệch khỏi 22–28% hoặc có 3 câu liền cùng đáp án, phương án chênh độ dài (ngắn nhất < 70% dài nhất), phương án đúng là dài nhất ở hơn 30% số câu, "Tất cả đều đúng" vượt 5% hoặc luôn đúng, câu phủ định vượt 15% hoặc không viết HOA. Nếu dữ liệu lỗi, app cũng hiện màn hình báo lỗi ghi rõ file và trường bị sai.
+Lệnh in bảng thống kê từng chương và báo lỗi nếu: JSON hỏng, trùng id, không đủ 4 phương án, `correctAnswer` không tồn tại, thiếu nguồn, phân bố đáp án A/B/C/D lệch khỏi 22–28% hoặc có 3 câu liền cùng đáp án, phương án chênh độ dài (ngắn nhất < 70% dài nhất, tính cả kho), phương án đúng là dài nhất ở hơn 30% số câu (câu có kho tính theo xác suất khi rút 3), kho trùng phương án hoặc có "Tất cả / Cả A và B", "Tất cả đều đúng" vượt 5% hoặc luôn đúng, câu phủ định vượt 15% hoặc không viết HOA. Nếu dữ liệu lỗi, app cũng hiện màn hình báo lỗi ghi rõ file và trường bị sai.
 
 ## 6. Sử dụng app
 

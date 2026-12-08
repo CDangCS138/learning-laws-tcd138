@@ -5,8 +5,10 @@ import type { Chapter, OptionId, QuestionWithChapter } from '../types';
 import {
 	chapterLabel,
 	formatTime,
+	fromLayout,
 	isTyping,
 	keyToIndex,
+	layoutOf,
 	percent,
 	prepare,
 	questionsOf,
@@ -54,7 +56,8 @@ interface ExamSnapshot {
 	config: ExamConfig;
 	requested: number;
 	startedAt: number;
-	items: { id: string; opts: string[] }[];
+	/** layout = layoutOf (bản mới); opts = id phương án theo thứ tự hiện (bản cũ) */
+	items: { id: string; layout?: string; opts?: string[] }[];
 	answers: Record<string, OptionId>;
 	index: number;
 }
@@ -67,9 +70,10 @@ function loadExam(chapters: Chapter[]): { exam: RunningExam; answers: Record<str
 	for (const it of s.items) {
 		const q = byId.get(it.id);
 		if (!q) return null; // dữ liệu đã đổi → bỏ bài cũ
-		const opts = it.opts.map((id) => q.options.find((o) => o.id === id));
-		if (opts.some((o) => !o) || opts.length !== q.options.length) return null;
-		items.push({ question: q, options: opts as typeof q.options });
+		const layout = it.layout ?? (it.opts ?? []).map((id) => `${id}${q.options.findIndex((o) => o.id === id)}`).join('');
+		const item = fromLayout(q, layout);
+		if (!item) return null;
+		items.push(item);
 	}
 	if (items.length === 0) return null;
 	return {
@@ -84,7 +88,7 @@ function saveExam(exam: RunningExam, answers: Record<string, OptionId>, index: n
 		config: exam.config,
 		requested: exam.requested,
 		startedAt: exam.startedAt,
-		items: exam.items.map((it) => ({ id: it.question.id, opts: it.options.map((o) => o.id) })),
+		items: exam.items.map((it) => ({ id: it.question.id, layout: layoutOf(it) })),
 		answers,
 		index,
 	};

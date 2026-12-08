@@ -1,7 +1,10 @@
 """Thư viện dùng chung để thêm câu hỏi NĐ 259 vào chuong-01b-nd259.md.
 
-append_items(path, part, prefix, items, seed, counts=None, start=1, keypoints=None)
- - items: (level, article, src, question, correct, [3 nhiễu], explanation)
+append_items(path, part, prefix, items, seed, counts=None, keypoints=None, law=ND)
+ - law: tên văn bản ghi ở đầu "source" (mặc định NĐ 259; Chương 2 dùng Luật Viên chức).
+ - items: (level, article, src, question, correct, [nhiễu…], explanation)
+   [nhiễu…] có 3 phương án sai, hoặc 6–8 (kho): 3 cái đầu vào options, phần còn lại vào "extraDistractors";
+   app mỗi lần lấy ngẫu nhiên 3 phương án sai trong cả kho.
  - counts: dict chữ → số câu cần (nếu muốn cân bằng với phần đã có); mặc định chia đều.
  - Câu được xếp theo (part, thứ tự thêm) để giữ nguyên thứ tự điều trong phần.
 """
@@ -26,20 +29,27 @@ def sequence(n, seed, counts=None, prev=()):
     raise RuntimeError('không tìm được chuỗi đáp án')
 
 
-def build(part, prefix, items, seed, counts=None, start=1, prev=()):
+def build(part, prefix, items, seed, counts=None, start=1, prev=(), law=ND):
     seq = sequence(len(items), seed, counts, prev)
     out = []
     for i, ((level, article, src, question, correct, distractors, expl), letter) in enumerate(zip(items, seq), start):
-        assert len(distractors) == 3, question
-        texts = list(distractors)
+        assert len(distractors) >= 3, question
+        texts = list(distractors[:3])
         texts.insert('ABCD'.index(letter), correct)
-        out.append({
+        norm = [t.strip().lower() for t in [correct, *distractors]]
+        assert len(set(norm)) == len(norm), f'phương án trùng: {question}'
+        q = {
             'id': f'{prefix}-q{i:03d}',
             'question': question,
             'options': [{'id': k, 'text': t} for k, t in zip('ABCD', texts)],
             'correctAnswer': letter,
+        }
+        if len(distractors) > 3:
+            q['extraDistractors'] = list(distractors[3:])
+        out.append({
+            **q,
             'explanation': expl,
-            'source': f'{ND}, {src}',
+            'source': f'{law}, {src}',
             'level': level,
             'part': part,
             'article': article,
@@ -47,12 +57,12 @@ def build(part, prefix, items, seed, counts=None, start=1, prev=()):
     return out
 
 
-def append_items(path, part, prefix, items, seed, counts=None, keypoints=None):
+def append_items(path, part, prefix, items, seed, counts=None, keypoints=None, law=ND):
     c = json.load(open(path, encoding='utf-8'))
     existing = [q for q in c['questions'] if q.get('part') == part]
     start = len(existing) + 1
     prev = [q['correctAnswer'] for q in existing]
-    new = build(part, prefix, items, seed, counts, start, prev)
+    new = build(part, prefix, items, seed, counts, start, prev, law)
     ids = {q['id'] for q in c['questions']}
     assert not any(q['id'] in ids for q in new), 'id trùng'
     texts = {q['question'] for q in c['questions']}
@@ -68,15 +78,16 @@ def append_items(path, part, prefix, items, seed, counts=None, keypoints=None):
 
 
 def lencheck(items, show_all=False):
-    """In ra các câu vi phạm độ dài phương án và các câu có đáp án đúng dài nhất."""
-    longest = 0
+    """In ra các câu vi phạm độ dài phương án (tính cả kho) và xác suất đáp án đúng là phương án dài nhất."""
+    from math import comb
+    longest = 0.0
     for i, it in enumerate(items, 1):
         correct, ds = it[4], it[5]
         L = [len(correct)] + [len(d) for d in ds]
         mx, mn = max(L), min(L)
         bad = mn < 0.7 * mx and mx - mn > 5
-        cl = L[0] == mx and L.count(mx) == 1
-        longest += cl
-        if bad or show_all:
-            print(f'#{i:02d} {"BAD " if bad else "    "}{"CL" if cl else "  "} lens={L}')
-    print('đúng-dài-nhất:', longest, '/', len(items))
+        p = comb(sum(l < L[0] for l in L[1:]), 3) / comb(len(ds), 3)
+        longest += p
+        if bad or show_all or p >= 0.5:
+            print(f'#{i:02d} {"BAD " if bad else "    "}{"CL" if p >= 0.5 else "  "} p={p:.2f} lens={L}')
+    print(f'đúng-dài-nhất (kỳ vọng): {longest:.1f} / {len(items)} = {100 * longest / len(items):.0f}%')

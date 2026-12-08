@@ -163,6 +163,8 @@ export interface PracticeSnapshot {
   ids: string[];
   answers: (string | null)[];
   index: number;
+  /** cách hiện phương án của từng câu (layoutOf), để khôi phục đúng phương án đã thấy */
+  layouts?: string[];
 }
 
 export function loadProgress(key: string): PracticeSnapshot | null {

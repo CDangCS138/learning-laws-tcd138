@@ -113,6 +113,15 @@ export function validateChapter(data: unknown): string[] {
       }
     });
     if (new Set(ids).size !== ids.length) errs.push(`${where}: id phương án bị trùng`);
+    if (q.extraDistractors !== undefined) {
+      const extra = q.extraDistractors;
+      if (!Array.isArray(extra) || extra.some((t) => typeof t !== 'string' || !t.trim())) {
+        errs.push(`${where}: "extraDistractors" phải là mảng chuỗi không rỗng`);
+      } else {
+        const texts = [...opts.map((o) => (isObj(o) ? String(o.text) : '')), ...extra].map((t) => t.trim().toLowerCase());
+        if (new Set(texts).size !== texts.length) errs.push(`${where}: "extraDistractors" trùng với phương án khác`);
+      }
+    }
     if (!ids.includes(q.correctAnswer)) {
       errs.push(`${where}: correctAnswer "${String(q.correctAnswer)}" không có trong options`);
     }
