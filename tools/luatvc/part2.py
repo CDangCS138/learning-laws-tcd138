@@ -229,7 +229,7 @@ Q = [
     ('van-dung', 'Điều 24', 'Điều 24; Điều 4 khoản 6',
      'Cô Xuân được cấp có thẩm quyền chuyển từ vị trí thủ quỹ sang vị trí văn thư trong cùng trường THPT (cô đủ tiêu chuẩn, trường còn nhu cầu). Theo Luật Viên chức 2025, đây là việc gì?',
      'Thay đổi vị trí việc làm',
-     ['Điều động viên chức', 'Biệt phái viên chức', 'Luân chuyển viên chức', 'Bổ nhiệm viên chức',
+     ['Điều động viên chức', 'Biệt phái viên chức', 'Cách chức viên chức', 'Bổ nhiệm viên chức',
       'Miễn nhiệm viên chức', 'Tiếp nhận viên chức'],
      'Điều 24: viên chức được chuyển sang vị trí việc làm mới nếu đủ tiêu chuẩn và đơn vị còn nhu cầu, do cấp có thẩm quyền quyết định. Điều động (Điều 4 khoản 6) là chuyển sang đơn vị sự nghiệp công lập KHÁC; ở đây cô Xuân vẫn ở trường cũ.'),
 

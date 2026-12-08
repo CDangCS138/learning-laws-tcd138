@@ -149,7 +149,7 @@
       ],
       "correctAnswer": "D",
       "extraDistractors": [
-        "Ngân sách nhà nước theo chỉ tiêu biên chế",
+        "Ngân sách của cơ quan hành chính cấp trên",
         "Quỹ phát triển hoạt động sự nghiệp",
         "Quỹ lương của Bộ quản lý ngành, lĩnh vực",
         "Ngân sách cấp cho cơ quan hành chính"
@@ -345,11 +345,11 @@
         },
         {
           "id": "C",
-          "text": "Luân chuyển"
+          "text": "Từ chức"
         },
         {
           "id": "D",
-          "text": "Thuyên chuyển"
+          "text": "Tạm đình chỉ"
         }
       ],
       "correctAnswer": "B",
@@ -358,7 +358,7 @@
         "Bổ nhiệm",
         "Miễn nhiệm"
       ],
-      "explanation": "Điều 4 khoản 6: điều động là chuyển viên chức sang đơn vị sự nghiệp công lập khác trong phạm vi quản lý. Dễ nhầm với biệt phái (khoản 8): cử đến làm việc tại cơ quan, tổ chức, đơn vị khác theo yêu cầu nhiệm vụ. \"Luân chuyển\", \"thuyên chuyển\" không phải thuật ngữ của Luật này.",
+      "explanation": "Điều 4 khoản 6: điều động là chuyển viên chức sang đơn vị sự nghiệp công lập khác trong phạm vi quản lý. Dễ nhầm với biệt phái (khoản 8): cử đến làm việc tại cơ quan, tổ chức, đơn vị khác theo yêu cầu nhiệm vụ.",
       "source": "Luật Viên chức 129/2025/QH15, Điều 4 khoản 6",
       "level": "hieu",
       "part": 1,
@@ -377,11 +377,11 @@
         },
         {
           "id": "B",
-          "text": "Luân chuyển"
+          "text": "Từ chức"
         },
         {
           "id": "C",
-          "text": "Thuyên chuyển"
+          "text": "Tạm đình chỉ"
         },
         {
           "id": "D",
@@ -703,11 +703,11 @@
         },
         {
           "id": "B",
-          "text": "Luân chuyển"
+          "text": "Từ chức"
         },
         {
           "id": "C",
-          "text": "Thuyên chuyển"
+          "text": "Tạm đình chỉ"
         },
         {
           "id": "D",
@@ -743,11 +743,11 @@
         },
         {
           "id": "C",
-          "text": "Luân chuyển"
+          "text": "Từ chức"
         },
         {
           "id": "D",
-          "text": "Thuyên chuyển"
+          "text": "Tạm đình chỉ"
         }
       ],
       "correctAnswer": "B",
@@ -1108,7 +1108,7 @@
         "Đăng thông tin lên trang của trường",
         "Giữ kín, chờ đoàn kiểm tra"
       ],
-      "explanation": "Điều 8 khoản 2: viên chức \"báo cáo người có thẩm quyền khi phát hiện hành vi vi phạm pháp luật trong đơn vị\". Việc xử lý, kỷ luật, tạm đình chỉ thuộc cấp có thẩm quyền (Điều 35, 38), không phải người phát hiện.",
+      "explanation": "Điều 8 khoản 2: viên chức \"báo cáo người có thẩm quyền khi phát hiện hành vi vi phạm pháp luật trong đơn vị\". Việc xử lý, kỷ luật, tạm đình chỉ thuộc viên chức quản lý, cấp có thẩm quyền (Điều 9 khoản 4, Điều 36 khoản 3, Điều 38), không phải người phát hiện.",
       "source": "Luật Viên chức 129/2025/QH15, Điều 8 khoản 2",
       "level": "van-dung",
       "part": 1,
@@ -1266,7 +1266,7 @@
     },
     {
       "id": "c02-p1-q035",
-      "question": "Theo Luật Viên chức 2025, hợp đồng làm việc chưa có thỏa thuận về việc này, viên chức muốn ký hợp đồng lao động với tổ chức khác cần thêm điều kiện nào?",
+      "question": "Theo Luật Viên chức 2025, viên chức (không phải người đứng đầu đơn vị) muốn ký hợp đồng lao động với tổ chức khác, hợp đồng làm việc chưa có thỏa thuận về việc này, thì cần thêm điều kiện nào?",
       "options": [
         {
           "id": "A",
@@ -1766,11 +1766,11 @@
     },
     {
       "id": "c02-p2-q006",
-      "question": "Theo Luật Viên chức 2025, có bao nhiêu phương thức tuyển dụng viên chức?",
+      "question": "Theo Luật Viên chức 2025, việc tuyển dụng viên chức được thực hiện thông qua bao nhiêu phương thức?",
       "options": [
         {
           "id": "A",
-          "text": "03 phương thức"
+          "text": "01 phương thức"
         },
         {
           "id": "B",
@@ -1778,16 +1778,16 @@
         },
         {
           "id": "C",
-          "text": "01 phương thức"
+          "text": "04 phương thức"
         },
         {
           "id": "D",
-          "text": "04 phương thức"
+          "text": "05 phương thức"
         }
       ],
       "correctAnswer": "B",
       "extraDistractors": [
-        "05 phương thức"
+        "06 phương thức"
       ],
       "explanation": "Hai phương thức: thi tuyển; xét tuyển (Điều 17 khoản 1). Tiếp nhận ở khoản 2 nằm ngoài phương thức tuyển dụng — dễ đếm nhầm thành 03.",
       "source": "Luật Viên chức 129/2025/QH15, Điều 17 khoản 1",
@@ -1857,7 +1857,7 @@
       ],
       "correctAnswer": "D",
       "extraDistractors": [
-        "Chuyển sang làm viên chức",
+        "Chuyển từ công chức sang viên chức",
         "Thăng hạng lên viên chức",
         "Bổ nhiệm vào vị trí văn thư"
       ],
@@ -2094,7 +2094,7 @@
         },
         {
           "id": "D",
-          "text": "Ngành, nghề đặc thù do luật quy định"
+          "text": "Ngành, nghề đặc thù theo pháp luật"
         }
       ],
       "correctAnswer": "D",
@@ -2166,11 +2166,11 @@
       "correctAnswer": "C",
       "extraDistractors": [
         "Đang hưởng trợ cấp thất nghiệp",
-        "Đã từng bị kỷ luật khiển trách",
+        "Đang nuôi con nhỏ dưới 36 tháng tuổi",
         "Đang làm hợp đồng lao động ở trường",
-        "Đang được giáo dục tại xã, phường"
+        "Đang học cao học vừa làm vừa học"
       ],
-      "explanation": "Điều 19 khoản 3: không được dự tuyển nếu mất hoặc bị hạn chế năng lực hành vi dân sự; đang bị truy cứu trách nhiệm hình sự; đang chấp hành hoặc đã chấp hành xong án mà chưa được xóa án tích; đang ở cơ sở cai nghiện bắt buộc, cơ sở giáo dục bắt buộc. Xử phạt hành chính, giáo dục tại xã, phường không nằm trong danh sách.",
+      "explanation": "Điều 19 khoản 3: không được dự tuyển nếu mất hoặc bị hạn chế năng lực hành vi dân sự; đang bị truy cứu trách nhiệm hình sự; đang chấp hành hoặc đã chấp hành xong án mà chưa được xóa án tích; đang ở cơ sở cai nghiện bắt buộc, cơ sở giáo dục bắt buộc. Bị xử phạt vi phạm hành chính không nằm trong danh sách.",
       "source": "Luật Viên chức 129/2025/QH15, Điều 19 khoản 3",
       "level": "hieu",
       "part": 2,
@@ -2408,7 +2408,7 @@
         },
         {
           "id": "D",
-          "text": "Mức chưa hoàn thành nhiệm vụ"
+          "text": "Mức kém về năng lực chuyên môn"
         }
       ],
       "correctAnswer": "B",
@@ -2417,7 +2417,7 @@
         "Mức hoàn thành tốt nhiệm vụ",
         "Mức yếu kém về năng lực"
       ],
-      "explanation": "Điều 22 khoản 4 điểm b: hợp đồng làm việc chấm dứt khi viên chức \"bị xếp loại chất lượng ở mức không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ hoặc không đáp ứng yêu cầu của vị trí việc làm\". 04 mức xếp loại ở Điều 26 không có mức \"hoàn thành nhưng còn hạn chế\" hay \"chưa hoàn thành\".",
+      "explanation": "Điều 22 khoản 4 điểm b: hợp đồng làm việc chấm dứt khi viên chức \"bị xếp loại chất lượng ở mức không hoàn thành nhiệm vụ vì lý do chuyên môn, nghiệp vụ hoặc không đáp ứng yêu cầu của vị trí việc làm\". 04 mức xếp loại ở Điều 26 không có mức \"hoàn thành nhưng còn hạn chế\" hay \"kém về năng lực\".",
       "source": "Luật Viên chức 129/2025/QH15, Điều 22 khoản 4 điểm b",
       "level": "hieu",
       "part": 2,
@@ -2644,7 +2644,7 @@
         },
         {
           "id": "D",
-          "text": "Luân chuyển viên chức"
+          "text": "Cách chức viên chức"
         }
       ],
       "correctAnswer": "C",
@@ -2915,19 +2915,19 @@
     },
     {
       "id": "c02-p2-q039",
-      "question": "Theo Luật Viên chức 2025, đối với viên chức không hoàn thành nhiệm vụ, cấp có thẩm quyền xem xét biện pháp nào?",
+      "question": "Theo Luật Viên chức 2025, đối với viên chức không hoàn thành nhiệm vụ hoặc không đáp ứng yêu cầu nhiệm vụ, Luật nêu riêng biện pháp nào?",
       "options": [
         {
           "id": "A",
-          "text": "Hạ một bậc lương hoặc kỷ luật cảnh cáo"
+          "text": "Buộc nghỉ không hưởng lương 03 tháng"
         },
         {
           "id": "B",
-          "text": "Kéo dài thời hạn nâng lương thêm 12 tháng"
+          "text": "Giữ nguyên vị trí, chờ xếp loại năm sau"
         },
         {
           "id": "C",
-          "text": "Chuyển sang ký hợp đồng lao động thay thế"
+          "text": "Chuyển sang làm cộng tác viên của đơn vị"
         },
         {
           "id": "D",
@@ -2936,12 +2936,11 @@
       ],
       "correctAnswer": "D",
       "extraDistractors": [
+        "Chuyển sang ký hợp đồng lao động thay thế",
         "Tạm đình chỉ công tác trong thời hạn 90 ngày",
-        "Đưa ra khỏi quy hoạch và kỷ luật cảnh cáo",
-        "Cử đi bồi dưỡng bắt buộc trong 06 tháng",
-        "Điều động sang đơn vị khác cùng cấp quản lý"
+        "Đình chỉ công việc đến hết năm công tác"
       ],
-      "explanation": "Điều 26 khoản 2 điểm c: \"Xem xét, bố trí vào vị trí việc làm phù hợp ở trình độ thấp hơn hoặc cho thôi việc đối với trường hợp không hoàn thành nhiệm vụ hoặc không đáp ứng yêu cầu nhiệm vụ.\" Kết quả xếp loại không phải căn cứ để kỷ luật.",
+      "explanation": "Điều 26 khoản 2 điểm c: \"Xem xét, bố trí vào vị trí việc làm phù hợp ở trình độ thấp hơn hoặc cho thôi việc đối với trường hợp không hoàn thành nhiệm vụ hoặc không đáp ứng yêu cầu nhiệm vụ.\" Các biện pháp ở điểm a, b (đào tạo, quy hoạch, điều động, chế độ tiền lương…) dùng chung theo kết quả xếp loại; điểm c là biện pháp nêu riêng cho trường hợp không hoàn thành nhiệm vụ.",
       "source": "Luật Viên chức 129/2025/QH15, Điều 26 khoản 2 điểm c",
       "level": "hieu",
       "part": 2,
@@ -3570,7 +3569,7 @@
         "Viên chức chỉ ký hợp đồng làm việc với 01 đơn vị"
       ],
       "explanation": "SAI: Luật 2025 không có chế độ tập sự — người được tuyển dụng phải đáp ứng ngay yêu cầu của vị trí việc làm (Điều 16 khoản 3). Các phương án khác đúng theo Điều 17 khoản 1, Điều 19 khoản 1, Điều 20, Điều 8 khoản 5.",
-      "source": "Luật Viên chức 129/2025/QH15, Điều 16, 17, 19, 20",
+      "source": "Luật Viên chức 129/2025/QH15, Điều 8, 16, 17, 19, 20",
       "level": "hieu",
       "part": 2,
       "article": "Điều 16"
@@ -4109,7 +4108,7 @@
     },
     {
       "id": "c02-p3-q016",
-      "question": "Theo Luật Viên chức 2025, vụ việc có tình tiết phức tạp cần thanh tra, kiểm tra để xác minh thì thời hạn xử lý kỷ luật được kéo dài tối đa bao nhiêu ngày?",
+      "question": "Theo Luật Viên chức 2025, vụ việc có tình tiết phức tạp cần thanh tra, kiểm tra để xác minh thì thời hạn xử lý kỷ luật có thể kéo dài nhưng tổng cộng không quá bao nhiêu ngày?",
       "options": [
         {
           "id": "A",
@@ -4131,7 +4130,7 @@
       "correctAnswer": "C",
       "extraDistractors": [
         "200 ngày",
-        "60 ngày",
+        "100 ngày",
         "240 ngày"
       ],
       "explanation": "Điều 36 khoản 3: thời hạn xử lý kỷ luật không quá 90 ngày; vụ việc phức tạp \"có thể kéo dài nhưng không quá 150 ngày\".",
@@ -4206,7 +4205,7 @@
         "Gây mất đoàn kết trong đơn vị",
         "Vi phạm quy định phòng cháy",
         "Tự ý nghỉ việc nhiều ngày",
-        "Đăng tải thông tin sai lệch"
+        "Đi làm muộn nhiều lần trong tháng"
       ],
       "explanation": "Điều 36 khoản 2: không áp dụng thời hiệu với: đảng viên vi phạm đến mức khai trừ; vi phạm về bảo vệ chính trị nội bộ; xâm hại lợi ích quốc gia trong quốc phòng, an ninh, đối ngoại; \"sử dụng văn bằng, chứng chỉ, giấy chứng nhận, xác nhận giả hoặc không hợp pháp\".",
       "source": "Luật Viên chức 129/2025/QH15, Điều 36 khoản 2",
@@ -4289,7 +4288,7 @@
     },
     {
       "id": "c02-p3-q021",
-      "question": "Theo Luật Viên chức 2025, thời gian điều tra, truy tố, xét xử theo thủ tục tố tụng hình sự (sau đó có quyết định đình chỉ) được tính thế nào?",
+      "question": "Theo Luật Viên chức 2025, thời gian điều tra, truy tố, xét xử theo thủ tục tố tụng hình sự (sau đó có quyết định đình chỉ) được tính thế nào đối với thời hiệu xử lý kỷ luật?",
       "options": [
         {
           "id": "A",
@@ -4301,7 +4300,7 @@
         },
         {
           "id": "C",
-          "text": "Được tính vào thời hạn xử lý kỷ luật"
+          "text": "Tính vào thời hiệu khi có cáo trạng"
         },
         {
           "id": "D",
@@ -4310,9 +4309,9 @@
       ],
       "correctAnswer": "A",
       "extraDistractors": [
-        "Được trừ vào thời hạn 90 ngày xử lý",
+        "Tính thời gian điều tra vào thời hiệu",
         "Tính một nửa vào thời hiệu kỷ luật",
-        "Tính vào thời hạn kéo dài 150 ngày"
+        "Tính vào thời hiệu nếu có vi phạm"
       ],
       "explanation": "Điều 36 khoản 4: viên chức bị khởi tố, truy tố, đưa ra xét xử nhưng sau đó có quyết định đình chỉ mà hành vi có dấu hiệu vi phạm kỷ luật thì bị xem xét xử lý kỷ luật; \"thời gian điều tra, truy tố, xét xử theo thủ tục tố tụng hình sự không được tính vào thời hiệu xử lý kỷ luật\".",
       "source": "Luật Viên chức 129/2025/QH15, Điều 36 khoản 4",
@@ -4382,7 +4381,7 @@
       ],
       "correctAnswer": "A",
       "extraDistractors": [
-        "Xử lý được khi có đơn tố cáo mới",
+        "Chỉ xử lý được khi có đơn tố cáo mới",
         "Không áp dụng thời hiệu với cảnh cáo"
       ],
       "explanation": "Điều 36 khoản 1 điểm b: hành vi không thuộc mức khiển trách (ở đây là cảnh cáo) có thời hiệu 10 năm, tính từ 8/2026 nên vẫn còn. 05 năm chỉ áp dụng cho mức khiển trách; 90/150 ngày là thời hạn xử lý, tính từ khi phát hiện.",
@@ -4404,7 +4403,7 @@
         },
         {
           "id": "B",
-          "text": "Hưởng lương theo vị trí"
+          "text": "Tham gia bảo hiểm y tế"
         },
         {
           "id": "C",
@@ -4886,7 +4885,7 @@
       "extraDistractors": [
         "Hoàn thành ký lại hợp đồng làm việc mới",
         "Hoàn thành số hóa hồ sơ viên chức",
-        "Chuyển xếp lương theo hạng chức danh mới"
+        "Hoàn thành xếp loại chất lượng năm đầu"
       ],
       "explanation": "Điều 43 khoản 3: chậm nhất đến 01/7/2027, các cơ quan, đơn vị phải hoàn thành việc bố trí vào vị trí việc làm và xếp lương tương ứng đối với viên chức được tuyển dụng trước ngày Luật có hiệu lực. Luật 2025 có hiệu lực (và Luật 2010 hết hiệu lực) từ 01/7/2026.",
       "source": "Luật Viên chức 129/2025/QH15, Điều 43 khoản 3",
@@ -4943,7 +4942,7 @@
         },
         {
           "id": "B",
-          "text": "01/01/2003"
+          "text": "01/7/2004"
         },
         {
           "id": "C",
@@ -4994,9 +4993,9 @@
       "extraDistractors": [
         "Chấm dứt hợp đồng và tuyển dụng lại",
         "Chuyển sang ký hợp đồng lao động",
-        "Được miễn tập sự nếu đã tập trên 06 tháng"
+        "Chỉ người đã tập trên 06 tháng được xếp lương"
       ],
-      "explanation": "Điều 43 khoản 4: \"người đang tập sự theo quy định của Luật Viên chức số 58/2010/QH12… được xếp lương tương ứng với vị trí việc làm tuyển dụng.\" Luật 2025 không có chế độ tập sự.",
+      "explanation": "Điều 43 khoản 4: \"người đang tập sự theo quy định của Luật Viên chức số 58/2010/QH12… được xếp lương tương ứng với vị trí việc làm tuyển dụng.\" — áp dụng cho mọi người đang tập sự, không phân biệt đã tập bao lâu. Luật 2025 không quy định chế độ tập sự.",
       "source": "Luật Viên chức 129/2025/QH15, Điều 43 khoản 4",
       "level": "hieu",
       "part": 3,
@@ -5065,7 +5064,7 @@
       "correctAnswer": "B",
       "extraDistractors": [
         "Thời hiệu tính từ thời điểm có hành vi vi phạm",
-        "Vụ việc phức tạp kéo dài không quá 150 ngày",
+        "Vụ việc phức tạp: thời hạn tối đa 150 ngày",
         "Thời hạn tính từ khi phát hiện hành vi vi phạm",
         "Dùng văn bằng giả không áp dụng thời hiệu"
       ],
