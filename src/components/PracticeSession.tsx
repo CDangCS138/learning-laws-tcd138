@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { OptionId, QuestionWithChapter } from '../types';
-import { isTyping, keyToIndex, percent, prepare } from '../utils/quiz';
+import { isTyping, keyToIndex, layoutOf, percent, prepare } from '../utils/quiz';
 import { loadProgress, saveProgress } from '../utils/storage';
 import ConfirmBox from './ConfirmBox';
 import QuestionView from './QuestionView';
@@ -25,10 +25,15 @@ function restore(questions: QuestionWithChapter[], persistKey?: string) {
   if (snap && snap.ids.length === questions.length) {
     const byId = new Map(questions.map((q) => [q.id, q]));
     if (snap.ids.every((id) => byId.has(id)) && new Set(snap.ids).size === snap.ids.length) {
-      return { ordered: snap.ids.map((id) => byId.get(id)!), answers: snap.answers as (OptionId | null)[], index: Math.min(snap.index, snap.ids.length - 1) };
+      return {
+        ordered: snap.ids.map((id) => byId.get(id)!),
+        answers: snap.answers as (OptionId | null)[],
+        index: Math.min(snap.index, snap.ids.length - 1),
+        layouts: Array.isArray(snap.layouts) && snap.layouts.length === snap.ids.length ? snap.layouts : undefined,
+      };
     }
   }
-  return { ordered: questions, answers: null, index: 0 };
+  return { ordered: questions, answers: null, index: 0, layouts: undefined };
 }
 
 /**
@@ -38,7 +43,7 @@ function restore(questions: QuestionWithChapter[], persistKey?: string) {
 export default function PracticeSession(props: Props) {
   const { questions, onAnswer, onFinish, onRestart, onExit, exitLabel, showChapter, persistKey } = props;
   const [saved] = useState(() => restore(questions, persistKey));
-  const [items] = useState(() => prepare(saved.ordered));
+  const [items] = useState(() => prepare(saved.ordered, saved.layouts));
   const [index, setIndex] = useState(saved.index);
   const [answers, setAnswers] = useState<(OptionId | null)[]>(() => saved.answers ?? items.map(() => null));
   const [askRestart, setAskRestart] = useState(false);
@@ -58,7 +63,7 @@ export default function PracticeSession(props: Props) {
   // lưu tiến trình mỗi khi đổi đáp án / câu đang xem; đã kết thúc thì xóa
   useEffect(() => {
     if (!persistKey || finished.current) return;
-    saveProgress(persistKey, { ids: items.map((it) => it.question.id), answers, index });
+    saveProgress(persistKey, { ids: items.map((it) => it.question.id), answers, index, layouts: items.map(layoutOf) });
   }, [answers, index]);
 
   function restart() {

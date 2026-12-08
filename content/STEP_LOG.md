@@ -5,6 +5,7 @@
 | Bước | Ngày | Chương | Trạng thái | Số câu TN | Phân bố A/B/C/D | Nhớ/Hiểu/VD | Tự luận | Ghi chú |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 05/12/2026 | Chương 1 — Kế hoạch tuyển dụng 2026 & NĐ 259/2026 | **Xong** | 40 (15 mồi + 25 mới) | 10/10/10/10 (25% mỗi chữ) | 20/11/9 | 0 | Đã dựng app, tạo stub Chương 2–7, viết `samples/STYLE_GUIDE.md`. Nguồn: `sources/chuong-01/` (Kế hoạch 1412/QĐ-SGDĐT, NĐ 259/2026/NĐ-CP). Đúng = dài nhất 10%, phủ định 1 câu, "Tất cả" 0. keyPoints 15 ý. `npm run check-data` đạt. |
+| 2 | 08/12/2026 | Chương 2 — Luật Viên chức 129/2025/QH15 | **Xong** | 116 (3 phần: 36 + 47 + 33) | 30/29/29/28 (26/25/25/24%) | 61/33/22 | 0 | Nguồn: `sources/chuong-02/luat-129-2025-qh15.pdf` (tải từ LuatVietnam) → `129_2025_QH15.md` (43 điều). Vượt mức 50 câu của Phần C để phủ đủ 43 điều (Luật là phần chính của Vòng 1). Phần 1 Đ1–14 (quy định chung, nghĩa vụ, quyền); Phần 2 Đ15–32 (tuyển dụng, hợp đồng, vị trí việc làm, đánh giá, đào tạo, bổ nhiệm, thôi việc); Phần 3 Đ33–43 (khen thưởng, kỷ luật, quản lý, hiệu lực). Đúng = dài nhất 19%, phủ định 4, "Tất cả" 0. keyPoints 18 ý (6/phần). 10 bảng so sánh, gắn 77/116 câu. Script: `tools/luatvc/part1–3.py`, `tools/luatvc/compare.py`. |
 
 ## Bộ câu hỏi NĐ 259/2026 theo từng điều — Chương 1B (`src/data/chapters/chuong-01b-nd259.md`)
 
@@ -29,5 +30,17 @@
 - Chưa có trong `sources/chuong-01/`: Thông báo tuyển dụng 2026 kèm phụ lục, Thông báo điều chỉnh chỉ tiêu (cuối 11/2026). Chưa soạn câu về chỉ tiêu cụ thể của từng trường; nếu bổ sung file thì có thể thêm câu.
 - Đề mẫu có Hiến pháp/NQ 203, Luật TCCP, Luật TCCQĐP, Luật TC Quốc hội, Chỉ thị 29 — chưa thuộc chương nào (chờ người học quyết định có thêm chương hay không).
 
+## Chương 2 — Luật Viên chức 129/2025/QH15 (`src/data/chapters/chuong-02.md`)
+
+| Phần | Điều | Số câu | Phân bố A/B/C/D | Nhớ/Hiểu/VD | Số câu từng điều |
+|---|---|---|---|---|---|
+| Phần 1 | Điều 1–14 | 36 | 9/9/9/9 | 20/10/6 | Đ1:2 Đ2:2 Đ3:2 Đ4:6 Đ5:2 Đ6:2 Đ7:1 Đ8:3 Đ9:2 Đ10:3 Đ11:3 Đ12:2 Đ13:4 Đ14:2 |
+| Phần 2 | Điều 15–32 | 47 | 12/12/12/11 | 24/15/8 | Đ15:2 Đ16:2 Đ17:3 Đ18:2 Đ19:6 Đ20:2 Đ21:3 Đ22:3 Đ23:3 Đ24:1 Đ25:5 Đ26:3 Đ27:3 Đ28:1 Đ29:2 Đ30:3 Đ31:1 Đ32:2 |
+| Phần 3 | Điều 33–43 | 33 | 9/8/8/8 | 17/8/8 | Đ33:2 Đ34:2 Đ35:5 Đ36:6 Đ37:3 Đ38:1 Đ39:2 Đ40:2 Đ41:2 Đ42:2 Đ43:6 |
+
+- Tránh trùng Chương 1 (đủ 18 tuổi, ai ký hợp đồng làm việc, hiệu lực NĐ 259): hỏi ngoại lệ tuổi (nghề đặc thù), nội dung hợp đồng, hiệu lực của Luật.
+- Điều hỏi ít (1 câu): Đ7 (nghĩa vụ chung — đã hỏi lồng với Đ9), Đ24, Đ28, Đ31, Đ38 — nội dung ngắn hoặc giao Chính phủ quy định chi tiết.
+- Bản sao lưu trước khi soạn: `content/chuong-02.bak-truoc-soan.md`. `tools/nd259/lib.py` có thêm tham số `law=` để ghi tên văn bản vào `source`.
+
 ## Bước tiếp theo
-- **Chương 2 — Luật Viên chức 129/2025/QH15.** Cần `sources/chuong-02/`: file PDF hoặc Word của Luật 129/2025/QH15 (link trong app / Phần C).
+- **Chương 3 — Luật Nhà giáo, NQ 248, NQ 71, Luật Giáo dục, Điều lệ trường THPT (65 câu).** Cần `sources/chuong-03/`: Luật Nhà giáo 73/2025/QH15 (đã có bản đề mẫu `samples/1.5. Luật Nhà giáo 2025.pdf` nhưng cần toàn văn), NĐ 93/2026/NĐ-CP, NQ 248/2025/QH15 (file Word), NQ 71-NQ/TW (đã có đề mẫu `samples/2.2.NQ71-2025.pdf`), Luật Giáo dục + Luật sửa đổi 123/2025/QH15, NĐ 66/2026/NĐ-CP, Thông tư 15/2026/TT-BGDĐT (Điều lệ trường) — link trong Phần C / trang Chương 3 của app.

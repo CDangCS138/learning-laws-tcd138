@@ -75,3 +75,19 @@ D. …
 - Được dùng lại nếu nội dung **còn đúng theo văn bản hiện hành** ở Phần C; ghi `"source": "… (từ đề mẫu)"` và **viết lại phương án nhiễu** cho đạt chuẩn ở mục 5.
 - File 1.5 (Luật Nhà giáo 2025) và 2.2 (NQ 71-NQ/TW) khớp với **Chương 3** → nguồn tái sử dụng chính.
 - Các file 1.1–1.4 (Hiến pháp + NQ 203/2025, Luật TCCP 63/2025, Luật TCCQĐP 72/2025, Luật TC Quốc hội) và 2.4 (Chỉ thị 29-CT/TW) **không thuộc chương nào trong Phần C**. Cách đánh số "1.x / 2.x" cho thấy đây có thể là danh mục tài liệu ôn Vòng 1 chính thức → nên cân nhắc bổ sung một chương "Hiến pháp & tổ chức bộ máy nhà nước" (cần người học quyết định).
+
+## 8. Phong cách v2 — "đổi phương án vẫn chọn được" (từ Chương 2, 08/12/2026)
+
+Mục tiêu: người học phải **nhớ đúng nội dung**, không nhớ "mặt" phương án. Lần sau gặp lại câu đó với bộ phương án sai khác vẫn chọn đúng.
+
+- **Kho phương án sai**: mỗi câu có 5–8 phương án sai (trường `extraDistractors` ngoài 3 phương án sai trong `options`). App mỗi lần hiện câu rút ngẫu nhiên 3 trong kho. Câu đếm số ("bao nhiêu…") có thể chỉ 4–5 phương án sai.
+- **Nhiễu "gần đúng" lấy từ chính văn bản**: chủ thể/cơ quan ở điều khác (người đứng đầu ↔ cơ quan quản lý ↔ cấp trên trực tiếp), con số ở điều khác (05 ngày ↔ 10 ngày làm việc; 05 năm ↔ 10 năm; 90 ↔ 150 ngày), khái niệm anh em (điều động ↔ biệt phái; từ chức ↔ miễn nhiệm; thời hiệu ↔ thời hạn; quản lý nhà nước ↔ quản lý viên chức), đổi một chữ ("văn bản" ↔ "lời nói"; "ngày" ↔ "ngày làm việc"; "công khai" ↔ "nhận").
+- **Mọi phương án sai phải SAI chắc chắn theo văn bản** với mọi tổ hợp 3 phương án được rút. Loại bỏ: phương án đúng một phần, tập con vẫn đúng ("không được bổ nhiệm trong 12 tháng" khi luật cấm hẳn), từ đồng nghĩa, điều có thể đúng theo luật khác hoặc theo khoản "các trường hợp khác theo quy định".
+- **Không dùng** "Tất cả / Cả A và B…" ở câu có kho (phương án được nhắc tới có thể không hiện) — check-data báo lỗi.
+- **Không bịa thủ tục**, không dùng từ tuyệt đối làm dấu hiệu sai (chỉ, ngay, toàn bộ, mọi, không cần) — nếu dùng thì phương án đúng cũng có lúc chứa các từ đó.
+- **Phương án ngắn** (≈ 15–45 ký tự) như đề mẫu; câu dẫn KHÔNG ghi số Điều/khoản (để trong `source`, giải thích).
+- **Độ dài cân cả hai chiều**: đáp án đúng không hay là dài nhất (check-data tính theo xác suất khi rút 3) và cũng không hay là ngắn nhất (`lencheck` + thống kê trong `tools/luatvc`).
+- **Hỏi hai chiều** mỗi ý chính: "thời hạn kiến nghị là bao lâu?" và "'05 ngày kể từ ngày công khai' là thời hạn gì?".
+- **Thêm dạng câu**: đếm số ("có bao nhiêu hình thức…"), đoạn trích ("'…' là khái niệm nào?"), điền từ ("… cạnh tranh, … Cụm còn thiếu?"), phân loại (nghĩa vụ chung ↔ nghĩa vụ riêng), "phát biểu nào là SAI" (kho = các phát biểu ĐÚNG).
+- **Tình huống ngắn ~10–15%**, bối cảnh trường THPT công lập (Hiệu trưởng, Sở GD&ĐT, văn thư, kế toán, thiết bị…).
+- **Giải thích**: trích ý luật + "Dễ nhầm: …" chỉ ra các con số/chủ thể gần giống trong văn bản.

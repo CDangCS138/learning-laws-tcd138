@@ -23,6 +23,11 @@ export interface Question {
   question: string;
   options: Option[];
   correctAnswer: OptionId;
+  /**
+   * Kho phương án sai bổ sung (không bắt buộc). Mỗi lần hiện câu, app lấy ngẫu nhiên 3 phương án sai
+   * từ 3 phương án sai trong options + kho này, nên phải nhớ đúng đáp án chứ không nhớ mặt phương án.
+   */
+  extraDistractors?: string[];
   explanation: string;
   source: string;
   level: Level;

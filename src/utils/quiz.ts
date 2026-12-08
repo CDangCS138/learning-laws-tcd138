@@ -1,4 +1,4 @@
-import type { Chapter, Option, Question, QuestionWithChapter } from '../types';
+import type { Chapter, Option, OptionId, Question, QuestionWithChapter } from '../types';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -11,14 +11,66 @@ export function shuffle<T>(items: T[]): T[] {
   return a;
 }
 
-/** Câu hỏi đã xáo phương án. Đúng/sai luôn so theo option.id; chữ A–D hiển thị gán lại theo vị trí. */
+/**
+ * Câu hỏi đã xáo phương án. Đúng/sai luôn so theo option.id; chữ A–D hiển thị gán lại theo vị trí.
+ * Câu có kho phương án sai (extraDistractors): mỗi lần lấy ngẫu nhiên 3 phương án sai từ phương án sai gốc + kho;
+ * phương án lấy từ kho nhận id còn trống (khác correctAnswer) nên cách so đúng/sai không đổi.
+ */
 export interface PreparedQuestion {
   question: QuestionWithChapter;
   options: Option[];
+  /** vị trí trong candidates(question) của từng phương án đang hiện (cùng thứ tự với options) */
+  picks: number[];
 }
 
-export function prepare(questions: QuestionWithChapter[]): PreparedQuestion[] {
-  return questions.map((q) => ({ question: q, options: shuffle(q.options) }));
+/** Mọi phương án có thể hiện: 4 phương án gốc (theo thứ tự trong options) rồi tới kho phương án sai. */
+function candidates(q: Question): string[] {
+  return [...q.options.map((o) => o.text), ...(q.extraDistractors ?? [])];
+}
+
+function sample(q: QuestionWithChapter): PreparedQuestion {
+  const all = candidates(q);
+  const correctIdx = q.options.findIndex((o) => o.id === q.correctAnswer);
+  const wrong = shuffle(all.map((_, i) => i).filter((i) => i !== correctIdx)).slice(0, 3);
+  // phương án gốc giữ id của nó; phương án từ kho nhận các id sai còn trống
+  const freeIds = q.options.map((o) => o.id).filter((id) => id !== q.correctAnswer && !wrong.some((i) => q.options[i]?.id === id));
+  const shown = shuffle([correctIdx, ...wrong]).map((i) => ({
+    pick: i,
+    option: { id: i < q.options.length ? q.options[i].id : freeIds.shift()!, text: all[i] },
+  }));
+  return { question: q, options: shown.map((s) => s.option), picks: shown.map((s) => s.pick) };
+}
+
+/** Mã hóa cách hiện câu ("C2A5B0D7": id + vị trí trong candidates) để lưu và khôi phục y nguyên. */
+export function layoutOf(item: PreparedQuestion): string {
+  return item.options.map((o, i) => `${o.id}${item.picks[i]}`).join('');
+}
+
+/** Dựng lại câu từ layoutOf; dữ liệu đã đổi (không khớp) → null. */
+export function fromLayout(q: QuestionWithChapter, layout: string): PreparedQuestion | null {
+  const all = candidates(q);
+  const parts = [...String(layout).matchAll(/([ABCD])(\d+)/g)];
+  if (parts.length !== q.options.length) return null;
+  const options: Option[] = [];
+  const picks: number[] = [];
+  for (const [, id, n] of parts) {
+    const pick = Number(n);
+    if (pick >= all.length || picks.includes(pick) || options.some((o) => o.id === id)) return null;
+    options.push({ id: id as OptionId, text: all[pick] });
+    picks.push(pick);
+  }
+  const correctIdx = q.options.findIndex((o) => o.id === q.correctAnswer);
+  const at = picks.indexOf(correctIdx);
+  if (at < 0 || options[at].id !== q.correctAnswer) return null;
+  return { question: q, options, picks };
+}
+
+/** Xáo phương án cho từng câu; có layouts (đã lưu) thì dựng lại y như lần trước nếu còn khớp dữ liệu. */
+export function prepare(questions: QuestionWithChapter[], layouts?: (string | undefined)[]): PreparedQuestion[] {
+  return questions.map((q, i) => {
+    const saved = layouts?.[i];
+    return (saved && fromLayout(q, saved)) || sample(q);
+  });
 }
 
 export function withChapter(chapter: Chapter, questions: Question[] = chapter.questions): QuestionWithChapter[] {

@@ -152,17 +152,35 @@ function checkChapter(file, c, seenIds) {
       return;
     }
 
-    // Rule 2: độ dài phương án đồng đều; phương án đúng không hay là dài nhất.
-    const lens = opts.map((o) => len(o.text));
+    // Kho phương án sai (extraDistractors): app lấy ngẫu nhiên 3 phương án sai từ 3 phương án sai gốc + kho.
+    let extra = [];
+    if (q.extraDistractors !== undefined) {
+      if (!Array.isArray(q.extraDistractors) || q.extraDistractors.some((t) => typeof t !== 'string' || !t.trim())) {
+        err(file, `${where}: "extraDistractors" phải là mảng chuỗi không rỗng`);
+      } else extra = q.extraDistractors;
+    }
+    const correctText = opts.find((o) => o.id === q.correctAnswer).text;
+    const wrongTexts = [...opts.filter((o) => o.id !== q.correctAnswer).map((o) => o.text), ...extra];
+    const norm = [correctText, ...wrongTexts].map((t) => t.trim().toLowerCase());
+    if (new Set(norm).size !== norm.length) err(file, `${where}: phương án bị trùng (tính cả kho extraDistractors)`);
+
+    // Rule 2: độ dài phương án đồng đều (xét mọi phương án có thể hiện); phương án đúng không hay là dài nhất.
+    const lens = [correctText, ...wrongTexts].map((t) => len(t));
     const max = Math.max(...lens);
     const min = Math.min(...lens);
     if (min / max < 0.7 && max - min > 5) {
-      err(file, `${where}: phương án ngắn nhất (${min} ký tự) < 70% phương án dài nhất (${max} ký tự)`);
+      err(file, `${where}: phương án ngắn nhất (${min} ký tự) < 70% phương án dài nhất (${max} ký tự)${extra.length ? ' — tính cả kho' : ''}`);
     }
-    const correctLen = len(opts.find((o) => o.id === q.correctAnswer).text);
+    // Xác suất phương án đúng là phương án dài nhất duy nhất trong 3 phương án sai được rút (không có kho: 0 hoặc 1).
+    const correctLen = lens[0];
+    const c3 = (k) => (k * (k - 1) * (k - 2)) / 6;
+    const pLongest = c3(lens.slice(1).filter((l) => l < correctLen).length) / c3(wrongTexts.length);
 
-    // Rule 5
+    // Rule 5 — câu có kho thì không dùng "Cả A và B…" (phương án được nhắc tới có thể không hiện).
     const allOfOpt = opts.find((o) => ALL_OF_RE.test(o.text));
+    if (extra.length && [correctText, ...wrongTexts].some((t) => ALL_OF_RE.test(t))) {
+      err(file, `${where}: câu có kho phương án sai không được dùng "Tất cả / Cả A và B…"`);
+    }
 
     // Rule 6
     const stem = q.question ?? '';
@@ -174,7 +192,8 @@ function checkChapter(file, c, seenIds) {
 
     infos.push({
       answer: q.correctAnswer,
-      longest: correctLen === max && lens.filter((l) => l === max).length === 1,
+      longest: pLongest,
+      pool: extra.length > 0,
       allOf: !!allOfOpt,
       allOfCorrect: !!allOfOpt && allOfOpt.id === q.correctAnswer,
       neg,
@@ -199,7 +218,8 @@ function summarize(file, id, status, total, essays, infos) {
   const n = infos.length;
   const answers = infos.map((x) => x.answer);
   const dist = Object.fromEntries(LETTERS.map((l) => [l, answers.filter((a) => a === l).length]));
-  const longestCorrect = infos.filter((x) => x.longest).length;
+  const longestCorrect = infos.reduce((s, x) => s + x.longest, 0); // kỳ vọng (câu có kho tính theo xác suất)
+  const poolCount = infos.filter((x) => x.pool).length;
   const negCount = infos.filter((x) => x.neg).length;
   const allOfCount = infos.filter((x) => x.allOf).length;
   const allOfCorrect = infos.filter((x) => x.allOfCorrect).length;
@@ -221,7 +241,7 @@ function summarize(file, id, status, total, essays, infos) {
       }
     }
     if (longestCorrect / n > 0.3) {
-      err(file, `phương án đúng là phương án dài nhất ở ${longestCorrect}/${n} câu (${pct(longestCorrect, n)}%) — tối đa 30%`);
+      err(file, `phương án đúng là phương án dài nhất ở ${Math.round(longestCorrect)}/${n} câu (${pct(longestCorrect, n)}%) — tối đa 30%`);
     }
     if (allOfCount / n > 0.05) {
       err(file, `có ${allOfCount}/${n} câu dùng "Tất cả đều đúng / Cả A và B" (${pct(allOfCount, n)}%) — tối đa 5%`);
@@ -250,6 +270,7 @@ function summarize(file, id, status, total, essays, infos) {
     neg: n ? `${negCount} (${pct(negCount, n)}%)` : '—',
     allOf: n ? `${allOfCount}` : '—',
     levels: n ? `${levels.nho}/${levels.hieu}/${levels['van-dung']}` : '—',
+    pool: n ? `${poolCount}` : '—',
     essays,
   };
 }
@@ -307,6 +328,7 @@ const cols = [
   ['neg', 'Phủ định'],
   ['allOf', '"Tất cả"'],
   ['levels', 'Nhớ/Hiểu/VD'],
+  ['pool', 'Có kho PA sai'],
   ['essays', 'Tự luận'],
 ];
 const widths = cols.map(([k, h]) => Math.max(len(h), ...rows.map((r) => len(String(r[k])))));
