@@ -16,6 +16,8 @@ Trả lời người dùng bằng **tiếng Việt**, ngắn gọn.
 - `content/STEP_LOG.md` — nhật ký tiến độ. Đọc file này đầu tiên để biết đang ở bước nào.
 - `tools/nd259/` — script sinh câu hỏi: `lib.py` (ghép câu + cân đáp án A/B/C/D, `lencheck`), `part1.py`, `part2.py` (mẫu).
 - `src/data/chapters/chuong-02.md` — Luật Viên chức 129/2025 (3 phần, 142 câu, **phong cách v2: mọi câu có kho phương án sai**); nguồn `sources/chuong-02/129_2025_QH15.md`; script `tools/luatvc/part1–3.py` + `compare.py` (dùng `lib.py` với `law='Luật Viên chức 129/2025/QH15'`). Sinh lại cả chương: đặt `questions=[]`, `keyPoints=[]`, bỏ `comparisons` rồi chạy part1→3 và compare.py. Mỗi phần có `prev` riêng nên sau khi sinh nhớ chạy check-data để bắt 3 câu liền cùng chữ ở chỗ nối hai phần (đổi `seed` nếu bị). Bản v1 (116 câu, 4 phương án cố định) lưu ở `content/chuong-02-v1/`.
+- `src/data/chapters/chuong-03.md` — 6 phần (Luật Nhà giáo, NĐ 93, Điều lệ trường TT 15, NQ 71, NQ 248, Luật 123), 161 câu v2; nguồn `sources/chuong-03/`; script `tools/ch3/part1–6.py` + `compare.py`. "Điều N" lặp giữa các văn bản nên bảng so sánh gắn theo `(part, article[, từ khóa])`; nhãn `article` của NQ 71 không chứa chữ số (ChapterPage tách số từ nhãn). Sinh lại: `questions=[]`, `keyPoints=[]`, bỏ `comparisons`, chạy part1→6 rồi compare.py.
+- `src/data/chapters/chuong-04.md` — 5 phần (Luật TSC ×2, NĐ 186/286, CSVC THPT TT 13/23 + phòng học bộ môn VBHN 04, thư viện TT 16/2022), 124 câu v2; nguồn `sources/chuong-04/`; script `tools/ch4/part1–5.py` + `compare.py` (part4 gọi `append_items` 2 lần vì 2 văn bản). Mức vận dụng ghi `'van-dung'` (không phải `'vd'`). Sinh lại: `questions=[]`, `keyPoints=[]`, bỏ `comparisons`, chạy part1→5 rồi compare.py.
 - `samples/STYLE_GUIDE.md` — văn phong câu hỏi.
 
 ## Lệnh "next 259" (soạn phần tiếp theo của bộ NĐ 259) — làm đúng thế này, KHÔNG đọc lại cả dự án
@@ -50,4 +52,4 @@ Trả lời người dùng bằng **tiếng Việt**, ngắn gọn.
 - Mở bằng file:// thì không có server: `src/utils/progressFile.ts` + ô "💾 Lưu tiến trình" (`ProgressFileBox`) cho chọn file .json để tự ghi (Chrome/Edge) hoặc Xuất/Nhập. Khi chạy qua server, ô này chỉ báo trạng thái lưu vào dự án.
 - localStorage prefix `onthi-qtcs:`; thống kê theo phần dùng key `${chapterId}#p${part}`.
 - Chương order 1.5 hiển thị "1B" (`chapterLabel` trong `src/utils/quiz.ts`). Thi thử Vòng 1 lấy chương 1, 1B, 2, 3.
-- Chương 2 đã soạn (08/12/2026). "next step" tiếp theo = Chương 3; cần `sources/chuong-03/` (xem STEP_LOG). Nếu văn bản có link tải trực tiếp (PDF/Word) thì có thể tự tải về `sources/chuong-XX/` rồi chuyển sang .md để tra cứu.
+- Chương 2 đã soạn (08/12/2026), Chương 3 và Chương 4 đã soạn (10/12/2026). "next step" tiếp theo = Chương 5 (Đấu thầu); cần `sources/chuong-05/` (xem STEP_LOG). Nếu văn bản có link tải trực tiếp (PDF/Word) thì có thể tự tải về `sources/chuong-XX/` rồi chuyển sang .md để tra cứu.
